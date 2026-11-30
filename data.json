@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T13:26:06",
+ "generated": "2026-11-30T13:32:05",
  "kpis": {
   "runs": 179,
   "done": 169,
@@ -22,7 +22,7 @@
    "h5": 0.0,
    "d7": 5.0,
    "h5_reset": null,
-   "d7_reset": "2026-12-02T16:59:59.586513+00:00",
+   "d7_reset": "2026-12-02T17:00:00.250978+00:00",
    "stale": false,
    "n_pairs": 82,
    "cross": 0,
@@ -1540,9 +1540,7 @@
       "url": "https://www.linkedin.com/jobs/view/4484954296/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-11-23T12:55:12",
-      "cv_pdf": "https://drive.google.com/file/d/1D7hE0v_s0kLUnXmYLxHqVQPhphGyBVdF/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1YybGCa9zuLqWWwAY5gzC90312OsRavVX/view?usp=drivesdk"
+      "ts": "2026-11-23T12:55:12"
      },
      {
       "row": 10370,
@@ -1632,9 +1630,7 @@
       "url": "https://www.linkedin.com/jobs/view/4483440231/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-11-11T18:35:26",
-      "cv_pdf": "https://drive.google.com/file/d/1WvKjSsvVsq2HA_fbS36ohAbbmnpTOFk1/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1z9XVJrZQtpZR7GQ8g-PTH7GULS8k_LPS/view?usp=drivesdk"
+      "ts": "2026-11-11T18:35:26"
      },
      {
       "row": 9571,
