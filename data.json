@@ -1,46 +1,39 @@
 {
- "generated": "2026-12-02T07:34:40",
+ "generated": "2026-12-02T07:58:39",
  "kpis": {
-  "runs": 179,
-  "done": 169,
-  "ok": 70,
-  "ok_pct": 41.4,
+  "runs": 181,
+  "done": 170,
+  "ok": 71,
+  "ok_pct": 41.8,
   "applied": 45,
   "blocked": 77,
   "manual": 29,
-  "manual_pct": 17.2,
+  "manual_pct": 17.1,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.8,
-  "per_hour": 6.0,
-  "median_gap_min": 10.0,
-  "last_24h": 0,
+  "p90_min": 13.7,
+  "per_hour": 6.06,
+  "median_gap_min": 9.9,
+  "last_24h": 2,
   "retries": 1,
-  "queue_pending": 0,
+  "queue_pending": 12,
   "claude_usage": {
-   "h5": 0.0,
-   "d7": 5.0,
-   "h5_reset": null,
-   "d7_reset": "2026-12-02T16:59:59.574795+00:00",
-   "stale": true,
-   "n_pairs": 82,
+   "h5": 9.0,
+   "d7": 6.0,
+   "h5_reset": "2026-12-02T11:50:00.031100+00:00",
+   "d7_reset": "2026-12-02T17:00:00.031123+00:00",
+   "stale": false,
+   "n_pairs": 83,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.51,
-   "tokens_per_cand_m": 0.92
+   "mean_h5": 5.45,
+   "tokens_per_cand_m": 0.9
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-01",
-   "runs": 18,
-   "ok": 8,
-   "applied": 7,
-   "blocked": 6
-  },
   {
    "d": "2026-11-02",
    "runs": 8,
@@ -131,6 +124,13 @@
    "ok": 1,
    "applied": 0,
    "blocked": 7
+  },
+  {
+   "d": "2026-12-02",
+   "runs": 2,
+   "ok": 1,
+   "applied": 0,
+   "blocked": 0
   }
  ],
  "blockers": [
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 14,
+    "count": 12,
     "cards": [
-     {
-      "row": 10595,
-      "company": "Swissquote",
-      "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-11-27",
-      "cv_pdf": "https://drive.google.com/file/d/1qruKhWcCnQWf3eooDFeGDMWg3D7rRU-u/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1kctgyRUHvW_T_NrzDErPozmmqZkmS7gd/view?usp=drivesdk"
-     },
      {
       "row": 10551,
       "company": "",
@@ -227,17 +216,6 @@
       "ts": "2026-11-26",
       "cv_pdf": "https://drive.google.com/file/d/1ay-6VGZZBT2oP4LNTk1AEuL6WwfSsIRg/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1cttlflj6dI7N3uffoJyAJFGHq6uy6qMT/view?usp=drivesdk"
-     },
-     {
-      "row": 10458,
-      "company": "SpeciTec SA",
-      "title": "Compliance Officer — Mission temporaire de 4 mois",
-      "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-11-25",
-      "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
      },
      {
       "row": 10452,
@@ -322,15 +300,47 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 2,
+    "cards": [
+     {
+      "row": 10595,
+      "company": "Swissquote",
+      "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-02T07:58:39"
+     },
+     {
+      "row": 10595,
+      "company": "Swissquote",
+      "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-02T07:57:04",
+      "cv_pdf": "https://drive.google.com/file/d/1qruKhWcCnQWf3eooDFeGDMWg3D7rRU-u/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1kctgyRUHvW_T_NrzDErPozmmqZkmS7gd/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 9,
+    "count": 10,
     "cards": [
+     {
+      "row": 10458,
+      "company": "SpeciTec SA",
+      "title": "Compliance Officer — Mission temporaire de 4 mois",
+      "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
+      "score": "",
+      "note": "3 avisos",
+      "ts": "2026-12-02T07:53:54",
+      "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
+     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2217,13 +2227,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 147,
-   "runs_today": 0,
+   "runs": 149,
+   "runs_today": 2,
    "last": {
-    "row": 8142,
-    "company": "Tudor Watch",
-    "title": "Data analyst",
-    "started": "2026-11-23T12:59:35",
+    "row": 10595,
+    "company": "Swissquote",
+    "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+    "started": "2026-12-02T07:57:04",
     "applied": false
    },
    "limit": {
@@ -2274,26 +2284,91 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 0,
+  "running": {
+   "row": 10595,
+   "company": "Swissquote",
+   "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+   "score": 10,
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
+   "domain": "jobs.smartrecruiters.com",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-02T07:56:53+01:00",
+   "pid": 13472,
+   "lane": 0
+  },
+  "pending": 12,
   "counters": {
-   "pending": 0,
+   "pending": 12,
    "sent": 0,
    "review": 1,
-   "blocked": 7,
+   "blocked": 0,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
   },
   "config": {
-   "max": 8,
+   "max": 2,
    "min_score": 0,
    "engine": "claude",
    "timeout": 600,
    "per_domain": 0
   },
-  "next": [],
+  "next": [
+   {
+    "row": 10450,
+    "company": "EY Suisse",
+    "title": "Senior Asset Management Audit",
+    "score": 10,
+    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
+    "domain": "careers.ey.com"
+   },
+   {
+    "row": 10551,
+    "company": "",
+    "title": "Operational Risk Specialist",
+    "score": 10,
+    "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+    "domain": "job-room.ch"
+   },
+   {
+    "row": 10388,
+    "company": "LGT Capital Partners AG",
+    "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
+    "score": 9,
+    "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
+    "domain": "jobagent.ch"
+   },
+   {
+    "row": 10452,
+    "company": "EY Suisse",
+    "title": "Assistant(e) Asset Management Audit",
+    "score": 9,
+    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
+    "domain": "careers.ey.com"
+   },
+   {
+    "row": 10543,
+    "company": "TotalEnergies Gas & Power Ltd",
+    "title": "Digital & Innovation Engineer",
+    "score": 9,
+    "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
+    "domain": "job-room.ch"
+   }
+  ],
   "last": [
+   {
+    "ts": "2026-12-02T07:56:53+01:00",
+    "row": 10458,
+    "company": "SpeciTec SA",
+    "title": "Compliance Officer — Mission temporaire de 4 mois",
+    "score": 10,
+    "domain": "jobup.ch",
+    "state": "review",
+    "note": "3 avisos",
+    "dur_s": 190
+   },
    {
     "ts": "2026-11-23T13:03:21+01:00",
     "row": 8142,
@@ -2337,21 +2412,64 @@
     "state": "blocked",
     "note": "login",
     "dur_s": 150
-   },
-   {
-    "ts": "2026-11-23T12:49:09+01:00",
-    "row": 10183,
-    "company": "SpeciTec SA",
-    "title": "Compliance Officer – Onboarding clients | Mission en décembre",
-    "score": 10,
-    "domain": "job-room.ch",
-    "state": "blocked",
-    "note": "declaracion",
-    "dur_s": 150
    }
   ]
  },
  "runs": [
+  {
+   "row": 10595,
+   "folder": "10595_swissquote-compliance-officer-onboarding",
+   "company": "Swissquote",
+   "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
+   "lang": "en",
+   "started": "2026-12-02T07:57:04",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 10458,
+   "folder": "10458_specitec-sa-compliance-officer-mission-t",
+   "company": "SpeciTec SA",
+   "title": "Compliance Officer — Mission temporaire de 4 mois",
+   "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
+   "lang": "fr",
+   "started": "2026-12-02T07:53:54",
+   "finished": "2026-12-02T07:56:47",
+   "dur_min": 2.9,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": true,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 3,
+   "verify_ok": false
+  },
   {
    "row": 8142,
    "folder": "8142_tudor-watch-data-analyst",
