@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-02T08:04:39",
+ "generated": "2026-12-02T08:10:40",
  "kpis": {
   "runs": 181,
-  "done": 170,
-  "ok": 71,
-  "ok_pct": 41.8,
-  "applied": 45,
+  "done": 171,
+  "ok": 72,
+  "ok_pct": 42.1,
+  "applied": 46,
   "blocked": 77,
   "manual": 29,
-  "manual_pct": 17.1,
+  "manual_pct": 17.0,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.7,
+  "p90_min": 13.6,
   "per_hour": 6.06,
   "median_gap_min": 9.9,
   "last_24h": 2,
   "retries": 1,
   "queue_pending": 12,
   "claude_usage": {
-   "h5": 14.0,
-   "d7": 6.0,
-   "h5_reset": "2026-12-02T11:49:59.544336+00:00",
-   "d7_reset": "2026-12-02T16:59:59.544366+00:00",
+   "h5": 17.0,
+   "d7": 7.0,
+   "h5_reset": "2026-12-02T11:49:59.664127+00:00",
+   "d7_reset": "2026-12-02T16:59:59.664152+00:00",
    "stale": false,
-   "n_pairs": 83,
+   "n_pairs": 84,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.45,
-   "tokens_per_cand_m": 0.9
+   "mean_h5": 5.58,
+   "tokens_per_cand_m": 0.93
   }
  },
  "per_day": [
@@ -128,8 +128,8 @@
   {
    "d": "2026-12-02",
    "runs": 2,
-   "ok": 1,
-   "applied": 0,
+   "ok": 2,
+   "applied": 1,
    "blocked": 0
   }
  ],
@@ -300,29 +300,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
-    "cards": [
-     {
-      "row": 10595,
-      "company": "Swissquote",
-      "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
-      "score": 10,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-02T08:04:39"
-     },
-     {
-      "row": 10595,
-      "company": "Swissquote",
-      "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-02T07:57:04",
-      "cv_pdf": "https://drive.google.com/file/d/1qruKhWcCnQWf3eooDFeGDMWg3D7rRU-u/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1kctgyRUHvW_T_NrzDErPozmmqZkmS7gd/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -435,8 +414,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 98,
+    "count": 99,
     "cards": [
+     {
+      "row": 10595,
+      "company": "Swissquote",
+      "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
+      "score": "",
+      "note": "con respuesta · pasada paró en 5 avisos",
+      "ts": "2026-12-02T07:57:04",
+      "cv_pdf": "https://drive.google.com/file/d/1qruKhWcCnQWf3eooDFeGDMWg3D7rRU-u/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1kctgyRUHvW_T_NrzDErPozmmqZkmS7gd/view?usp=drivesdk"
+     },
      {
       "row": 10458,
       "company": "SpeciTec SA",
@@ -2234,7 +2224,7 @@
     "company": "Swissquote",
     "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
     "started": "2026-12-02T07:57:04",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2284,24 +2274,11 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 10595,
-   "company": "Swissquote",
-   "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
-   "score": 10,
-   "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
-   "domain": "jobs.smartrecruiters.com",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-02T07:56:53+01:00",
-   "pid": 13472,
-   "lane": 0
-  },
+  "running": null,
   "pending": 12,
   "counters": {
    "pending": 12,
-   "sent": 1,
+   "sent": 2,
    "review": 0,
    "blocked": 0,
    "errors": 0,
@@ -2359,6 +2336,17 @@
   ],
   "last": [
    {
+    "ts": "2026-12-02T08:08:23+01:00",
+    "row": 10595,
+    "company": "Swissquote",
+    "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
+    "score": 10,
+    "domain": "jobs.smartrecruiters.com",
+    "state": "sent",
+    "note": "enviada (tras 1 prórroga(s))",
+    "dur_s": 690
+   },
+   {
     "ts": "2026-12-02T07:56:53+01:00",
     "row": 10458,
     "company": "SpeciTec SA",
@@ -2401,17 +2389,6 @@
     "state": "blocked",
     "note": "login",
     "dur_s": 200
-   },
-   {
-    "ts": "2026-11-23T12:51:39+01:00",
-    "row": 8985,
-    "company": "Valion AG",
-    "title": "IT-Consultant als Business Analyst:in Prozessautomation (60-100%)",
-    "score": 6,
-    "domain": "jobagent.ch",
-    "state": "blocked",
-    "note": "login",
-    "dur_s": 150
    }
   ]
  },
@@ -2424,24 +2401,24 @@
    "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
    "lang": "en",
    "started": "2026-12-02T07:57:04",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-02T08:08:18",
+   "dur_min": 11.2,
+   "phase": "done",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
+   "ok": true,
+   "applied": true,
+   "form_reached": true,
+   "apply_path": "directo",
+   "files_verified": 1,
+   "files_total": 2,
    "required_missing": 0,
    "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "avisos": 5,
+   "verify_ok": false
   },
   {
    "row": 10458,
