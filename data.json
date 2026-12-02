@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T10:34:38",
+ "generated": "2026-12-02T10:40:41",
  "kpis": {
-  "runs": 183,
+  "runs": 184,
   "done": 173,
   "ok": 73,
   "ok_pct": 42.2,
@@ -13,16 +13,16 @@
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
   "p90_min": 13.4,
-  "per_hour": 6.06,
-  "median_gap_min": 9.9,
-  "last_24h": 4,
+  "per_hour": 6.0,
+  "median_gap_min": 10.0,
+  "last_24h": 5,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 27.0,
+   "h5": 32.0,
    "d7": 8.0,
-   "h5_reset": "2026-12-02T11:50:00.198253+00:00",
-   "d7_reset": "2026-12-02T17:00:00.198277+00:00",
+   "h5_reset": "2026-12-02T11:50:00.295695+00:00",
+   "d7_reset": "2026-12-02T17:00:00.295717+00:00",
    "stale": false,
    "n_pairs": 86,
    "cross": 0,
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-02",
-   "runs": 4,
+   "runs": 5,
    "ok": 3,
    "applied": 1,
    "blocked": 1
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 10,
+    "count": 9,
     "cards": [
-     {
-      "row": 10529,
-      "company": "Gunvor SA",
-      "title": "Quantitative Analyst - Portfolio Optimization",
-      "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-11-26",
-      "cv_pdf": "https://drive.google.com/file/d/1-M6KyThhBX4fLTLStzUUEj5LSXuuyiBx/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/10OsYoToyqbxAkMjtYbqT4UFKlbkdbaPK/view?usp=drivesdk"
-     },
      {
       "row": 10509,
       "company": "VAUDOISE ASSURANCES HOLDING SA",
@@ -278,8 +267,20 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10529,
+      "company": "Gunvor SA",
+      "title": "Quantitative Analyst - Portfolio Optimization",
+      "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-02T10:37:26",
+      "cv_pdf": "https://drive.google.com/file/d/1-M6KyThhBX4fLTLStzUUEj5LSXuuyiBx/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/10OsYoToyqbxAkMjtYbqT4UFKlbkdbaPK/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2217,13 +2218,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 151,
-   "runs_today": 4,
+   "runs": 152,
+   "runs_today": 5,
    "last": {
-    "row": 10543,
-    "company": "TotalEnergies Gas & Power Ltd",
-    "title": "Digital & Innovation Engineer",
-    "started": "2026-12-02T08:56:40",
+    "row": 10529,
+    "company": "Gunvor SA",
+    "title": "Quantitative Analyst - Portfolio Optimization",
+    "started": "2026-12-02T10:37:26",
     "applied": false
    },
    "limit": {
@@ -2393,6 +2394,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10529,
+   "folder": "10529_gunvor-sa-quantitative-analyst-portfolio",
+   "company": "Gunvor SA",
+   "title": "Quantitative Analyst - Portfolio Optimization",
+   "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
+   "lang": "en",
+   "started": "2026-12-02T10:37:26",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10543,
    "folder": "10543_totalenergies-gas-power-ltd-digital-inno",
