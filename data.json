@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:58:39",
+ "generated": "2026-12-02T08:04:39",
  "kpis": {
   "runs": 181,
   "done": 170,
@@ -19,10 +19,10 @@
   "retries": 1,
   "queue_pending": 12,
   "claude_usage": {
-   "h5": 9.0,
+   "h5": 14.0,
    "d7": 6.0,
-   "h5_reset": "2026-12-02T11:50:00.031100+00:00",
-   "d7_reset": "2026-12-02T17:00:00.031123+00:00",
+   "h5_reset": "2026-12-02T11:49:59.544336+00:00",
+   "d7_reset": "2026-12-02T16:59:59.544366+00:00",
    "stale": false,
    "n_pairs": 83,
    "cross": 0,
@@ -309,7 +309,7 @@
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000163989331-compliance-officer-onboarding-reviews-and-advisory-team",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-02T07:58:39"
+      "ts": "2026-12-02T08:04:39"
      },
      {
       "row": 10595,
@@ -328,19 +328,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 10,
+    "count": 9,
     "cards": [
-     {
-      "row": 10458,
-      "company": "SpeciTec SA",
-      "title": "Compliance Officer — Mission temporaire de 4 mois",
-      "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
-      "score": "",
-      "note": "3 avisos",
-      "ts": "2026-12-02T07:53:54",
-      "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
-     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -446,8 +435,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 97,
+    "count": 98,
     "cards": [
+     {
+      "row": 10458,
+      "company": "SpeciTec SA",
+      "title": "Compliance Officer — Mission temporaire de 4 mois",
+      "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
+      "score": "",
+      "note": "enviada · pasada paró en 3 avisos",
+      "ts": "2026-12-02T07:53:54",
+      "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
+     },
      {
       "row": 8106,
       "company": "EFG Private Banking",
@@ -2301,8 +2301,8 @@
   "pending": 12,
   "counters": {
    "pending": 12,
-   "sent": 0,
-   "review": 1,
+   "sent": 1,
+   "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2365,8 +2365,8 @@
     "title": "Compliance Officer — Mission temporaire de 4 mois",
     "score": 10,
     "domain": "jobup.ch",
-    "state": "review",
-    "note": "3 avisos",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 190
    },
    {
@@ -2466,7 +2466,7 @@
    "files_verified": 1,
    "files_total": 2,
    "required_missing": 0,
-   "needs_approval": 1,
+   "needs_approval": 0,
    "avisos": 3,
    "verify_ok": false
   },
