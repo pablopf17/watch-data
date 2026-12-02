@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-02T08:52:39",
+ "generated": "2026-12-02T08:58:40",
  "kpis": {
-  "runs": 182,
-  "done": 171,
+  "runs": 183,
+  "done": 172,
   "ok": 72,
-  "ok_pct": 42.1,
+  "ok_pct": 41.9,
   "applied": 46,
-  "blocked": 77,
+  "blocked": 78,
   "manual": 29,
-  "manual_pct": 17.0,
+  "manual_pct": 16.9,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.6,
-  "per_hour": 6.0,
-  "median_gap_min": 10.0,
-  "last_24h": 3,
+  "p90_min": 13.5,
+  "per_hour": 6.06,
+  "median_gap_min": 9.9,
+  "last_24h": 4,
   "retries": 1,
-  "queue_pending": 11,
+  "queue_pending": 10,
   "claude_usage": {
-   "h5": 20.0,
+   "h5": 23.0,
    "d7": 7.0,
-   "h5_reset": "2026-12-02T11:50:00.097939+00:00",
-   "d7_reset": "2026-12-02T17:00:00.097959+00:00",
+   "h5_reset": "2026-12-02T11:50:00.494164+00:00",
+   "d7_reset": "2026-12-02T17:00:00.494191+00:00",
    "stale": false,
-   "n_pairs": 84,
+   "n_pairs": 85,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.58,
-   "tokens_per_cand_m": 0.93
+   "mean_h5": 5.55,
+   "tokens_per_cand_m": 0.92
   }
  },
  "per_day": [
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-02",
-   "runs": 3,
+   "runs": 4,
    "ok": 2,
    "applied": 1,
-   "blocked": 0
+   "blocked": 1
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 42
+   "n": 43
   },
   {
    "reason": "login / cuenta",
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 11,
+    "count": 10,
     "cards": [
-     {
-      "row": 10543,
-      "company": "TotalEnergies Gas & Power Ltd",
-      "title": "Digital & Innovation Engineer",
-      "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
-      "score": "9",
-      "note": "listo para lanzar",
-      "ts": "2026-11-26",
-      "cv_pdf": "https://drive.google.com/file/d/1QOrB9IdCXNYi_ko0OMOllO6ROLBhaFP1/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1NdlU9ERuzdXjlakduKeCxZkyLNYplNcQ/view?usp=drivesdk"
-     },
      {
       "row": 10529,
       "company": "Gunvor SA",
@@ -292,24 +281,24 @@
     "count": 2,
     "cards": [
      {
-      "row": 10551,
-      "company": "",
-      "title": "Operational Risk Specialist",
-      "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
-      "score": 10,
+      "row": 10543,
+      "company": "TotalEnergies Gas & Power Ltd",
+      "title": "Digital & Innovation Engineer",
+      "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
+      "score": 9,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-02T08:52:39"
+      "ts": "2026-12-02T08:58:40"
      },
      {
-      "row": 10551,
-      "company": "",
-      "title": "Operational Risk Specialist",
-      "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+      "row": 10543,
+      "company": "TotalEnergies Gas & Power Ltd",
+      "title": "Digital & Innovation Engineer",
+      "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
       "score": "",
       "note": "running · sin cerrar",
-      "ts": "2026-12-02T08:51:10",
-      "cv_pdf": "https://drive.google.com/file/d/1iGZ_4TlFXfGPJMi720_mU0LMD6M8zlTw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1O_TQOZvKiNlDoTMRWMQ56sB503OZCKpn/view?usp=drivesdk"
+      "ts": "2026-12-02T08:56:40",
+      "cv_pdf": "https://drive.google.com/file/d/1QOrB9IdCXNYi_ko0OMOllO6ROLBhaFP1/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1NdlU9ERuzdXjlakduKeCxZkyLNYplNcQ/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -1519,8 +1508,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 72,
+    "count": 73,
     "cards": [
+     {
+      "row": 10551,
+      "company": "",
+      "title": "Operational Risk Specialist",
+      "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-12-02T08:51:10",
+      "cv_pdf": "https://drive.google.com/file/d/1iGZ_4TlFXfGPJMi720_mU0LMD6M8zlTw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1O_TQOZvKiNlDoTMRWMQ56sB503OZCKpn/view?usp=drivesdk"
+     },
      {
       "row": 8206,
       "company": "FYUL",
@@ -2227,13 +2227,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 150,
-   "runs_today": 3,
+   "runs": 151,
+   "runs_today": 4,
    "last": {
-    "row": 10551,
-    "company": "",
-    "title": "Operational Risk Specialist",
-    "started": "2026-12-02T08:51:10",
+    "row": 10543,
+    "company": "TotalEnergies Gas & Power Ltd",
+    "title": "Digital & Innovation Engineer",
+    "started": "2026-12-02T08:56:40",
     "applied": false
    },
    "limit": {
@@ -2285,22 +2285,22 @@
  "queue": {
   "exists": true,
   "running": {
-   "row": 10551,
-   "company": "",
-   "title": "Operational Risk Specialist",
-   "score": 10,
-   "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+   "row": 10543,
+   "company": "TotalEnergies Gas & Power Ltd",
+   "title": "Digital & Innovation Engineer",
+   "score": 9,
+   "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
    "domain": "job-room.ch",
    "status": "TAILORED",
    "state": "running",
    "note": "",
-   "started": "2026-12-02T08:50:56+01:00",
-   "pid": 31788,
+   "started": "2026-12-02T08:56:26+01:00",
+   "pid": 20372,
    "lane": 0
   },
-  "pending": 11,
+  "pending": 10,
   "counters": {
-   "pending": 11,
+   "pending": 10,
    "sent": 0,
    "review": 0,
    "blocked": 0,
@@ -2341,23 +2341,34 @@
     "domain": "careers.ey.com"
    },
    {
-    "row": 10543,
-    "company": "TotalEnergies Gas & Power Ltd",
-    "title": "Digital & Innovation Engineer",
-    "score": 9,
-    "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
-    "domain": "job-room.ch"
-   },
-   {
     "row": 10391,
     "company": "Ernst & Young AG",
     "title": "Assistant(e) Asset Management Audit",
     "score": 8,
     "url": "https://www.jobagent.ch/job/assistant-e-asset-management-audit/3257464b51",
     "domain": "jobagent.ch"
+   },
+   {
+    "row": 10451,
+    "company": "EY Suisse",
+    "title": "Manager Asset Management Audit",
+    "score": 8,
+    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+    "domain": "careers.ey.com"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-02T08:53:26+01:00",
+    "row": 10551,
+    "company": "",
+    "title": "Operational Risk Specialist",
+    "score": 10,
+    "domain": "job-room.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 150
+   },
    {
     "ts": "2026-12-02T08:08:23+01:00",
     "row": 10595,
@@ -2401,29 +2412,18 @@
     "state": "blocked",
     "note": "login",
     "dur_s": 261
-   },
-   {
-    "ts": "2026-11-23T12:54:59+01:00",
-    "row": 8895,
-    "company": "Prolific",
-    "title": "Spanish - Fluent Speakers - AI Training",
-    "score": 6,
-    "domain": "linkedin.com",
-    "state": "blocked",
-    "note": "login",
-    "dur_s": 200
    }
   ]
  },
  "runs": [
   {
-   "row": 10551,
-   "folder": "10551_operational-risk-specialist",
-   "company": "",
-   "title": "Operational Risk Specialist",
-   "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
-   "lang": "fr",
-   "started": "2026-12-02T08:51:10",
+   "row": 10543,
+   "folder": "10543_totalenergies-gas-power-ltd-digital-inno",
+   "company": "TotalEnergies Gas & Power Ltd",
+   "title": "Digital & Innovation Engineer",
+   "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
+   "lang": "en",
+   "started": "2026-12-02T08:56:40",
    "finished": null,
    "dur_min": null,
    "phase": "running",
@@ -2442,6 +2442,33 @@
    "needs_approval": 0,
    "avisos": 0,
    "verify_ok": null
+  },
+  {
+   "row": 10551,
+   "folder": "10551_operational-risk-specialist",
+   "company": "",
+   "title": "Operational Risk Specialist",
+   "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+   "lang": "fr",
+   "started": "2026-12-02T08:51:10",
+   "finished": "2026-12-02T08:53:23",
+   "dur_min": 2.2,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 0,
+   "avisos": 4,
+   "verify_ok": false
   },
   {
    "row": 10595,
