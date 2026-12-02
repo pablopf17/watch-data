@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-02T15:17:40",
+ "generated": "2026-12-02T15:23:52",
  "kpis": {
   "runs": 185,
-  "done": 174,
+  "done": 175,
   "ok": 74,
-  "ok_pct": 42.5,
+  "ok_pct": 42.3,
   "applied": 46,
-  "blocked": 78,
+  "blocked": 79,
   "manual": 29,
-  "manual_pct": 16.7,
+  "manual_pct": 16.6,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
@@ -19,18 +19,18 @@
   "retries": 1,
   "queue_pending": 9,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 4.0,
    "d7": 8.0,
-   "h5_reset": "2026-12-02T19:10:00.116074+00:00",
-   "d7_reset": "2026-12-02T17:00:00.116097+00:00",
+   "h5_reset": "2026-12-02T19:09:59.620198+00:00",
+   "d7_reset": "2026-12-02T16:59:59.620226+00:00",
    "stale": false,
-   "n_pairs": 87,
+   "n_pairs": 88,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.59,
-   "tokens_per_cand_m": 0.93
+   "mean_h5": 5.57,
+   "tokens_per_cand_m": 0.92
   }
  },
  "per_day": [
@@ -130,13 +130,13 @@
    "runs": 6,
    "ok": 4,
    "applied": 1,
-   "blocked": 1
+   "blocked": 2
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 43
+   "n": 44
   },
   {
    "reason": "login / cuenta",
@@ -256,20 +256,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 10388,
-      "company": "LGT Capital Partners AG",
-      "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
-      "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-02T15:14:32",
-      "cv_pdf": "https://drive.google.com/file/d/1rKq7fAG9dym8rSQEVQI9hRYKRi-Xe9Dc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1NgV6M2M5vxoMVvF1UBUzEwrngTHwJvVp/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -1499,8 +1487,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 73,
+    "count": 74,
     "cards": [
+     {
+      "row": 10388,
+      "company": "LGT Capital Partners AG",
+      "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
+      "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-02T15:14:32",
+      "cv_pdf": "https://drive.google.com/file/d/1rKq7fAG9dym8rSQEVQI9hRYKRi-Xe9Dc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1NgV6M2M5vxoMVvF1UBUzEwrngTHwJvVp/view?usp=drivesdk"
+     },
      {
       "row": 10551,
       "company": "",
@@ -2400,24 +2399,24 @@
    "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
    "lang": "en",
    "started": "2026-12-02T15:14:32",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-02T15:18:29",
+   "dur_min": 4.0,
+   "phase": "done",
+   "status": "TAILORED",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "directo",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 1,
+   "verify_ok": false
   },
   {
    "row": 10529,
