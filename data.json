@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T15:59:38",
+ "generated": "2026-12-02T16:59:40",
  "kpis": {
   "runs": 185,
   "done": 175,
@@ -17,7 +17,7 @@
   "median_gap_min": 10.4,
   "last_24h": 6,
   "retries": 1,
-  "queue_pending": 9,
+  "queue_pending": 10,
   "claude_usage": {
    "h5": 4.0,
    "d7": 8.0,
@@ -370,19 +370,8 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 101,
+    "count": 100,
     "cards": [
-     {
-      "row": 10529,
-      "company": "Gunvor SA",
-      "title": "Quantitative Analyst - Portfolio Optimization",
-      "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
-      "score": "",
-      "note": "enviada · pasada paró en 6 avisos",
-      "ts": "2026-12-02T10:37:26",
-      "cv_pdf": "https://drive.google.com/file/d/1-M6KyThhBX4fLTLStzUUEj5LSXuuyiBx/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/10OsYoToyqbxAkMjtYbqT4UFKlbkdbaPK/view?usp=drivesdk"
-     },
      {
       "row": 10543,
       "company": "TotalEnergies Gas & Power Ltd",
@@ -1487,7 +1476,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 74,
+    "count": 75,
     "cards": [
      {
       "row": 10388,
@@ -1499,6 +1488,17 @@
       "ts": "2026-12-02T15:14:32",
       "cv_pdf": "https://drive.google.com/file/d/1rKq7fAG9dym8rSQEVQI9hRYKRi-Xe9Dc/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1NgV6M2M5vxoMVvF1UBUzEwrngTHwJvVp/view?usp=drivesdk"
+     },
+     {
+      "row": 10529,
+      "company": "Gunvor SA",
+      "title": "Quantitative Analyst - Portfolio Optimization",
+      "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
+      "score": "",
+      "note": "descartada",
+      "ts": "2026-12-02T10:37:26",
+      "cv_pdf": "https://drive.google.com/file/d/1-M6KyThhBX4fLTLStzUUEj5LSXuuyiBx/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/10OsYoToyqbxAkMjtYbqT4UFKlbkdbaPK/view?usp=drivesdk"
      },
      {
       "row": 10551,
@@ -2273,10 +2273,10 @@
  "queue": {
   "exists": true,
   "running": null,
-  "pending": 9,
+  "pending": 10,
   "counters": {
-   "pending": 9,
-   "sent": 2,
+   "pending": 10,
+   "sent": 1,
    "review": 0,
    "blocked": 0,
    "errors": 0,
