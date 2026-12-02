@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:16:39",
+ "generated": "2026-12-02T09:22:39",
  "kpis": {
   "runs": 183,
   "done": 173,
@@ -21,8 +21,8 @@
   "claude_usage": {
    "h5": 27.0,
    "d7": 8.0,
-   "h5_reset": "2026-12-02T11:49:59.581448+00:00",
-   "d7_reset": "2026-12-02T16:59:59.581474+00:00",
+   "h5_reset": "2026-12-02T11:49:59.575894+00:00",
+   "d7_reset": "2026-12-02T16:59:59.575919+00:00",
    "stale": false,
    "n_pairs": 86,
    "cross": 0,
@@ -285,19 +285,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 10,
+    "count": 9,
     "cards": [
-     {
-      "row": 10543,
-      "company": "TotalEnergies Gas & Power Ltd",
-      "title": "Digital & Innovation Engineer",
-      "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
-      "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-02T08:56:40",
-      "cv_pdf": "https://drive.google.com/file/d/1QOrB9IdCXNYi_ko0OMOllO6ROLBhaFP1/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1NdlU9ERuzdXjlakduKeCxZkyLNYplNcQ/view?usp=drivesdk"
-     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -403,8 +392,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 99,
+    "count": 100,
     "cards": [
+     {
+      "row": 10543,
+      "company": "TotalEnergies Gas & Power Ltd",
+      "title": "Digital & Innovation Engineer",
+      "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
+      "score": "",
+      "note": "enviada · pasada paró en 7 avisos",
+      "ts": "2026-12-02T08:56:40",
+      "cv_pdf": "https://drive.google.com/file/d/1QOrB9IdCXNYi_ko0OMOllO6ROLBhaFP1/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1NdlU9ERuzdXjlakduKeCxZkyLNYplNcQ/view?usp=drivesdk"
+     },
      {
       "row": 10595,
       "company": "Swissquote",
@@ -2278,8 +2278,8 @@
   "pending": 10,
   "counters": {
    "pending": 10,
-   "sent": 0,
-   "review": 1,
+   "sent": 1,
+   "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2342,8 +2342,8 @@
     "title": "Digital & Innovation Engineer",
     "score": 9,
     "domain": "job-room.ch",
-    "state": "review",
-    "note": "6 avisos",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 370
    },
    {
@@ -2416,8 +2416,8 @@
    "files_verified": 2,
    "files_total": 2,
    "required_missing": 0,
-   "needs_approval": 1,
-   "avisos": 6,
+   "needs_approval": 0,
+   "avisos": 7,
    "verify_ok": true
   },
   {
