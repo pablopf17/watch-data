@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T08:46:39",
+ "generated": "2026-12-02T08:52:39",
  "kpis": {
-  "runs": 181,
+  "runs": 182,
   "done": 171,
   "ok": 72,
   "ok_pct": 42.1,
@@ -13,16 +13,16 @@
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
   "p90_min": 13.6,
-  "per_hour": 6.06,
-  "median_gap_min": 9.9,
-  "last_24h": 2,
+  "per_hour": 6.0,
+  "median_gap_min": 10.0,
+  "last_24h": 3,
   "retries": 1,
-  "queue_pending": 12,
+  "queue_pending": 11,
   "claude_usage": {
-   "h5": 17.0,
+   "h5": 20.0,
    "d7": 7.0,
-   "h5_reset": "2026-12-02T11:49:59.784157+00:00",
-   "d7_reset": "2026-12-02T16:59:59.784186+00:00",
+   "h5_reset": "2026-12-02T11:50:00.097939+00:00",
+   "d7_reset": "2026-12-02T17:00:00.097959+00:00",
    "stale": false,
    "n_pairs": 84,
    "cross": 0,
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-02",
-   "runs": 2,
+   "runs": 3,
    "ok": 2,
    "applied": 1,
    "blocked": 0
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 12,
+    "count": 11,
     "cards": [
-     {
-      "row": 10551,
-      "company": "",
-      "title": "Operational Risk Specialist",
-      "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-11-27",
-      "cv_pdf": "https://drive.google.com/file/d/1iGZ_4TlFXfGPJMi720_mU0LMD6M8zlTw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1O_TQOZvKiNlDoTMRWMQ56sB503OZCKpn/view?usp=drivesdk"
-     },
      {
       "row": 10543,
       "company": "TotalEnergies Gas & Power Ltd",
@@ -300,8 +289,29 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 2,
+    "cards": [
+     {
+      "row": 10551,
+      "company": "",
+      "title": "Operational Risk Specialist",
+      "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-02T08:52:39"
+     },
+     {
+      "row": 10551,
+      "company": "",
+      "title": "Operational Risk Specialist",
+      "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-02T08:51:10",
+      "cv_pdf": "https://drive.google.com/file/d/1iGZ_4TlFXfGPJMi720_mU0LMD6M8zlTw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1O_TQOZvKiNlDoTMRWMQ56sB503OZCKpn/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2217,14 +2227,14 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 149,
-   "runs_today": 2,
+   "runs": 150,
+   "runs_today": 3,
    "last": {
-    "row": 10595,
-    "company": "Swissquote",
-    "title": "Compliance Officer – Onboarding, Reviews and Advisory Team Gland, Switzerland",
-    "started": "2026-12-02T07:57:04",
-    "applied": true
+    "row": 10551,
+    "company": "",
+    "title": "Operational Risk Specialist",
+    "started": "2026-12-02T08:51:10",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2274,11 +2284,24 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 12,
+  "running": {
+   "row": 10551,
+   "company": "",
+   "title": "Operational Risk Specialist",
+   "score": 10,
+   "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+   "domain": "job-room.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-02T08:50:56+01:00",
+   "pid": 31788,
+   "lane": 0
+  },
+  "pending": 11,
   "counters": {
-   "pending": 12,
-   "sent": 2,
+   "pending": 11,
+   "sent": 0,
    "review": 0,
    "blocked": 0,
    "errors": 0,
@@ -2286,7 +2309,7 @@
    "login_blocked": 0
   },
   "config": {
-   "max": 2,
+   "max": 1,
    "min_score": 0,
    "engine": "claude",
    "timeout": 600,
@@ -2300,14 +2323,6 @@
     "score": 10,
     "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
     "domain": "careers.ey.com"
-   },
-   {
-    "row": 10551,
-    "company": "",
-    "title": "Operational Risk Specialist",
-    "score": 10,
-    "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
-    "domain": "job-room.ch"
    },
    {
     "row": 10388,
@@ -2332,6 +2347,14 @@
     "score": 9,
     "url": "https://www.job-room.ch/job-search/cedaf9ec-abf9-49ed-87f7-736c2cf7d0c1",
     "domain": "job-room.ch"
+   },
+   {
+    "row": 10391,
+    "company": "Ernst & Young AG",
+    "title": "Assistant(e) Asset Management Audit",
+    "score": 8,
+    "url": "https://www.jobagent.ch/job/assistant-e-asset-management-audit/3257464b51",
+    "domain": "jobagent.ch"
    }
   ],
   "last": [
@@ -2393,6 +2416,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10551,
+   "folder": "10551_operational-risk-specialist",
+   "company": "",
+   "title": "Operational Risk Specialist",
+   "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
+   "lang": "fr",
+   "started": "2026-12-02T08:51:10",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10595,
    "folder": "10595_swissquote-compliance-officer-onboarding",
