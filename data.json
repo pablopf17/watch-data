@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02T15:11:49",
+ "generated": "2026-12-02T15:17:40",
  "kpis": {
-  "runs": 184,
+  "runs": 185,
   "done": 174,
   "ok": 74,
   "ok_pct": 42.5,
@@ -13,16 +13,16 @@
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
   "p90_min": 13.3,
-  "per_hour": 6.0,
-  "median_gap_min": 10.0,
-  "last_24h": 5,
+  "per_hour": 5.77,
+  "median_gap_min": 10.4,
+  "last_24h": 6,
   "retries": 1,
   "queue_pending": 9,
   "claude_usage": {
-   "h5": 0.0,
+   "h5": 2.0,
    "d7": 8.0,
-   "h5_reset": null,
-   "d7_reset": "2026-12-02T16:59:59.855406+00:00",
+   "h5_reset": "2026-12-02T19:10:00.116074+00:00",
+   "d7_reset": "2026-12-02T17:00:00.116097+00:00",
    "stale": false,
    "n_pairs": 87,
    "cross": 0,
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-02",
-   "runs": 5,
+   "runs": 6,
    "ok": 4,
    "applied": 1,
    "blocked": 1
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 9,
+    "count": 8,
     "cards": [
      {
       "row": 10596,
@@ -249,17 +249,6 @@
       "ts": "2026-11-23",
       "cv_pdf": "https://drive.google.com/file/d/1gRH6esg_SzQBK22dDpnQCr64ZmJfkOKe/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1rH2SqbF6QKLhZk7nfABiV1udHqc-Fikx/view?usp=drivesdk"
-     },
-     {
-      "row": 10388,
-      "company": "LGT Capital Partners AG",
-      "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
-      "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
-      "score": "9",
-      "note": "listo para lanzar",
-      "ts": "2026-11-23",
-      "cv_pdf": "https://drive.google.com/file/d/1rKq7fAG9dym8rSQEVQI9hRYKRi-Xe9Dc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1NgV6M2M5vxoMVvF1UBUzEwrngTHwJvVp/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -267,8 +256,20 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10388,
+      "company": "LGT Capital Partners AG",
+      "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
+      "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-02T15:14:32",
+      "cv_pdf": "https://drive.google.com/file/d/1rKq7fAG9dym8rSQEVQI9hRYKRi-Xe9Dc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1NgV6M2M5vxoMVvF1UBUzEwrngTHwJvVp/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2215,13 +2216,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 152,
-   "runs_today": 5,
+   "runs": 153,
+   "runs_today": 6,
    "last": {
-    "row": 10529,
-    "company": "Gunvor SA",
-    "title": "Quantitative Analyst - Portfolio Optimization",
-    "started": "2026-12-02T10:37:26",
+    "row": 10388,
+    "company": "LGT Capital Partners AG",
+    "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
+    "started": "2026-12-02T15:14:32",
     "applied": false
    },
    "limit": {
@@ -2391,6 +2392,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10388,
+   "folder": "10388_lgt-capital-partners-ag-senior-investor",
+   "company": "LGT Capital Partners AG",
+   "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
+   "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
+   "lang": "en",
+   "started": "2026-12-02T15:14:32",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10529,
    "folder": "10529_gunvor-sa-quantitative-analyst-portfolio",
