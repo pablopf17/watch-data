@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T11:23:39",
+ "generated": "2026-12-02T11:29:44",
  "kpis": {
   "runs": 184,
   "done": 174,
@@ -21,8 +21,8 @@
   "claude_usage": {
    "h5": 34.0,
    "d7": 8.0,
-   "h5_reset": "2026-12-02T11:50:00.376763+00:00",
-   "d7_reset": "2026-12-02T17:00:00.376788+00:00",
+   "h5_reset": "2026-12-02T11:49:59.515854+00:00",
+   "d7_reset": "2026-12-02T16:59:59.515878+00:00",
    "stale": false,
    "n_pairs": 87,
    "cross": 0,
@@ -163,6 +163,17 @@
     "count": 9,
     "cards": [
      {
+      "row": 10596,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Forward-Deployed Engineer",
+      "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-11-27",
+      "cv_pdf": "https://drive.google.com/file/d/1JNUO-xdK78Ci515WkY99mXIIwu7G1k5a/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1BrYGew2IM_xDkA_Guckh8dPYhy9IWRO3/view?usp=drivesdk"
+     },
+     {
       "row": 10509,
       "company": "VAUDOISE ASSURANCES HOLDING SA",
       "title": "Responsable Portfolio Management Office - 80-100%",
@@ -238,17 +249,6 @@
       "ts": "2026-11-23",
       "cv_pdf": "https://drive.google.com/file/d/1gRH6esg_SzQBK22dDpnQCr64ZmJfkOKe/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1rH2SqbF6QKLhZk7nfABiV1udHqc-Fikx/view?usp=drivesdk"
-     },
-     {
-      "row": 10390,
-      "company": "Ernst & Young AG",
-      "title": "Manager Asset Management Audit",
-      "url": "https://www.jobagent.ch/job/manager-asset-management-audit/3257464b63",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-11-23",
-      "cv_pdf": "https://drive.google.com/file/d/13zFjaMReYkcSDxGoqfN1vNFWgCY761WA/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1AtQkb0DZxKwtNrqzCCOGL4Va0UEYV209/view?usp=drivesdk"
      },
      {
       "row": 10388,
@@ -1507,9 +1507,7 @@
       "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-02T08:51:10",
-      "cv_pdf": "https://drive.google.com/file/d/1iGZ_4TlFXfGPJMi720_mU0LMD6M8zlTw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1O_TQOZvKiNlDoTMRWMQ56sB503OZCKpn/view?usp=drivesdk"
+      "ts": "2026-12-02T08:51:10"
      },
      {
       "row": 8206,
