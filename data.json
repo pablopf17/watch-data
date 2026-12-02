@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-02T10:40:41",
+ "generated": "2026-12-02T10:46:41",
  "kpis": {
   "runs": 184,
-  "done": 173,
-  "ok": 73,
-  "ok_pct": 42.2,
+  "done": 174,
+  "ok": 74,
+  "ok_pct": 42.5,
   "applied": 46,
   "blocked": 78,
   "manual": 29,
-  "manual_pct": 16.8,
+  "manual_pct": 16.7,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.4,
+  "p90_min": 13.3,
   "per_hour": 6.0,
   "median_gap_min": 10.0,
   "last_24h": 5,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 32.0,
+   "h5": 34.0,
    "d7": 8.0,
-   "h5_reset": "2026-12-02T11:50:00.295695+00:00",
-   "d7_reset": "2026-12-02T17:00:00.295717+00:00",
+   "h5_reset": "2026-12-02T11:50:00.247321+00:00",
+   "d7_reset": "2026-12-02T17:00:00.247346+00:00",
    "stale": false,
-   "n_pairs": 86,
+   "n_pairs": 87,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.57,
-   "tokens_per_cand_m": 0.92
+   "mean_h5": 5.59,
+   "tokens_per_cand_m": 0.93
   }
  },
  "per_day": [
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-02",
    "runs": 5,
-   "ok": 3,
+   "ok": 4,
    "applied": 1,
    "blocked": 1
   }
@@ -267,7 +267,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 10,
     "cards": [
      {
       "row": 10529,
@@ -275,19 +282,11 @@
       "title": "Quantitative Analyst - Portfolio Optimization",
       "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-02T10:37:26",
       "cv_pdf": "https://drive.google.com/file/d/1-M6KyThhBX4fLTLStzUUEj5LSXuuyiBx/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/10OsYoToyqbxAkMjtYbqT4UFKlbkdbaPK/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 9,
-    "cards": [
+     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2402,24 +2401,24 @@
    "url": "https://www.jobagent.ch/job/quantitative-analyst-portfolio-optimization/32574e5537",
    "lang": "en",
    "started": "2026-12-02T10:37:26",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-02T10:42:29",
+   "dur_min": 5.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 2,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 2,
+   "avisos": 5,
+   "verify_ok": true
   },
   {
    "row": 10543,
