@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:59:40",
+ "generated": "2026-12-02T17:29:40",
  "kpis": {
   "runs": 185,
   "done": 175,
@@ -160,8 +160,41 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 8,
+    "count": 11,
     "cards": [
+     {
+      "row": 10674,
+      "company": "SpeciTec SA",
+      "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-02",
+      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
+     },
+     {
+      "row": 10671,
+      "company": "Lenz & Staehelin",
+      "title": "Data Analyst RH & Finance (H/F) - Genève",
+      "url": "https://www.jobup.ch/fr/emplois/detail/c13a4777-037e-49c3-becd-90613daa370c",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-02",
+      "cv_pdf": "https://drive.google.com/file/d/1p_KBRyGbaPv7IHwi4tgXNTekctz8L9_j/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1UxfR99dqFiwhyaFSnYgjMLjNah1LnuKm/view?usp=drivesdk"
+     },
+     {
+      "row": 10648,
+      "company": "BDO AG",
+      "title": "Auditor IT Senior (f/h/d) à 80-100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-02",
+      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
+     },
      {
       "row": 10596,
       "company": "Banque Pictet & Cie SA",
@@ -2207,7 +2240,7 @@
     "more": 0
    }
   ],
-  "total": 192
+  "total": 195
  },
  "engines": [
   {
