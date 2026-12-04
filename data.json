@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:58:32",
+ "generated": "2026-12-04T07:04:35",
  "kpis": {
   "runs": 185,
   "done": 175,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 11,
+    "count": 10,
     "cards": [
+     {
+      "row": 10776,
+      "company": "Bank Syz",
+      "title": "Regulatory Reporting Specialist",
+      "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-03",
+      "cv_pdf": "https://drive.google.com/file/d/1OIBZ5bSiVv1DErb9DTAA3h-V_2l8UBWv/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1R4EC_6RUweu6VhKojvjA6J9seJnVEXXS/view?usp=drivesdk"
+     },
      {
       "row": 10674,
       "company": "SpeciTec SA",
@@ -218,17 +229,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
      },
      {
-      "row": 10501,
-      "company": "",
-      "title": "Manager, Global Controls & Obligations Management Jobgether &middot; Switzerland (Remote) Easy Apply",
-      "url": "https://www.linkedin.com/jobs/view/4494910286",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-11-26",
-      "cv_pdf": "https://drive.google.com/file/d/1ay-6VGZZBT2oP4LNTk1AEuL6WwfSsIRg/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1cttlflj6dI7N3uffoJyAJFGHq6uy6qMT/view?usp=drivesdk"
-     },
-     {
       "row": 10452,
       "company": "EY Suisse",
       "title": "Assistant(e) Asset Management Audit",
@@ -271,17 +271,6 @@
       "ts": "2026-11-23",
       "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
-     },
-     {
-      "row": 10391,
-      "company": "Ernst & Young AG",
-      "title": "Assistant(e) Asset Management Audit",
-      "url": "https://www.jobagent.ch/job/assistant-e-asset-management-audit/3257464b51",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-11-23",
-      "cv_pdf": "https://drive.google.com/file/d/1gRH6esg_SzQBK22dDpnQCr64ZmJfkOKe/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1rH2SqbF6QKLhZk7nfABiV1udHqc-Fikx/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -2240,7 +2229,7 @@
     "more": 0
    }
   ],
-  "total": 195
+  "total": 194
  },
  "engines": [
   {
