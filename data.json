@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:10:43",
+ "generated": "2026-12-04T12:10:29",
  "kpis": {
   "runs": 185,
   "done": 175,
@@ -392,7 +392,7 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 100,
+    "count": 99,
     "cards": [
      {
       "row": 10543,
@@ -415,17 +415,6 @@
       "ts": "2026-12-02T07:57:04",
       "cv_pdf": "https://drive.google.com/file/d/1qruKhWcCnQWf3eooDFeGDMWg3D7rRU-u/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1kctgyRUHvW_T_NrzDErPozmmqZkmS7gd/view?usp=drivesdk"
-     },
-     {
-      "row": 10458,
-      "company": "SpeciTec SA",
-      "title": "Compliance Officer — Mission temporaire de 4 mois",
-      "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
-      "score": "",
-      "note": "con respuesta · pasada paró en 3 avisos",
-      "ts": "2026-12-02T07:53:54",
-      "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
      },
      {
       "row": 8106,
@@ -1498,7 +1487,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 75,
+    "count": 76,
     "cards": [
      {
       "row": 10388,
@@ -1530,6 +1519,17 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-12-02T08:51:10"
+     },
+     {
+      "row": 10458,
+      "company": "SpeciTec SA",
+      "title": "Compliance Officer — Mission temporaire de 4 mois",
+      "url": "https://www.jobup.ch/fr/emplois/detail/0dc98e7e-6773-4ba1-905f-511831d60eb8",
+      "score": "",
+      "note": "descartada",
+      "ts": "2026-12-02T07:53:54",
+      "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
      },
      {
       "row": 8206,
@@ -2395,8 +2395,8 @@
     "title": "Compliance Officer — Mission temporaire de 4 mois",
     "score": 10,
     "domain": "jobup.ch",
-    "state": "sent",
-    "note": "enviada (tracker)",
+    "state": "review",
+    "note": "3 avisos",
     "dur_s": 190
    },
    {
