@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:57:44",
+ "generated": "2026-12-05T15:45:43",
  "kpis": {
   "runs": 185,
   "done": 175,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 10,
+    "count": 11,
     "cards": [
+     {
+      "row": 10805,
+      "company": "SpeciTec SA",
+      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+      "score": "9",
+      "note": "listo para lanzar",
+      "ts": "2026-12-05",
+      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
+     },
      {
       "row": 10776,
       "company": "Bank Syz",
@@ -2229,7 +2240,7 @@
     "more": 0
    }
   ],
-  "total": 194
+  "total": 195
  },
  "engines": [
   {
