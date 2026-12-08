@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T12:00:45",
+ "generated": "2026-12-08T12:48:41",
  "kpis": {
   "runs": 185,
   "done": 175,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 11,
+    "count": 12,
     "cards": [
+     {
+      "row": 10864,
+      "company": "",
+      "title": "Business Analyst - Secteur Luxe",
+      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-06",
+      "cv_pdf": "https://drive.google.com/file/d/1tks6t98xkzF0ab_AyS4FVSyvLnCAMOhi/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/11eCGuAWErpVON09NJakGXB9rVC77BnZc/view?usp=drivesdk"
+     },
      {
       "row": 10805,
       "company": "SpeciTec SA",
@@ -2240,7 +2251,7 @@
     "more": 0
    }
   ],
-  "total": 195
+  "total": 196
  },
  "engines": [
   {
