@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-10T11:34:41",
+ "generated": "2026-12-10T11:40:41",
  "kpis": {
-  "runs": 185,
-  "done": 175,
+  "runs": 187,
+  "done": 177,
   "ok": 74,
-  "ok_pct": 42.3,
+  "ok_pct": 41.8,
   "applied": 46,
   "blocked": 79,
   "manual": 29,
-  "manual_pct": 16.6,
+  "manual_pct": 16.4,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.3,
-  "per_hour": 5.77,
-  "median_gap_min": 10.4,
-  "last_24h": 0,
+  "p90_min": 13.1,
+  "per_hour": 6.0,
+  "median_gap_min": 10.0,
+  "last_24h": 2,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
@@ -24,23 +24,16 @@
    "h5_reset": null,
    "d7_reset": "2026-12-09T17:00:00+00:00",
    "stale": true,
-   "n_pairs": 88,
+   "n_pairs": 90,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.57,
-   "tokens_per_cand_m": 0.92
+   "mean_h5": 5.44,
+   "tokens_per_cand_m": 0.9
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-02",
-   "runs": 8,
-   "ok": 7,
-   "applied": 5,
-   "blocked": 0
-  },
   {
    "d": "2026-11-03",
    "runs": 9,
@@ -131,6 +124,13 @@
    "ok": 4,
    "applied": 1,
    "blocked": 2
+  },
+  {
+   "d": "2026-12-10",
+   "runs": 2,
+   "ok": 0,
+   "applied": 0,
+   "blocked": 0
   }
  ],
  "blockers": [
@@ -160,30 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 12,
+    "count": 10,
     "cards": [
-     {
-      "row": 10864,
-      "company": "",
-      "title": "Business Analyst - Secteur Luxe",
-      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-06",
-      "cv_pdf": "https://drive.google.com/file/d/1tks6t98xkzF0ab_AyS4FVSyvLnCAMOhi/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/11eCGuAWErpVON09NJakGXB9rVC77BnZc/view?usp=drivesdk"
-     },
-     {
-      "row": 10805,
-      "company": "SpeciTec SA",
-      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
-      "score": "9",
-      "note": "listo para lanzar",
-      "ts": "2026-12-05",
-      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
-     },
      {
       "row": 10776,
       "company": "Bank Syz",
@@ -1509,8 +1487,30 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 76,
+    "count": 78,
     "cards": [
+     {
+      "row": 10805,
+      "company": "SpeciTec SA",
+      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+      "score": "",
+      "note": "sin formulario",
+      "ts": "2026-12-10T11:39:09",
+      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
+     },
+     {
+      "row": 10864,
+      "company": "",
+      "title": "Business Analyst - Secteur Luxe",
+      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+      "score": "",
+      "note": "sin formulario",
+      "ts": "2026-12-10T11:36:57",
+      "cv_pdf": "https://drive.google.com/file/d/1tks6t98xkzF0ab_AyS4FVSyvLnCAMOhi/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/11eCGuAWErpVON09NJakGXB9rVC77BnZc/view?usp=drivesdk"
+     },
      {
       "row": 10388,
       "company": "LGT Capital Partners AG",
@@ -2259,13 +2259,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 153,
-   "runs_today": 0,
+   "runs": 155,
+   "runs_today": 2,
    "last": {
-    "row": 10388,
-    "company": "LGT Capital Partners AG",
-    "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
-    "started": "2026-12-02T15:14:32",
+    "row": 10805,
+    "company": "SpeciTec SA",
+    "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+    "started": "2026-12-10T11:39:09",
     "applied": false
    },
    "limit": {
@@ -2435,6 +2435,60 @@
   ]
  },
  "runs": [
+  {
+   "row": 10805,
+   "folder": "10805_specitec-sa-senior-credit-risk-analyst-p",
+   "company": "SpeciTec SA",
+   "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+   "lang": "en",
+   "started": "2026-12-10T11:39:09",
+   "finished": "2026-12-10T11:40:23",
+   "dur_min": 1.2,
+   "phase": "done",
+   "status": "TAILORED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": false
+  },
+  {
+   "row": 10864,
+   "folder": "10864_business-analyst-secteur-luxe",
+   "company": "",
+   "title": "Business Analyst - Secteur Luxe",
+   "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+   "lang": "fr",
+   "started": "2026-12-10T11:36:57",
+   "finished": "2026-12-10T11:38:03",
+   "dur_min": 1.1,
+   "phase": "done",
+   "status": "TAILORED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": false
+  },
   {
    "row": 10388,
    "folder": "10388_lgt-capital-partners-ag-senior-investor",
