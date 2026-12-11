@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:04:45",
+ "generated": "2026-12-11T07:11:45",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -2260,7 +2260,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 155,
-   "runs_today": 2,
+   "runs_today": 0,
    "last": {
     "row": 10805,
     "company": "SpeciTec SA",
