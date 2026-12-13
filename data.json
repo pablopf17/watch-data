@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:20:05",
+ "generated": "2026-12-13T20:26:02",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 17,
+    "count": 16,
     "cards": [
      {
       "row": 11064,
@@ -260,17 +260,6 @@
       "ts": "2026-12-02",
       "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
-     },
-     {
-      "row": 10671,
-      "company": "Lenz & Staehelin",
-      "title": "Data Analyst RH & Finance (H/F) - Genève",
-      "url": "https://www.jobup.ch/fr/emplois/detail/c13a4777-037e-49c3-becd-90613daa370c",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-02",
-      "cv_pdf": "https://drive.google.com/file/d/1p_KBRyGbaPv7IHwi4tgXNTekctz8L9_j/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1UxfR99dqFiwhyaFSnYgjMLjNah1LnuKm/view?usp=drivesdk"
      },
      {
       "row": 10648,
@@ -1964,9 +1953,7 @@
       "url": "https://www.linkedin.com/jobs/view/4478702740/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-11-05T16:21:47",
-      "cv_pdf": "https://drive.google.com/file/d/1xWa_3JuUWkPbjXtMSsIdDraVb6HgHSvJ/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1teeAJLJgT4_JDR4qVFIwcpJW5D9sVRU7/view?usp=drivesdk"
+      "ts": "2026-11-05T16:21:47"
      },
      {
       "row": 8456,
@@ -2328,7 +2315,7 @@
     "more": 0
    }
   ],
-  "total": 203
+  "total": 202
  },
  "engines": [
   {
