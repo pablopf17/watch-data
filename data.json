@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:20:04",
+ "generated": "2026-12-13T14:26:07",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -22,7 +22,7 @@
    "h5": 0.0,
    "d7": 4.0,
    "h5_reset": null,
-   "d7_reset": "2026-12-16T17:00:00.083592+00:00",
+   "d7_reset": "2026-12-16T16:59:59.749050+00:00",
    "stale": false,
    "n_pairs": 90,
    "cross": 0,
@@ -160,8 +160,85 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 10,
+    "count": 17,
     "cards": [
+     {
+      "row": 11064,
+      "company": "Page Group Switzerland",
+      "title": "Client & Data Performance Manager - 6 months",
+      "url": "https://www.jobup.ch/fr/emplois/detail/aa07eb8c-0be0-4655-a963-07dc2fdb5f0d",
+      "score": "9",
+      "note": "listo para lanzar",
+      "ts": "2026-12-13",
+      "cv_pdf": "https://drive.google.com/file/d/1nq2JCFhhfxJ-XBnfq__lOhcQ_68UjM4v/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1D5ZJZErkZKvvK1Tjp3yXWw0TfRLyhJdN/view?usp=drivesdk"
+     },
+     {
+      "row": 11048,
+      "company": "Academic Work Switzerland SA",
+      "title": "AI Solutions Analyst à 100% pour une banque privée !",
+      "url": "https://www.jobup.ch/fr/emplois/detail/fc01ad1f-a5a2-49c8-aa30-9c1dbb5942eb",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-13",
+      "cv_pdf": "https://drive.google.com/file/d/1WjPNCKfx13Kxp18l6hx2t-YTu_GW4Upo/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1m9-06HmTzi6FMzKwKxPAjW7lOkVxRuTB/view?usp=drivesdk"
+     },
+     {
+      "row": 11042,
+      "company": "SpeciTec SA",
+      "title": "Compliance Officer – Onboarding & AML/KYC - CDI 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/714c5e25-6634-4867-a0dd-2b8189f4fdcc",
+      "score": "9",
+      "note": "listo para lanzar",
+      "ts": "2026-12-13",
+      "cv_pdf": "https://drive.google.com/file/d/14V6z_5036x9H0dhi5UclsTzoIB7jpvKw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/100ZtObVuN4uq-zB31LrL9ATq5Ip3wDjL/view?usp=drivesdk"
+     },
+     {
+      "row": 10967,
+      "company": "EY Suisse",
+      "title": "Senior in Financial Investigation and Compliance",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-in-Financial-Investigation-and-Compliance-1212/1464309333/",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-09",
+      "cv_pdf": "https://drive.google.com/file/d/1bfuZ4W0J7RMhzVrNRe1vRtGtoBL3w3FZ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1OzTi4HYFYqyioKAvxwXXUCOxBfSZz0YS/view?usp=drivesdk"
+     },
+     {
+      "row": 10952,
+      "company": "Raiffeisen Schweiz Genossenschaft",
+      "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+      "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-09",
+      "cv_pdf": "https://drive.google.com/file/d/1o7aU8pMjZH4cVfMsxDo-VfxYdL8uFOew/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1CX777lA3ksaTLCJAzj1tAo6hn-RSyZFj/view?usp=drivesdk"
+     },
+     {
+      "row": 10937,
+      "company": "CACEIS (Switzerland) SA",
+      "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
+      "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-09",
+      "cv_pdf": "https://drive.google.com/file/d/1dAvRmCe0u508cjSwsiMfbNNQsFzT1oY8/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1e6Sfc_k6QS0XnjgqWIfqebUx9CdX99VM/view?usp=drivesdk"
+     },
+     {
+      "row": 10932,
+      "company": "Banque Cantonale de Genève, Lancy-Centre",
+      "title": "Spécialiste Compliance front",
+      "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-08",
+      "cv_pdf": "https://drive.google.com/file/d/1P7RHUho8ocWjkllblU5kaZ06jnw5zwJg/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1Ebbg9c7S1QwOzD0xaCQxvqHoH3iKaIDL/view?usp=drivesdk"
+     },
      {
       "row": 10776,
       "company": "Bank Syz",
@@ -2251,7 +2328,7 @@
     "more": 0
    }
   ],
-  "total": 196
+  "total": 203
  },
  "engines": [
   {
