@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:26:03",
+ "generated": "2026-12-14T09:00:25",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -19,11 +19,11 @@
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 0.0,
+   "h5": 4.0,
    "d7": 4.0,
-   "h5_reset": null,
-   "d7_reset": "2026-12-16T16:59:59.693004+00:00",
-   "stale": true,
+   "h5_reset": "2026-12-14T12:40:00.378268+00:00",
+   "d7_reset": "2026-12-16T17:00:00.378285+00:00",
+   "stale": false,
    "n_pairs": 90,
    "cross": 0,
    "median_h5": 4.0,
@@ -2345,7 +2345,7 @@
    "engine": "hermes",
    "label": "Hermes",
    "cli": true,
-   "cli_path": "C:\\Users\\pablo\\AppData\\Local\\hermes\\installs\\45a1e63053eff63d\\environments\\a59e18377d224732a93272ab996f94ff\\venv\\Scripts\\hermes.EXE",
+   "cli_path": "C:\\Users\\pablo\\AppData\\Local\\hermes\\hermes-agent\\.hermes\\bin\\hermes.EXE",
    "runs": 16,
    "runs_today": 0,
    "last": {
