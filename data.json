@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:07:55",
+ "generated": "2026-12-14T21:13:55",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 16,
+    "count": 17,
     "cards": [
+     {
+      "row": 11102,
+      "company": "Vyntra Switzerland SA",
+      "title": "Fraud Intelligence Analyst Full-Time",
+      "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-14",
+      "cv_pdf": "https://drive.google.com/file/d/1aqpjFcAxCaVyD9KakZ7YzNIKzrFZeUmC/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1B5Y5j4ucKIB41brjW-fzNu0vh7iPdA20/view?usp=drivesdk"
+     },
      {
       "row": 11064,
       "company": "Page Group Switzerland",
@@ -2315,7 +2326,7 @@
     "more": 0
    }
   ],
-  "total": 202
+  "total": 203
  },
  "engines": [
   {
