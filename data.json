@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:55:13",
+ "generated": "2026-12-15T18:14:07",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 18,
+    "count": 19,
     "cards": [
+     {
+      "row": 11140,
+      "company": "",
+      "title": "Portfolio Analysis Group - Project Management Analyst JPMorganChase &middot; Geneva (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4490196216",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-15",
+      "cv_pdf": "https://drive.google.com/file/d/1HyuSWOz7F905g1p6xSyRoNxxr4lBlEQD/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/10Gke_KbCptHpDuPbLQ-xHx6zqfZPgG79/view?usp=drivesdk"
+     },
      {
       "row": 11102,
       "company": "Vyntra Switzerland SA",
@@ -2337,7 +2348,7 @@
     "more": 0
    }
   ],
-  "total": 204
+  "total": 205
  },
  "engines": [
   {
