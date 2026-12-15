@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:32:05",
+ "generated": "2026-12-16T00:20:08",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 19,
+    "count": 21,
     "cards": [
+     {
+      "row": 11142,
+      "company": "HSBC PB Services (Suisse) SA",
+      "title": "Market Delivery Lead - 70238",
+      "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-15",
+      "cv_pdf": "https://drive.google.com/file/d/1GrVfD50mYznjljLpjaX-ROC2DQ92CPTc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1HsCnXWqpx79YGdvwhtVGfmK4FGIYighX/view?usp=drivesdk"
+     },
      {
       "row": 11140,
       "company": "",
@@ -172,6 +183,17 @@
       "ts": "2026-12-15",
       "cv_pdf": "https://drive.google.com/file/d/1HyuSWOz7F905g1p6xSyRoNxxr4lBlEQD/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/10Gke_KbCptHpDuPbLQ-xHx6zqfZPgG79/view?usp=drivesdk"
+     },
+     {
+      "row": 11129,
+      "company": "Orange Business Switzerland AG",
+      "title": "Senior Data Governance & Data Modelling Consultant",
+      "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-15",
+      "cv_pdf": "https://drive.google.com/file/d/1xRSbtZjmB_vJ1rNwyoYqV5a0_LyxtoAK/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1RpwXCL2CDIQ_zqVlNswxIjqk3sJs4a7h/view?usp=drivesdk"
      },
      {
       "row": 11102,
@@ -2348,7 +2370,7 @@
     "more": 0
    }
   ],
-  "total": 205
+  "total": 207
  },
  "engines": [
   {
