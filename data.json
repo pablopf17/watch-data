@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:04:16",
+ "generated": "2026-12-16T18:22:10",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 22,
+    "count": 21,
     "cards": [
+     {
+      "row": 11188,
+      "company": "F. Hoffmann-La Roche AG",
+      "title": "Strategy & Portfolio Analyst",
+      "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-16",
+      "cv_pdf": "https://drive.google.com/file/d/1mhRyqWe4PNyh0j4x-t8cIJekeGWgsN9g/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1KrCt0vTHXW0na6dqB8eaXVVvJVLumHwA/view?usp=drivesdk"
+     },
      {
       "row": 11179,
       "company": "LOTUS Partners Sàrl",
@@ -229,17 +240,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1iGaAqaOmtebR4w7c3QBFDy1DhtZLCx5t/view?usp=drivesdk"
      },
      {
-      "row": 11064,
-      "company": "Page Group Switzerland",
-      "title": "Client & Data Performance Manager - 6 months",
-      "url": "https://www.jobup.ch/fr/emplois/detail/aa07eb8c-0be0-4655-a963-07dc2fdb5f0d",
-      "score": "9",
-      "note": "listo para lanzar",
-      "ts": "2026-12-13",
-      "cv_pdf": "https://drive.google.com/file/d/1nq2JCFhhfxJ-XBnfq__lOhcQ_68UjM4v/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1D5ZJZErkZKvvK1Tjp3yXWw0TfRLyhJdN/view?usp=drivesdk"
-     },
-     {
       "row": 11048,
       "company": "Academic Work Switzerland SA",
       "title": "AI Solutions Analyst à 100% pour une banque privée !",
@@ -249,17 +249,6 @@
       "ts": "2026-12-13",
       "cv_pdf": "https://drive.google.com/file/d/1WjPNCKfx13Kxp18l6hx2t-YTu_GW4Upo/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1m9-06HmTzi6FMzKwKxPAjW7lOkVxRuTB/view?usp=drivesdk"
-     },
-     {
-      "row": 11042,
-      "company": "SpeciTec SA",
-      "title": "Compliance Officer – Onboarding & AML/KYC - CDI 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/714c5e25-6634-4867-a0dd-2b8189f4fdcc",
-      "score": "9",
-      "note": "listo para lanzar",
-      "ts": "2026-12-13",
-      "cv_pdf": "https://drive.google.com/file/d/14V6z_5036x9H0dhi5UclsTzoIB7jpvKw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/100ZtObVuN4uq-zB31LrL9ATq5Ip3wDjL/view?usp=drivesdk"
      },
      {
       "row": 10967,
@@ -2381,7 +2370,7 @@
     "more": 0
    }
   ],
-  "total": 208
+  "total": 207
  },
  "engines": [
   {
