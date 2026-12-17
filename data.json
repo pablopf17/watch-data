@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-17T17:17:05",
+ "generated": "2026-12-17T17:23:06",
  "kpis": {
-  "runs": 193,
+  "runs": 194,
   "done": 183,
   "ok": 76,
   "ok_pct": 41.5,
   "applied": 48,
   "blocked": 83,
-  "manual": 32,
-  "manual_pct": 17.5,
-  "median_min": 4.5,
+  "manual": 31,
+  "manual_pct": 16.9,
+  "median_min": 4.4,
   "median_min_ok": 5.7,
   "median_min_applied": 6.2,
-  "p90_min": 13.5,
-  "per_hour": 5.5,
-  "median_gap_min": 10.9,
-  "last_24h": 6,
+  "p90_min": 13.4,
+  "per_hour": 5.56,
+  "median_gap_min": 10.8,
+  "last_24h": 7,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 7.0,
+   "h5": 10.0,
    "d7": 11.0,
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 107,
+   "n_pairs": 108,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.8,
-   "tokens_per_cand_m": 0.8
+   "mean_h5": 4.77,
+   "tokens_per_cand_m": 0.79
   }
  },
  "per_day": [
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-17",
-   "runs": 6,
+   "runs": 7,
    "ok": 2,
    "applied": 2,
-   "blocked": 4
+   "blocked": 5
   }
  ],
  "blockers": [
@@ -140,11 +140,11 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 25
+   "n": 24
   },
   {
    "reason": "otro",
-   "n": 8
+   "n": 9
   },
   {
    "reason": "captcha",
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 18,
+    "count": 17,
     "cards": [
-     {
-      "row": 11179,
-      "company": "LOTUS Partners Sàrl",
-      "title": "Operational Risk Officer",
-      "url": "https://www.jobagent.ch/mail/job/3257783134/34465947",
-      "score": "9",
-      "note": "listo para lanzar",
-      "ts": "2026-12-16",
-      "cv_pdf": "https://drive.google.com/file/d/1cO4ehsurhh7rLaE8CldApii2Je9axWZ7/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1tTB98p-pZrmF15j9b0bpNj58jGeLDBJv/view?usp=drivesdk"
-     },
      {
       "row": 11142,
       "company": "HSBC PB Services (Suisse) SA",
@@ -366,8 +355,20 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10450,
+      "company": "EY Suisse",
+      "title": "Senior Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-17T17:19:51",
+      "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -375,6 +376,17 @@
     "label": "🟠 Revisión · necesitan a Pablo",
     "count": 11,
     "cards": [
+     {
+      "row": 11179,
+      "company": "LOTUS Partners Sàrl",
+      "title": "Operational Risk Officer",
+      "url": "https://www.jobagent.ch/mail/job/3257783134/34465947",
+      "score": "",
+      "note": "2fa",
+      "ts": "2026-12-17T17:17:56",
+      "cv_pdf": "https://drive.google.com/file/d/1cO4ehsurhh7rLaE8CldApii2Je9axWZ7/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1tTB98p-pZrmF15j9b0bpNj58jGeLDBJv/view?usp=drivesdk"
+     },
      {
       "row": 11223,
       "company": "Grant Thornton Advisory AG",
@@ -385,17 +397,6 @@
       "ts": "2026-12-17T13:30:15",
       "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
-     },
-     {
-      "row": 10450,
-      "company": "EY Suisse",
-      "title": "Senior Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-12-17T11:49:06",
-      "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
      },
      {
       "row": 8142,
@@ -2411,14 +2412,14 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 161,
-   "runs_today": 6,
+   "runs": 162,
+   "runs_today": 7,
    "last": {
-    "row": 11188,
-    "company": "F. Hoffmann-La Roche AG",
-    "title": "Strategy & Portfolio Analyst",
-    "started": "2026-12-17T16:58:37",
-    "applied": true
+    "row": 10450,
+    "company": "EY Suisse",
+    "title": "Senior Asset Management Audit",
+    "started": "2026-12-17T17:19:51",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2588,6 +2589,60 @@
  },
  "runs": [
   {
+   "row": 10450,
+   "folder": "10450_ey-suisse-senior-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Senior Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
+   "lang": "en",
+   "started": "2026-12-17T17:19:51",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
+  {
+   "row": 11179,
+   "folder": "11179_lotus-partners-sarl-operational-risk-off",
+   "company": "LOTUS Partners Sàrl",
+   "title": "Operational Risk Officer",
+   "url": "https://www.jobagent.ch/mail/job/3257783134/34465947",
+   "lang": "en",
+   "started": "2026-12-17T17:17:56",
+   "finished": "2026-12-17T17:18:59",
+   "dur_min": 1.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "2fa",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
+  {
    "row": 11188,
    "folder": "11188_f-hoffmann-la-roche-ag-strategy-portfoli",
    "company": "F. Hoffmann-La Roche AG",
@@ -2693,33 +2748,6 @@
    "required_missing": 3,
    "needs_approval": 1,
    "avisos": 4,
-   "verify_ok": false
-  },
-  {
-   "row": 10450,
-   "folder": "10450_ey-suisse-senior-asset-management-audit",
-   "company": "EY Suisse",
-   "title": "Senior Asset Management Audit",
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
-   "lang": "en",
-   "started": "2026-12-17T11:49:06",
-   "finished": "2026-12-17T16:52:25",
-   "dur_min": 303.3,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 5,
    "verify_ok": false
   },
   {
