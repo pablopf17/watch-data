@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:29:10",
+ "generated": "2026-12-17T21:35:01",
  "kpis": {
   "runs": 196,
   "done": 186,
@@ -23,7 +23,7 @@
    "d7": 12.0,
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 116,
    "cross": 0,
    "median_h5": 4.0,
@@ -342,7 +342,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T21:29:10"
+      "ts": "2026-12-17T21:35:01"
      }
     ],
     "more": 0
