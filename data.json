@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-17T10:41:02",
+ "generated": "2026-12-17T10:47:03",
  "kpis": {
   "runs": 188,
-  "done": 178,
-  "ok": 75,
-  "ok_pct": 42.1,
+  "done": 177,
+  "ok": 74,
+  "ok_pct": 41.8,
   "applied": 46,
   "blocked": 79,
   "manual": 29,
-  "manual_pct": 16.3,
+  "manual_pct": 16.4,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.0,
+  "p90_min": 13.1,
   "per_hour": 6.0,
   "median_gap_min": 10.0,
   "last_24h": 1,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 25.0,
-   "d7": 3.0,
+   "h5": 33.0,
+   "d7": 4.0,
    "h5_reset": "2026-12-17T10:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-17",
    "runs": 1,
-   "ok": 1,
+   "ok": 0,
    "applied": 0,
    "blocked": 0
   }
@@ -421,14 +421,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 10,
+    "count": 1,
     "cards": [
      {
       "row": 11052,
@@ -436,11 +429,19 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "8 avisos",
-      "ts": "2026-12-17T10:24:09",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-17T10:42:54",
       "cv_pdf": "https://drive.google.com/file/d/1t0baCwf6-vEZp4R7RxUoLy0bRVK2vSkv/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1dF77YHy2Qs7QE1rBFuJXIvFWXHeTrtO_/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 9,
+    "cards": [
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2417,7 +2418,7 @@
     "row": 11052,
     "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
     "title": "Business Analyst Finance & Achats",
-    "started": "2026-12-17T10:24:09",
+    "started": "2026-12-17T10:42:54",
     "applied": false
    },
    "limit": {
@@ -2594,16 +2595,16 @@
    "title": "Business Analyst Finance & Achats",
    "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
    "lang": "fr",
-   "started": "2026-12-17T10:24:09",
-   "finished": "2026-12-17T10:27:23",
-   "dur_min": 3.2,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
+   "started": "2026-12-17T10:42:54",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": true,
+   "ok": false,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
