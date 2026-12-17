@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-17T12:58:59",
+ "generated": "2026-12-17T13:05:02",
  "kpis": {
   "runs": 190,
-  "done": 179,
+  "done": 180,
   "ok": 75,
-  "ok_pct": 41.9,
+  "ok_pct": 41.7,
   "applied": 47,
-  "blocked": 80,
+  "blocked": 81,
   "manual": 30,
-  "manual_pct": 16.8,
+  "manual_pct": 16.7,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.1,
@@ -19,18 +19,18 @@
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 2.0,
-   "d7": 9.0,
+   "h5": 8.0,
+   "d7": 10.0,
    "h5_reset": "2026-12-17T15:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 96,
+   "n_pairs": 97,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.28,
-   "tokens_per_cand_m": 0.88
+   "mean_h5": 5.23,
+   "tokens_per_cand_m": 0.87
   }
  },
  "per_day": [
@@ -130,13 +130,13 @@
    "runs": 3,
    "ok": 1,
    "applied": 1,
-   "blocked": 1
+   "blocked": 2
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 44
+   "n": 45
   },
   {
    "reason": "login / cuenta",
@@ -399,20 +399,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 11140,
-      "company": "",
-      "title": "Portfolio Analysis Group - Project Management Analyst JPMorganChase &middot; Geneva (On-site)",
-      "url": "https://www.linkedin.com/jobs/view/4490196216",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-17T12:58:00",
-      "cv_pdf": "https://drive.google.com/file/d/1HyuSWOz7F905g1p6xSyRoNxxr4lBlEQD/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/10Gke_KbCptHpDuPbLQ-xHx6zqfZPgG79/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -1642,8 +1630,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 78,
+    "count": 79,
     "cards": [
+     {
+      "row": 11140,
+      "company": "",
+      "title": "Portfolio Analysis Group - Project Management Analyst JPMorganChase &middot; Geneva (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4490196216",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-17T12:58:00",
+      "cv_pdf": "https://drive.google.com/file/d/1HyuSWOz7F905g1p6xSyRoNxxr4lBlEQD/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/10Gke_KbCptHpDuPbLQ-xHx6zqfZPgG79/view?usp=drivesdk"
+     },
      {
       "row": 10805,
       "company": "SpeciTec SA",
@@ -2596,24 +2595,24 @@
    "url": "https://www.linkedin.com/jobs/view/4490196216",
    "lang": "en",
    "started": "2026-12-17T12:58:00",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-17T12:59:54",
+   "dur_min": 1.9,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "directo",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
   },
   {
    "row": 10450,
