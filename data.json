@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:16:59",
+ "generated": "2026-12-17T19:22:59",
  "kpis": {
   "runs": 196,
   "done": 186,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 114,
+   "n_pairs": 115,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.65,
+   "mean_h5": 4.61,
    "tokens_per_cand_m": 0.77
   }
  },
@@ -342,7 +342,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T19:16:59"
+      "ts": "2026-12-17T19:22:59"
      }
     ],
     "more": 0
@@ -359,7 +359,7 @@
       "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
       "score": "",
       "note": "captcha",
-      "ts": "2026-12-17T19:09:27",
+      "ts": "2026-12-17T19:20:47",
       "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
      },
@@ -2423,7 +2423,7 @@
     "row": 10648,
     "company": "BDO AG",
     "title": "Auditor IT Senior (f/h/d) à 80-100%",
-    "started": "2026-12-17T19:09:27",
+    "started": "2026-12-17T19:20:47",
     "applied": false
    },
    "limit": {
@@ -2613,12 +2613,12 @@
    "title": "Auditor IT Senior (f/h/d) à 80-100%",
    "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
    "lang": "fr",
-   "started": "2026-12-17T19:09:27",
-   "finished": "2026-12-17T19:12:52",
-   "dur_min": 3.4,
+   "started": "2026-12-17T19:20:47",
+   "finished": "2026-12-17T19:22:33",
+   "dur_min": 1.8,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "captcha",
    "manual": true,
