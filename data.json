@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-17T13:11:01",
+ "generated": "2026-12-17T13:22:59",
  "kpis": {
-  "runs": 190,
-  "done": 180,
+  "runs": 191,
+  "done": 181,
   "ok": 75,
-  "ok_pct": 41.7,
+  "ok_pct": 41.4,
   "applied": 47,
-  "blocked": 81,
+  "blocked": 82,
   "manual": 30,
-  "manual_pct": 16.7,
-  "median_min": 4.5,
+  "manual_pct": 16.6,
+  "median_min": 4.4,
   "median_min_ok": 5.7,
   "median_min_applied": 6.1,
-  "p90_min": 12.9,
-  "per_hour": 5.56,
-  "median_gap_min": 10.8,
-  "last_24h": 3,
+  "p90_min": 12.8,
+  "per_hour": 5.5,
+  "median_gap_min": 10.9,
+  "last_24h": 4,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
@@ -24,13 +24,13 @@
    "h5_reset": "2026-12-17T15:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 97,
+   "n_pairs": 98,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.23,
-   "tokens_per_cand_m": 0.87
+   "mean_h5": 5.17,
+   "tokens_per_cand_m": 0.86
   }
  },
  "per_day": [
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-17",
-   "runs": 3,
+   "runs": 4,
    "ok": 1,
    "applied": 1,
-   "blocked": 2
+   "blocked": 3
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 45
+   "n": 46
   },
   {
    "reason": "login / cuenta",
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 21,
+    "count": 20,
     "cards": [
-     {
-      "row": 11223,
-      "company": "Grant Thornton Advisory AG",
-      "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
-      "url": "https://www.jobs.ch/fr/offres-emplois/detail/05643e80-17df-412d-ad7c-f9bbd5ade201",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-12-17",
-      "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
-     },
      {
       "row": 11211,
       "company": "Swissquote Bank SA",
@@ -1630,8 +1619,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 79,
+    "count": 80,
     "cards": [
+     {
+      "row": 11223,
+      "company": "Grant Thornton Advisory AG",
+      "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
+      "url": "https://recruitingapp-2843.umantis.com/Vacancies/606/Application/New/1?lang=fre",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-17T13:17:18",
+      "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
+     },
      {
       "row": 11140,
       "company": "",
@@ -2411,13 +2411,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 158,
-   "runs_today": 3,
+   "runs": 159,
+   "runs_today": 4,
    "last": {
-    "row": 11140,
-    "company": "",
-    "title": "Portfolio Analysis Group - Project Management Analyst JPMorganChase &middot; Geneva (On-site)",
-    "started": "2026-12-17T12:58:00",
+    "row": 11223,
+    "company": "Grant Thornton Advisory AG",
+    "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
+    "started": "2026-12-17T13:17:18",
     "applied": false
    },
    "limit": {
@@ -2587,6 +2587,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11223,
+   "folder": "11223_grant-thornton-advisory-ag-senior-consul",
+   "company": "Grant Thornton Advisory AG",
+   "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
+   "url": "https://recruitingapp-2843.umantis.com/Vacancies/606/Application/New/1?lang=fre",
+   "lang": "en",
+   "started": "2026-12-17T13:17:18",
+   "finished": "2026-12-17T13:18:24",
+   "dur_min": 1.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11140,
    "folder": "11140_portfolio-analysis-group-project-managem",
