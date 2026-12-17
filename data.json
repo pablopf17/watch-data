@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-17T17:11:15",
+ "generated": "2026-12-17T17:17:05",
  "kpis": {
   "runs": 193,
   "done": 183,
-  "ok": 75,
-  "ok_pct": 41.0,
-  "applied": 47,
-  "blocked": 84,
+  "ok": 76,
+  "ok_pct": 41.5,
+  "applied": 48,
+  "blocked": 83,
   "manual": 32,
   "manual_pct": 17.5,
   "median_min": 4.5,
   "median_min_ok": 5.7,
-  "median_min_applied": 6.1,
-  "p90_min": 12.8,
+  "median_min_applied": 6.2,
+  "p90_min": 13.5,
   "per_hour": 5.5,
   "median_gap_min": 10.9,
   "last_24h": 6,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 5.0,
+   "h5": 7.0,
    "d7": 11.0,
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 106,
+   "stale": false,
+   "n_pairs": 107,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.83,
+   "mean_h5": 4.8,
    "tokens_per_cand_m": 0.8
   }
  },
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-17",
    "runs": 6,
-   "ok": 1,
-   "applied": 1,
-   "blocked": 5
+   "ok": 2,
+   "applied": 2,
+   "blocked": 4
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 26
+   "n": 25
   },
   {
    "reason": "otro",
@@ -373,19 +373,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
+    "count": 11,
     "cards": [
-     {
-      "row": 11188,
-      "company": "F. Hoffmann-La Roche AG",
-      "title": "Strategy & Portfolio Analyst",
-      "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
-      "score": "",
-      "note": "login",
-      "ts": "2026-12-17T16:58:37",
-      "cv_pdf": "https://drive.google.com/file/d/1mhRyqWe4PNyh0j4x-t8cIJekeGWgsN9g/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1KrCt0vTHXW0na6dqB8eaXVVvJVLumHwA/view?usp=drivesdk"
-     },
      {
       "row": 11223,
       "company": "Grant Thornton Advisory AG",
@@ -513,8 +502,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 100,
+    "count": 101,
     "cards": [
+     {
+      "row": 11188,
+      "company": "F. Hoffmann-La Roche AG",
+      "title": "Strategy & Portfolio Analyst",
+      "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
+      "score": "",
+      "note": "enviada · pasada paró en 7 avisos",
+      "ts": "2026-12-17T16:58:37",
+      "cv_pdf": "https://drive.google.com/file/d/1mhRyqWe4PNyh0j4x-t8cIJekeGWgsN9g/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1KrCt0vTHXW0na6dqB8eaXVVvJVLumHwA/view?usp=drivesdk"
+     },
      {
       "row": 11052,
       "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
@@ -2418,7 +2418,7 @@
     "company": "F. Hoffmann-La Roche AG",
     "title": "Strategy & Portfolio Analyst",
     "started": "2026-12-17T16:58:37",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2595,24 +2595,24 @@
    "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
    "lang": "en",
    "started": "2026-12-17T16:58:37",
-   "finished": "2026-12-17T17:07:23",
-   "dur_min": 8.8,
+   "finished": "2026-12-17T17:13:34",
+   "dur_min": 14.9,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "login",
+   "blocked": "",
    "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
+   "ok": true,
+   "applied": true,
+   "form_reached": true,
    "apply_path": "agregador",
-   "files_verified": 0,
+   "files_verified": 2,
    "files_total": 2,
-   "required_missing": 4,
-   "needs_approval": 1,
-   "avisos": 6,
-   "verify_ok": false
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 7,
+   "verify_ok": true
   },
   {
    "row": 11211,
