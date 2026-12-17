@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:35:01",
+ "generated": "2026-12-17T17:41:02",
  "kpis": {
   "runs": 194,
   "done": 183,
@@ -17,20 +17,20 @@
   "median_gap_min": 11.0,
   "last_24h": 7,
   "retries": 1,
-  "queue_pending": 10,
+  "queue_pending": 15,
   "claude_usage": {
-   "h5": 12.0,
+   "h5": 14.0,
    "d7": 11.0,
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 109,
+   "n_pairs": 110,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.76,
-   "tokens_per_cand_m": 0.79
+   "mean_h5": 4.72,
+   "tokens_per_cand_m": 0.78
   }
  },
  "per_day": [
@@ -207,17 +207,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1iGaAqaOmtebR4w7c3QBFDy1DhtZLCx5t/view?usp=drivesdk"
      },
      {
-      "row": 11048,
-      "company": "Academic Work Switzerland SA",
-      "title": "AI Solutions Analyst à 100% pour une banque privée !",
-      "url": "https://www.jobup.ch/fr/emplois/detail/fc01ad1f-a5a2-49c8-aa30-9c1dbb5942eb",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-13",
-      "cv_pdf": "https://drive.google.com/file/d/1WjPNCKfx13Kxp18l6hx2t-YTu_GW4Upo/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1m9-06HmTzi6FMzKwKxPAjW7lOkVxRuTB/view?usp=drivesdk"
-     },
-     {
       "row": 10967,
       "company": "EY Suisse",
       "title": "Senior in Financial Investigation and Compliance",
@@ -348,6 +337,17 @@
       "ts": "2026-11-23",
       "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
+     },
+     {
+      "row": 9850,
+      "company": "Swissquote",
+      "title": "Compliance Officer - Sanctions Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-11-13",
+      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -363,8 +363,8 @@
       "title": "Senior Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
       "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-17T17:34:38",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-17T17:36:07",
       "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
      }
@@ -374,7 +374,7 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 11,
+    "count": 10,
     "cards": [
      {
       "row": 11179,
@@ -408,17 +408,6 @@
       "ts": "2026-11-23T12:59:35",
       "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
-     },
-     {
-      "row": 8895,
-      "company": "Prolific",
-      "title": "Spanish - Fluent Speakers - AI Training",
-      "url": "https://www.linkedin.com/jobs/view/4481853698/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-23T12:51:52",
-      "cv_pdf": "https://drive.google.com/file/d/1ZmYvi2z8EM4BOHKBuyV_PxQq3_rhNvK5/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1regpD-lgnLGXFhaEq6nNBQmaINRHkx11/view?usp=drivesdk"
      },
      {
       "row": 8985,
@@ -1620,7 +1609,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 80,
+    "count": 81,
     "cards": [
      {
       "row": 11211,
@@ -1628,10 +1617,8 @@
       "title": "Regulatory Reporting Specialist",
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000160894874-regulatory-reporting-specialist",
       "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-17T16:56:28",
-      "cv_pdf": "https://drive.google.com/file/d/10sdH9wdJyEcHzoYgZzBHyUcfzxxIEjMs/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hl3y-88Lr2bMJv5_xzsVanYROJ5BaPqh/view?usp=drivesdk"
+      "note": "no disponible",
+      "ts": "2026-12-17T16:56:28"
      },
      {
       "row": 11140,
@@ -1716,6 +1703,15 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-11-23T12:55:12"
+     },
+     {
+      "row": 8895,
+      "company": "Prolific",
+      "title": "Spanish - Fluent Speakers - AI Training",
+      "url": "https://www.linkedin.com/jobs/view/4481853698/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-23T12:51:52"
      },
      {
       "row": 10306,
@@ -2418,7 +2414,7 @@
     "row": 10450,
     "company": "EY Suisse",
     "title": "Senior Asset Management Audit",
-    "started": "2026-12-17T17:34:38",
+    "started": "2026-12-17T17:36:07",
     "applied": false
    },
    "limit": {
@@ -2470,18 +2466,19 @@
  "queue": {
   "exists": true,
   "running": null,
-  "pending": 10,
+  "pending": 15,
   "counters": {
-   "pending": 10,
+   "pending": 15,
    "sent": 1,
    "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 0,
+   "stopped": 1
   },
   "config": {
-   "max": 1,
+   "max": 3,
    "min_score": 0,
    "engine": "claude",
    "timeout": 600,
@@ -2489,20 +2486,12 @@
   },
   "next": [
    {
-    "row": 10450,
-    "company": "EY Suisse",
-    "title": "Senior Asset Management Audit",
+    "row": 10596,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Forward-Deployed Engineer",
     "score": 10,
-    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
-    "domain": "careers.ey.com"
-   },
-   {
-    "row": 10388,
-    "company": "LGT Capital Partners AG",
-    "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
-    "score": 9,
-    "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
-    "domain": "jobagent.ch"
+    "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
+    "domain": "job-room.ch"
    },
    {
     "row": 10452,
@@ -2513,23 +2502,42 @@
     "domain": "careers.ey.com"
    },
    {
-    "row": 10391,
-    "company": "Ernst & Young AG",
-    "title": "Assistant(e) Asset Management Audit",
-    "score": 8,
-    "url": "https://www.jobagent.ch/job/assistant-e-asset-management-audit/3257464b51",
-    "domain": "jobagent.ch"
-   },
-   {
     "row": 10451,
     "company": "EY Suisse",
     "title": "Manager Asset Management Audit",
     "score": 8,
     "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
     "domain": "careers.ey.com"
+   },
+   {
+    "row": 10648,
+    "company": "BDO AG",
+    "title": "Auditor IT Senior (f/h/d) à 80-100%",
+    "score": 8,
+    "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
+    "domain": "jobup.ch"
+   },
+   {
+    "row": 10932,
+    "company": "Banque Cantonale de Genève, Lancy-Centre",
+    "title": "Spécialiste Compliance front",
+    "score": 8,
+    "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
+    "domain": "job-room.ch"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-17T17:36:41+01:00",
+    "row": 11095,
+    "company": "Dassault Aviation Business Services SA",
+    "title": "Analyste Qualité des Données / Référentiels Clients (h/f)",
+    "score": 10,
+    "domain": "jobagent.ch",
+    "state": "stopped",
+    "note": "fichero STOP detectado",
+    "dur_s": null
+   },
    {
     "ts": "2026-12-02T09:02:36+01:00",
     "row": 10543,
@@ -2573,17 +2581,6 @@
     "state": "review",
     "note": "3 avisos",
     "dur_s": 190
-   },
-   {
-    "ts": "2026-11-23T13:03:21+01:00",
-    "row": 8142,
-    "company": "Tudor Watch",
-    "title": "Data analyst",
-    "score": 6,
-    "domain": "linkedin.com",
-    "state": "blocked",
-    "note": "login",
-    "dur_s": 240
    }
   ]
  },
@@ -2595,10 +2592,10 @@
    "title": "Senior Asset Management Audit",
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
    "lang": "en",
-   "started": "2026-12-17T17:34:38",
+   "started": "2026-12-17T17:36:07",
    "finished": null,
    "dur_min": null,
-   "phase": "starting",
+   "phase": "running",
    "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
