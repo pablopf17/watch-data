@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-17T19:52:59",
+ "generated": "2026-12-17T19:58:58",
  "kpis": {
   "runs": 196,
   "done": 186,
-  "ok": 77,
-  "ok_pct": 41.4,
-  "applied": 49,
-  "blocked": 85,
+  "ok": 78,
+  "ok_pct": 41.9,
+  "applied": 50,
+  "blocked": 84,
   "manual": 32,
   "manual_pct": 17.2,
   "median_min": 4.5,
   "median_min_ok": 5.8,
-  "median_min_applied": 6.2,
-  "p90_min": 14.1,
+  "median_min_applied": 6.3,
+  "p90_min": 14.8,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
   "last_24h": 9,
   "retries": 1,
-  "queue_pending": 16,
+  "queue_pending": 15,
   "claude_usage": {
    "h5": 23.0,
    "d7": 12.0,
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-17",
    "runs": 9,
-   "ok": 3,
-   "applied": 3,
-   "blocked": 6
+   "ok": 4,
+   "applied": 4,
+   "blocked": 5
   }
  ],
  "blockers": [
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 10
+   "n": 9
   },
   {
    "reason": "captcha",
@@ -342,7 +342,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T19:52:59"
+      "ts": "2026-12-17T19:58:58"
      }
     ],
     "more": 0
@@ -350,19 +350,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
+    "count": 11,
     "cards": [
-     {
-      "row": 10648,
-      "company": "BDO AG",
-      "title": "Auditor IT Senior (f/h/d) à 80-100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
-      "score": "",
-      "note": "pestana_no_accesible",
-      "ts": "2026-12-17T19:20:47",
-      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
-     },
      {
       "row": 10596,
       "company": "Banque Pictet & Cie SA",
@@ -490,8 +479,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 102,
+    "count": 103,
     "cards": [
+     {
+      "row": 10648,
+      "company": "BDO AG",
+      "title": "Auditor IT Senior (f/h/d) à 80-100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
+      "score": "",
+      "note": "enviada · pasada paró en 6 avisos",
+      "ts": "2026-12-17T19:20:47",
+      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
+     },
      {
       "row": 10450,
       "company": "EY Suisse",
@@ -2424,7 +2424,7 @@
     "company": "BDO AG",
     "title": "Auditor IT Senior (f/h/d) à 80-100%",
     "started": "2026-12-17T19:20:47",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2488,10 +2488,10 @@
    "pid": 41756,
    "lane": 0
   },
-  "pending": 16,
+  "pending": 15,
   "counters": {
-   "pending": 16,
-   "sent": 0,
+   "pending": 15,
+   "sent": 1,
    "review": 0,
    "blocked": 0,
    "errors": 0,
@@ -2531,20 +2531,20 @@
     "domain": "careers.ey.com"
    },
    {
-    "row": 10648,
-    "company": "BDO AG",
-    "title": "Auditor IT Senior (f/h/d) à 80-100%",
-    "score": 8,
-    "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
-    "domain": "jobup.ch"
-   },
-   {
     "row": 10932,
     "company": "Banque Cantonale de Genève, Lancy-Centre",
     "title": "Spécialiste Compliance front",
     "score": 8,
     "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
     "domain": "job-room.ch"
+   },
+   {
+    "row": 11102,
+    "company": "Vyntra Switzerland SA",
+    "title": "Fraud Intelligence Analyst Full-Time",
+    "score": 8,
+    "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
+    "domain": "jobagent.ch"
    }
   ],
   "last": [
@@ -2614,23 +2614,23 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
    "lang": "fr",
    "started": "2026-12-17T19:20:47",
-   "finished": "2026-12-17T19:26:59",
-   "dur_min": 6.2,
+   "finished": "2026-12-17T19:53:59",
+   "dur_min": 33.2,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "pestana_no_accesible",
+   "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
+   "ok": true,
+   "applied": true,
    "form_reached": true,
    "apply_path": "agregador",
    "files_verified": 2,
-   "files_total": 4,
-   "required_missing": 2,
-   "needs_approval": 2,
-   "avisos": 8,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 6,
    "verify_ok": false
   },
   {
