@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T09:05:01",
+ "generated": "2026-12-17T09:53:02",
  "kpis": {
-  "runs": 187,
+  "runs": 188,
   "done": 177,
   "ok": 74,
   "ok_pct": 41.8,
@@ -15,7 +15,7 @@
   "p90_min": 13.1,
   "per_hour": 6.0,
   "median_gap_min": 10.0,
-  "last_24h": 0,
+  "last_24h": 1,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
@@ -34,13 +34,6 @@
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-03",
-   "runs": 9,
-   "ok": 5,
-   "applied": 3,
-   "blocked": 2
-  },
   {
    "d": "2026-11-04",
    "runs": 15,
@@ -128,6 +121,13 @@
   {
    "d": "2026-12-10",
    "runs": 2,
+   "ok": 0,
+   "applied": 0,
+   "blocked": 0
+  },
+  {
+   "d": "2026-12-17",
+   "runs": 1,
    "ok": 0,
    "applied": 0,
    "blocked": 0
@@ -410,8 +410,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11052,
+      "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
+      "title": "Business Analyst Finance & Achats",
+      "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
+      "score": "",
+      "note": "packaged · sin cerrar",
+      "ts": "2026-12-17T09:52:41"
+     }
+    ],
     "more": 0
    },
    {
@@ -2381,7 +2391,7 @@
     "more": 0
    }
   ],
-  "total": 208
+  "total": 209
  },
  "engines": [
   {
@@ -2389,13 +2399,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 155,
-   "runs_today": 0,
+   "runs": 156,
+   "runs_today": 1,
    "last": {
-    "row": 10805,
-    "company": "SpeciTec SA",
-    "title": "Senior Credit Risk Analyst - Permanent position - 100%",
-    "started": "2026-12-10T11:39:09",
+    "row": 11052,
+    "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
+    "title": "Business Analyst Finance & Achats",
+    "started": "2026-12-17T09:52:41",
     "applied": false
    },
    "limit": {
@@ -2565,6 +2575,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11052,
+   "folder": "11052_transports-publics-genevois-tpg-depot-ba",
+   "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
+   "title": "Business Analyst Finance & Achats",
+   "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
+   "lang": "fr",
+   "started": "2026-12-17T09:52:41",
+   "finished": null,
+   "dur_min": null,
+   "phase": "packaged",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": false
+  },
   {
    "row": 10805,
    "folder": "10805_specitec-sa-senior-credit-risk-analyst-p",
