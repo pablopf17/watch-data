@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T18:11:00",
+ "generated": "2026-12-17T18:34:59",
  "kpis": {
   "runs": 194,
   "done": 184,
   "ok": 77,
   "ok_pct": 41.8,
-  "applied": 48,
+  "applied": 49,
   "blocked": 83,
   "manual": 31,
   "manual_pct": 16.8,
@@ -129,7 +129,7 @@
    "d": "2026-12-17",
    "runs": 7,
    "ok": 3,
-   "applied": 2,
+   "applied": 3,
    "blocked": 4
   }
  ],
@@ -362,19 +362,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 11,
+    "count": 10,
     "cards": [
-     {
-      "row": 10450,
-      "company": "EY Suisse",
-      "title": "Senior Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
-      "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-17T17:36:07",
-      "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
-     },
      {
       "row": 11179,
       "company": "LOTUS Partners Sàrl",
@@ -491,8 +480,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 101,
+    "count": 102,
     "cards": [
+     {
+      "row": 10450,
+      "company": "EY Suisse",
+      "title": "Senior Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
+      "score": "",
+      "note": "enviada · pasada paró en 5 avisos",
+      "ts": "2026-12-17T17:36:07",
+      "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
+     },
      {
       "row": 11188,
       "company": "F. Hoffmann-La Roche AG",
@@ -2414,7 +2414,7 @@
     "company": "EY Suisse",
     "title": "Senior Asset Management Audit",
     "started": "2026-12-17T17:36:07",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2592,23 +2592,23 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
    "lang": "en",
    "started": "2026-12-17T17:36:07",
-   "finished": "2026-12-17T18:07:45",
-   "dur_min": 31.6,
+   "finished": "2026-12-17T18:33:54",
+   "dur_min": 57.8,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
    "ok": true,
-   "applied": false,
+   "applied": true,
    "form_reached": true,
    "apply_path": "directo",
    "files_verified": 2,
    "files_total": 2,
    "required_missing": 1,
-   "needs_approval": 1,
-   "avisos": 6,
+   "needs_approval": 0,
+   "avisos": 5,
    "verify_ok": true
   },
   {
