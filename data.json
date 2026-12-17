@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-17T19:11:00",
+ "generated": "2026-12-17T19:16:59",
  "kpis": {
   "runs": 196,
-  "done": 185,
+  "done": 186,
   "ok": 77,
-  "ok_pct": 41.6,
+  "ok_pct": 41.4,
   "applied": 49,
-  "blocked": 84,
-  "manual": 32,
-  "manual_pct": 17.3,
+  "blocked": 85,
+  "manual": 33,
+  "manual_pct": 17.7,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 6.2,
-  "p90_min": 14.2,
+  "p90_min": 14.1,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
   "last_24h": 9,
   "retries": 1,
   "queue_pending": 16,
   "claude_usage": {
-   "h5": 22.0,
+   "h5": 23.0,
    "d7": 12.0,
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 113,
+   "n_pairs": 114,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.68,
-   "tokens_per_cand_m": 0.78
+   "mean_h5": 4.65,
+   "tokens_per_cand_m": 0.77
   }
  },
  "per_day": [
@@ -130,7 +130,7 @@
    "runs": 9,
    "ok": 3,
    "applied": 3,
-   "blocked": 5
+   "blocked": 6
   }
  ],
  "blockers": [
@@ -148,7 +148,7 @@
   },
   {
    "reason": "captcha",
-   "n": 3
+   "n": 4
   },
   {
    "reason": "easy apply (sin formulario)",
@@ -333,7 +333,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 1,
     "cards": [
      {
       "row": 11095,
@@ -342,18 +342,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T19:11:00"
-     },
-     {
-      "row": 10648,
-      "company": "BDO AG",
-      "title": "Auditor IT Senior (f/h/d) à 80-100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
-      "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-17T19:09:27",
-      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
+      "ts": "2026-12-17T19:16:59"
      }
     ],
     "more": 0
@@ -361,8 +350,19 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 11,
+    "count": 12,
     "cards": [
+     {
+      "row": 10648,
+      "company": "BDO AG",
+      "title": "Auditor IT Senior (f/h/d) à 80-100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
+      "score": "",
+      "note": "captcha",
+      "ts": "2026-12-17T19:09:27",
+      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
+     },
      {
       "row": 10596,
       "company": "Banque Pictet & Cie SA",
@@ -2614,24 +2614,24 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
    "lang": "fr",
    "started": "2026-12-17T19:09:27",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-17T19:12:52",
+   "dur_min": 3.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
-   "manual": false,
+   "blocked": "captcha",
+   "manual": true,
    "ok": false,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 2,
+   "files_total": 4,
+   "required_missing": 2,
+   "needs_approval": 2,
+   "avisos": 6,
+   "verify_ok": false
   },
   {
    "row": 10596,
