@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-17T10:17:02",
+ "generated": "2026-12-17T10:22:59",
  "kpis": {
   "runs": 188,
-  "done": 177,
-  "ok": 74,
-  "ok_pct": 41.8,
+  "done": 178,
+  "ok": 75,
+  "ok_pct": 42.1,
   "applied": 46,
   "blocked": 79,
   "manual": 29,
-  "manual_pct": 16.4,
+  "manual_pct": 16.3,
   "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.0,
-  "p90_min": 13.1,
+  "p90_min": 13.0,
   "per_hour": 6.0,
   "median_gap_min": 10.0,
   "last_24h": 1,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 17.0,
+   "h5": 18.0,
    "d7": 2.0,
    "h5_reset": "2026-12-17T10:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 92,
+   "n_pairs": 93,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.35,
-   "tokens_per_cand_m": 0.89
+   "mean_h5": 5.32,
+   "tokens_per_cand_m": 0.88
   }
  },
  "per_day": [
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-17",
    "runs": 1,
-   "ok": 0,
+   "ok": 1,
    "applied": 0,
    "blocked": 0
   }
@@ -410,7 +410,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 10,
     "cards": [
      {
       "row": 11052,
@@ -418,17 +425,9 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "9 avisos",
       "ts": "2026-12-17T10:10:54"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 9,
-    "cards": [
+     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2583,15 +2582,15 @@
    "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
    "lang": "fr",
    "started": "2026-12-17T10:10:54",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-17T10:17:58",
+   "dur_min": 7.1,
+   "phase": "done",
+   "status": "TAILORED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
