@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:34:45",
+ "generated": "2026-12-17T05:41:03",
  "kpis": {
   "runs": 187,
   "done": 177,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 21,
+    "count": 22,
     "cards": [
+     {
+      "row": 11211,
+      "company": "Swissquote Bank SA",
+      "title": "Regulatory Reporting Specialist",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000160894874-regulatory-reporting-specialist",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-16",
+      "cv_pdf": "https://drive.google.com/file/d/10sdH9wdJyEcHzoYgZzBHyUcfzxxIEjMs/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hl3y-88Lr2bMJv5_xzsVanYROJ5BaPqh/view?usp=drivesdk"
+     },
      {
       "row": 11188,
       "company": "F. Hoffmann-La Roche AG",
@@ -2370,7 +2381,7 @@
     "more": 0
    }
   ],
-  "total": 207
+  "total": 208
  },
  "engines": [
   {
