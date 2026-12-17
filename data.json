@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T19:04:58",
+ "generated": "2026-12-17T19:11:00",
  "kpis": {
-  "runs": 195,
+  "runs": 196,
   "done": 185,
   "ok": 77,
   "ok_pct": 41.6,
@@ -15,7 +15,7 @@
   "p90_min": 14.2,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
-  "last_24h": 8,
+  "last_24h": 9,
   "retries": 1,
   "queue_pending": 16,
   "claude_usage": {
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-17",
-   "runs": 8,
+   "runs": 9,
    "ok": 3,
    "applied": 3,
    "blocked": 5
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 16,
+    "count": 15,
     "cards": [
      {
       "row": 11142,
@@ -273,17 +273,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
      },
      {
-      "row": 10648,
-      "company": "BDO AG",
-      "title": "Auditor IT Senior (f/h/d) à 80-100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-02",
-      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
-     },
-     {
       "row": 10509,
       "company": "VAUDOISE ASSURANCES HOLDING SA",
       "title": "Responsable Portfolio Management Office - 80-100%",
@@ -344,7 +333,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 2,
     "cards": [
      {
       "row": 11095,
@@ -353,7 +342,18 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T19:04:58"
+      "ts": "2026-12-17T19:11:00"
+     },
+     {
+      "row": 10648,
+      "company": "BDO AG",
+      "title": "Auditor IT Senior (f/h/d) à 80-100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-17T19:09:27",
+      "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -2417,13 +2417,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 163,
-   "runs_today": 8,
+   "runs": 164,
+   "runs_today": 9,
    "last": {
-    "row": 10596,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Forward-Deployed Engineer",
-    "started": "2026-12-17T18:59:01",
+    "row": 10648,
+    "company": "BDO AG",
+    "title": "Auditor IT Senior (f/h/d) à 80-100%",
+    "started": "2026-12-17T19:09:27",
     "applied": false
    },
    "limit": {
@@ -2606,6 +2606,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10648,
+   "folder": "10648_bdo-ag-auditor-it-senior-f-h-d-a-80-100",
+   "company": "BDO AG",
+   "title": "Auditor IT Senior (f/h/d) à 80-100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
+   "lang": "fr",
+   "started": "2026-12-17T19:09:27",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10596,
    "folder": "10596_banque-pictet-cie-sa-forward-deployed-en",
