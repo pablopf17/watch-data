@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:53:02",
+ "generated": "2026-12-17T09:59:01",
  "kpis": {
   "runs": 188,
   "done": 177,
@@ -418,8 +418,8 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "packaged · sin cerrar",
-      "ts": "2026-12-17T09:52:41"
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-17T09:57:27"
      }
     ],
     "more": 0
@@ -2405,7 +2405,7 @@
     "row": 11052,
     "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
     "title": "Business Analyst Finance & Achats",
-    "started": "2026-12-17T09:52:41",
+    "started": "2026-12-17T09:57:27",
     "applied": false
    },
    "limit": {
@@ -2582,10 +2582,10 @@
    "title": "Business Analyst Finance & Achats",
    "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
    "lang": "fr",
-   "started": "2026-12-17T09:52:41",
+   "started": "2026-12-17T09:57:27",
    "finished": null,
    "dur_min": null,
-   "phase": "packaged",
+   "phase": "starting",
    "status": "",
    "status_at_start": "TAILORED",
    "engine": "claude",
