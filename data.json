@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:22:59",
+ "generated": "2026-12-17T10:28:59",
  "kpis": {
   "runs": 188,
   "done": 178,
@@ -19,17 +19,17 @@
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 18.0,
+   "h5": 19.0,
    "d7": 2.0,
    "h5_reset": "2026-12-17T10:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 93,
+   "n_pairs": 94,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.32,
+   "mean_h5": 5.28,
    "tokens_per_cand_m": 0.88
   }
  },
@@ -425,8 +425,8 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "9 avisos",
-      "ts": "2026-12-17T10:10:54"
+      "note": "8 avisos",
+      "ts": "2026-12-17T10:24:09"
      },
      {
       "row": 8142,
@@ -2404,7 +2404,7 @@
     "row": 11052,
     "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
     "title": "Business Analyst Finance & Achats",
-    "started": "2026-12-17T10:10:54",
+    "started": "2026-12-17T10:24:09",
     "applied": false
    },
    "limit": {
@@ -2581,12 +2581,12 @@
    "title": "Business Analyst Finance & Achats",
    "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
    "lang": "fr",
-   "started": "2026-12-17T10:10:54",
-   "finished": "2026-12-17T10:17:58",
-   "dur_min": 7.1,
+   "started": "2026-12-17T10:24:09",
+   "finished": "2026-12-17T10:27:23",
+   "dur_min": 3.2,
    "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "PENDING APPROVAL",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
@@ -2595,10 +2595,10 @@
    "form_reached": true,
    "apply_path": "directo",
    "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 6,
-   "needs_approval": 4,
-   "avisos": 9,
+   "files_total": 4,
+   "required_missing": 4,
+   "needs_approval": 3,
+   "avisos": 8,
    "verify_ok": false
   },
   {
