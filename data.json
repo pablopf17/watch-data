@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:22:59",
+ "generated": "2026-12-17T19:29:03",
  "kpis": {
   "runs": 196,
   "done": 186,
@@ -7,9 +7,9 @@
   "ok_pct": 41.4,
   "applied": 49,
   "blocked": 85,
-  "manual": 33,
-  "manual_pct": 17.7,
-  "median_min": 4.4,
+  "manual": 32,
+  "manual_pct": 17.2,
+  "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 6.2,
   "p90_min": 14.1,
@@ -24,13 +24,13 @@
    "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 115,
+   "n_pairs": 116,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.61,
-   "tokens_per_cand_m": 0.77
+   "mean_h5": 4.57,
+   "tokens_per_cand_m": 0.76
   }
  },
  "per_day": [
@@ -144,11 +144,11 @@
   },
   {
    "reason": "otro",
-   "n": 9
+   "n": 10
   },
   {
    "reason": "captcha",
-   "n": 4
+   "n": 3
   },
   {
    "reason": "easy apply (sin formulario)",
@@ -342,7 +342,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T19:22:59"
+      "ts": "2026-12-17T19:29:03"
      }
     ],
     "more": 0
@@ -358,7 +358,7 @@
       "title": "Auditor IT Senior (f/h/d) à 80-100%",
       "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
       "score": "",
-      "note": "captcha",
+      "note": "pestana_no_accesible",
       "ts": "2026-12-17T19:20:47",
       "cv_pdf": "https://drive.google.com/file/d/1lXWmDswR4i_hu9JGXMorGeJmbjpAyUcw/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
@@ -2614,14 +2614,14 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/4044545b-6fd6-440a-8a45-370fb6c590f6",
    "lang": "fr",
    "started": "2026-12-17T19:20:47",
-   "finished": "2026-12-17T19:22:33",
-   "dur_min": 1.8,
+   "finished": "2026-12-17T19:26:59",
+   "dur_min": 6.2,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "captcha",
-   "manual": true,
+   "blocked": "pestana_no_accesible",
+   "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": true,
@@ -2630,7 +2630,7 @@
    "files_total": 4,
    "required_missing": 2,
    "needs_approval": 2,
-   "avisos": 6,
+   "avisos": 8,
    "verify_ok": false
   },
   {
