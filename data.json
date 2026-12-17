@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:11:01",
+ "generated": "2026-12-17T10:17:02",
  "kpis": {
   "runs": 188,
   "done": 177,
@@ -19,11 +19,11 @@
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 15.0,
+   "h5": 17.0,
    "d7": 2.0,
    "h5_reset": "2026-12-17T10:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 92,
    "cross": 0,
    "median_h5": 4.0,
@@ -418,7 +418,7 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "starting · sin cerrar",
+      "note": "running · sin cerrar",
       "ts": "2026-12-17T10:10:54"
      }
     ],
@@ -2585,7 +2585,7 @@
    "started": "2026-12-17T10:10:54",
    "finished": null,
    "dur_min": null,
-   "phase": "starting",
+   "phase": "running",
    "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
