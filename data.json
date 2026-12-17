@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T11:41:01",
+ "generated": "2026-12-17T11:52:59",
  "kpis": {
-  "runs": 188,
+  "runs": 189,
   "done": 178,
   "ok": 75,
   "ok_pct": 42.1,
@@ -13,13 +13,13 @@
   "median_min_ok": 5.7,
   "median_min_applied": 6.1,
   "p90_min": 13.0,
-  "per_hour": 6.0,
-  "median_gap_min": 10.0,
-  "last_24h": 1,
+  "per_hour": 5.77,
+  "median_gap_min": 10.4,
+  "last_24h": 2,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 1.0,
+   "h5": 2.0,
    "d7": 9.0,
    "h5_reset": "2026-12-17T15:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-17",
-   "runs": 1,
+   "runs": 2,
    "ok": 1,
    "applied": 1,
-   "blocked": 0
+   "blocked": 1
   }
  ],
  "blockers": [
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 23,
+    "count": 22,
     "cards": [
      {
       "row": 11223,
@@ -394,17 +394,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
      },
      {
-      "row": 10450,
-      "company": "EY Suisse",
-      "title": "Senior Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-11-24",
-      "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
-     },
-     {
       "row": 10403,
       "company": "UBP",
       "title": "Internal Audit Manager",
@@ -421,8 +410,20 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10450,
+      "company": "EY Suisse",
+      "title": "Senior Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-17T11:49:06",
+      "cv_pdf": "https://drive.google.com/file/d/1wInqd4pjESILtAiwEI2tF2M1zjRcomoy/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hhoVsg721beRUaCCBLK7csGT4HQv-AcS/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2411,14 +2412,14 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 156,
-   "runs_today": 1,
+   "runs": 157,
+   "runs_today": 2,
    "last": {
-    "row": 11052,
-    "company": "Transports publics genevois (TPG), Dépôt Bachet (Siège administratif)",
-    "title": "Business Analyst Finance & Achats",
-    "started": "2026-12-17T10:42:54",
-    "applied": true
+    "row": 10450,
+    "company": "EY Suisse",
+    "title": "Senior Asset Management Audit",
+    "started": "2026-12-17T11:49:06",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2587,6 +2588,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10450,
+   "folder": "10450_ey-suisse-senior-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Senior Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
+   "lang": "en",
+   "started": "2026-12-17T11:49:06",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": null
+  },
   {
    "row": 11052,
    "folder": "11052_transports-publics-genevois-tpg-depot-ba",
