@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:41:04",
+ "generated": "2026-12-17T16:52:59",
  "kpis": {
   "runs": 191,
   "done": 181,
@@ -9,28 +9,28 @@
   "blocked": 82,
   "manual": 31,
   "manual_pct": 17.1,
-  "median_min": 4.4,
+  "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.1,
-  "p90_min": 12.8,
+  "p90_min": 12.9,
   "per_hour": 5.5,
   "median_gap_min": 10.9,
   "last_24h": 4,
   "retries": 1,
   "queue_pending": 10,
   "claude_usage": {
-   "h5": 0.0,
+   "h5": 1.0,
    "d7": 10.0,
-   "h5_reset": null,
+   "h5_reset": "2026-12-17T20:50:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 101,
+   "n_pairs": 103,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 5.03,
-   "tokens_per_cand_m": 0.83
+   "mean_h5": 4.94,
+   "tokens_per_cand_m": 0.82
   }
  },
  "per_day": [
@@ -2649,8 +2649,8 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-Asset-Management-Audit-1212/1459801933/",
    "lang": "en",
    "started": "2026-12-17T11:49:06",
-   "finished": "2026-12-17T11:53:04",
-   "dur_min": 4.0,
+   "finished": "2026-12-17T16:52:25",
+   "dur_min": 303.3,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
