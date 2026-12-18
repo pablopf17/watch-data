@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-18T08:50:44",
+ "generated": "2026-12-18T15:49:05",
  "kpis": {
-  "runs": 199,
+  "runs": 201,
   "done": 189,
   "ok": 79,
   "ok_pct": 41.8,
-  "applied": 51,
-  "blocked": 86,
+  "applied": 52,
+  "blocked": 87,
   "manual": 32,
   "manual_pct": 16.9,
   "median_min": 4.4,
   "median_min_ok": 5.8,
-  "median_min_applied": 6.2,
-  "p90_min": 14.8,
+  "median_min_applied": 6.3,
+  "p90_min": 14.9,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
   "last_24h": 12,
   "retries": 1,
-  "queue_pending": 13,
+  "queue_pending": 17,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 6.0,
    "d7": 12.0,
-   "h5_reset": "2026-12-18T11:20:00+00:00",
+   "h5_reset": "2026-12-18T18:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 119,
+   "n_pairs": 121,
    "cross": 0,
    "median_h5": 3.0,
-   "p90_h5": 12.0,
+   "p90_h5": 11.0,
    "max_h5": 29.0,
-   "mean_h5": 4.47,
+   "mean_h5": 4.44,
    "tokens_per_cand_m": 0.74
   }
  },
@@ -113,7 +113,7 @@
   },
   {
    "d": "2026-12-10",
-   "runs": 2,
+   "runs": 1,
    "ok": 0,
    "applied": 0,
    "blocked": 0
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-18",
-   "runs": 3,
+   "runs": 6,
    "ok": 1,
-   "applied": 1,
-   "blocked": 2
+   "applied": 2,
+   "blocked": 3
   }
  ],
  "blockers": [
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 9
+   "n": 10
   },
   {
    "reason": "captcha",
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 14,
+    "count": 15,
     "cards": [
+     {
+      "row": 11246,
+      "company": "Banque de Commerce et de Placements SA",
+      "title": "Compliance Officer",
+      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-18",
+      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
+     },
      {
       "row": 11243,
       "company": "",
@@ -322,16 +333,38 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 3,
     "cards": [
      {
-      "row": 11095,
-      "company": "Dassault Aviation Business Services SA",
-      "title": "Analyste Qualité des Données / Référentiels Clients (h/f)",
-      "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
+      "row": 11244,
+      "company": "Ernst & Young AG",
+      "title": "Risk Manager in Geneva - Non-financial risk management",
+      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T08:50:44"
+      "ts": "2026-12-18T15:49:05"
+     },
+     {
+      "row": 10864,
+      "company": "",
+      "title": "Business Analyst - Secteur Luxe",
+      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-18T15:46:07",
+      "cv_pdf": "https://drive.google.com/file/d/1tks6t98xkzF0ab_AyS4FVSyvLnCAMOhi/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/11eCGuAWErpVON09NJakGXB9rVC77BnZc/view?usp=drivesdk"
+     },
+     {
+      "row": 11244,
+      "company": "Ernst & Young AG",
+      "title": "Risk Manager in Geneva - Non-financial risk management",
+      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-18T15:46:07",
+      "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -468,8 +501,17 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 105,
+    "count": 106,
     "cards": [
+     {
+      "row": 11254,
+      "company": "FORFIRM",
+      "title": "Data Analyst",
+      "url": "https://www.linkedin.com/jobs/view/4503981487/",
+      "score": "",
+      "note": "enviada · pasada paró en boton_enviar_deshabilitado",
+      "ts": "2026-12-18T14:30:19"
+     },
      {
       "row": 11129,
       "company": "Orange Business Switzerland AG",
@@ -1629,7 +1671,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 82,
+    "count": 81,
     "cards": [
      {
       "row": 11142,
@@ -1672,17 +1714,6 @@
       "ts": "2026-12-10T11:39:09",
       "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
-     },
-     {
-      "row": 10864,
-      "company": "",
-      "title": "Business Analyst - Secteur Luxe",
-      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
-      "score": "",
-      "note": "sin formulario",
-      "ts": "2026-12-10T11:36:57",
-      "cv_pdf": "https://drive.google.com/file/d/1tks6t98xkzF0ab_AyS4FVSyvLnCAMOhi/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/11eCGuAWErpVON09NJakGXB9rVC77BnZc/view?usp=drivesdk"
      },
      {
       "row": 10388,
@@ -2431,7 +2462,7 @@
     "more": 0
    }
   ],
-  "total": 212
+  "total": 215
  },
  "engines": [
   {
@@ -2439,13 +2470,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 167,
-   "runs_today": 3,
+   "runs": 169,
+   "runs_today": 6,
    "last": {
-    "row": 11142,
-    "company": "HSBC PB Services (Suisse) SA",
-    "title": "Market Delivery Lead - 70238",
-    "started": "2026-12-18T07:36:46",
+    "row": 10864,
+    "company": "",
+    "title": "Business Analyst - Secteur Luxe",
+    "started": "2026-12-18T15:46:07",
     "applied": false
    },
    "limit": {
@@ -2497,23 +2528,23 @@
  "queue": {
   "exists": true,
   "running": {
-   "row": 11095,
-   "company": "Dassault Aviation Business Services SA",
-   "title": "Analyste Qualité des Données / Référentiels Clients (h/f)",
+   "row": 11244,
+   "company": "Ernst & Young AG",
+   "title": "Risk Manager in Geneva - Non-financial risk management",
    "score": 10,
-   "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
+   "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
    "domain": "jobagent.ch",
    "status": "TAILORED",
    "state": "running",
    "note": "",
-   "started": "2026-12-17T18:55:34+01:00",
-   "pid": 41756,
-   "lane": 0
+   "started": "2026-12-18T15:45:46+01:00",
+   "pid": 30876,
+   "lane": 1
   },
-  "pending": 13,
+  "pending": 17,
   "counters": {
-   "pending": 13,
-   "sent": 4,
+   "pending": 17,
+   "sent": 0,
    "review": 0,
    "blocked": 0,
    "errors": 0,
@@ -2521,7 +2552,7 @@
    "login_blocked": 0
   },
   "config": {
-   "max": 3,
+   "max": 4,
    "min_score": 0,
    "engine": "claude",
    "timeout": 600,
@@ -2529,12 +2560,12 @@
   },
   "next": [
    {
-    "row": 10596,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Forward-Deployed Engineer",
-    "score": 10,
-    "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
-    "domain": "job-room.ch"
+    "row": 10388,
+    "company": "LGT Capital Partners AG",
+    "title": "Senior Investor Reporting Specialist - Private Markets Financial Operations",
+    "score": 9,
+    "url": "https://www.jobagent.ch/job/senior-investor-reporting-specialist-private-markets-financial-operations/3257463141",
+    "domain": "jobagent.ch"
    },
    {
     "row": 10452,
@@ -2543,6 +2574,14 @@
     "score": 9,
     "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
     "domain": "careers.ey.com"
+   },
+   {
+    "row": 10805,
+    "company": "SpeciTec SA",
+    "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+    "score": 9,
+    "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+    "domain": "jobup.ch"
    },
    {
     "row": 10451,
@@ -2559,14 +2598,6 @@
     "score": 8,
     "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
     "domain": "jobagent.ch"
-   },
-   {
-    "row": 10403,
-    "company": "UBP",
-    "title": "Internal Audit Manager",
-    "score": 7,
-    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
-    "domain": "iaadtu.fa.ocs.oraclecloud.eu"
    }
   ],
   "last": [
@@ -2628,6 +2659,87 @@
   ]
  },
  "runs": [
+  {
+   "row": 10864,
+   "folder": "10864_business-analyst-secteur-luxe",
+   "company": "",
+   "title": "Business Analyst - Secteur Luxe",
+   "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+   "lang": "fr",
+   "started": "2026-12-18T15:46:07",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": false
+  },
+  {
+   "row": 11244,
+   "folder": "11244_ernst-young-ag-risk-manager-in-geneva-no",
+   "company": "Ernst & Young AG",
+   "title": "Risk Manager in Geneva - Non-financial risk management",
+   "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+   "lang": "en",
+   "started": "2026-12-18T15:46:07",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11254,
+   "folder": "11254_forfirm-data-analyst",
+   "company": "FORFIRM",
+   "title": "Data Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4503981487/",
+   "lang": "en",
+   "started": "2026-12-18T14:30:19",
+   "finished": "2026-12-18T15:14:54",
+   "dur_min": 44.6,
+   "phase": "done",
+   "status": "APPLIED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "boton_enviar_deshabilitado",
+   "manual": false,
+   "ok": false,
+   "applied": true,
+   "form_reached": true,
+   "apply_path": "linkedin_external",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 0,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11142,
    "folder": "11142_hsbc-pb-services-suisse-sa-market-delive",
@@ -2962,33 +3074,6 @@
    "started": "2026-12-10T11:39:09",
    "finished": "2026-12-10T11:40:23",
    "dur_min": 1.2,
-   "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": false
-  },
-  {
-   "row": 10864,
-   "folder": "10864_business-analyst-secteur-luxe",
-   "company": "",
-   "title": "Business Analyst - Secteur Luxe",
-   "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
-   "lang": "fr",
-   "started": "2026-12-10T11:36:57",
-   "finished": "2026-12-10T11:38:03",
-   "dur_min": 1.1,
    "phase": "done",
    "status": "TAILORED",
    "status_at_start": "TAILORED",
