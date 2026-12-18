@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-18T21:06:46",
+ "generated": "2026-12-18T21:12:46",
  "kpis": {
   "runs": 206,
-  "done": 195,
-  "ok": 84,
-  "ok_pct": 43.1,
+  "done": 196,
+  "ok": 85,
+  "ok_pct": 43.4,
   "applied": 53,
   "blocked": 89,
   "manual": 32,
-  "manual_pct": 16.4,
+  "manual_pct": 16.3,
   "median_min": 4.4,
   "median_min_ok": 5.7,
   "median_min_applied": 6.2,
@@ -19,18 +19,18 @@
   "retries": 1,
   "queue_pending": 11,
   "claude_usage": {
-   "h5": 6.0,
+   "h5": 7.0,
    "d7": 14.0,
    "h5_reset": "2026-12-18T23:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 143,
+   "stale": false,
+   "n_pairs": 144,
    "cross": 0,
    "median_h5": 3.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 4.08,
-   "tokens_per_cand_m": 0.68
+   "mean_h5": 4.06,
+   "tokens_per_cand_m": 0.67
   }
  },
  "per_day": [
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-18",
    "runs": 13,
-   "ok": 6,
+   "ok": 7,
    "applied": 3,
-   "blocked": 7
+   "blocked": 6
   }
  ],
  "blockers": [
@@ -289,36 +289,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 15,
     "cards": [
-     {
-      "row": 11246,
-      "company": "Banque de Commerce et de Placements SA",
-      "title": "Compliance Officer",
-      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
-      "score": 8,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T21:06:46"
-     },
      {
       "row": 11246,
       "company": "Banque de Commerce et de Placements SA",
       "title": "Compliance Officer",
       "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "10 avisos",
       "ts": "2026-12-18T21:05:13",
       "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 14,
-    "cards": [
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2538,25 +2528,12 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11246,
-   "company": "Banque de Commerce et de Placements SA",
-   "title": "Compliance Officer",
-   "score": 8,
-   "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
-   "domain": "jobup.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-18T21:05:01+01:00",
-   "pid": 36820,
-   "lane": 0
-  },
+  "running": null,
   "pending": 11,
   "counters": {
    "pending": 11,
    "sent": 2,
-   "review": 1,
+   "review": 2,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2613,6 +2590,17 @@
   ],
   "last": [
    {
+    "ts": "2026-12-18T21:09:35+01:00",
+    "row": 11246,
+    "company": "Banque de Commerce et de Placements SA",
+    "title": "Compliance Officer",
+    "score": 8,
+    "domain": "jobup.ch",
+    "state": "review",
+    "note": "10 avisos",
+    "dur_s": 273
+   },
+   {
     "ts": "2026-12-18T21:06:34+01:00",
     "row": 11292,
     "company": "QNB Group",
@@ -2655,17 +2643,6 @@
     "state": "sent",
     "note": "enviada (tracker)",
     "dur_s": 162
-   },
-   {
-    "ts": "2026-12-18T19:52:13+01:00",
-    "row": 11246,
-    "company": "Banque de Commerce et de Placements SA",
-    "title": "Compliance Officer",
-    "score": 8,
-    "domain": "jobup.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 210
    }
   ]
  },
@@ -2705,24 +2682,24 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
    "lang": "en",
    "started": "2026-12-18T21:05:13",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T21:09:34",
+   "dur_min": 4.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "sin_formulario",
+   "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 4,
-   "verify_ok": false
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 4,
+   "files_total": 4,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 10,
+   "verify_ok": true
   },
   {
    "row": 10451,
