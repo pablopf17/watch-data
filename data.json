@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-18T07:32:44",
+ "generated": "2026-12-18T07:38:41",
  "kpis": {
-  "runs": 198,
-  "done": 187,
-  "ok": 78,
-  "ok_pct": 41.7,
-  "applied": 50,
+  "runs": 199,
+  "done": 188,
+  "ok": 79,
+  "ok_pct": 42.0,
+  "applied": 51,
   "blocked": 85,
   "manual": 32,
-  "manual_pct": 17.1,
+  "manual_pct": 17.0,
   "median_min": 4.4,
   "median_min_ok": 5.8,
-  "median_min_applied": 6.3,
+  "median_min_applied": 6.2,
   "p90_min": 14.8,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
-  "last_24h": 11,
+  "last_24h": 12,
   "retries": 1,
-  "queue_pending": 14,
+  "queue_pending": 13,
   "claude_usage": {
-   "h5": 1.0,
+   "h5": 2.0,
    "d7": 12.0,
    "h5_reset": "2026-12-18T11:20:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 117,
+   "n_pairs": 118,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.53,
+   "mean_h5": 4.51,
    "tokens_per_cand_m": 0.75
   }
  },
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-18",
-   "runs": 2,
-   "ok": 0,
-   "applied": 0,
-   "blocked": 1
+   "runs": 3,
+   "ok": 1,
+   "applied": 1,
+   "blocked": 2
   }
  ],
  "blockers": [
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 15,
+    "count": 14,
     "cards": [
      {
       "row": 11242,
@@ -183,17 +183,6 @@
       "ts": "2026-12-17",
       "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
-     },
-     {
-      "row": 11142,
-      "company": "HSBC PB Services (Suisse) SA",
-      "title": "Market Delivery Lead - 70238",
-      "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-12-15",
-      "cv_pdf": "https://drive.google.com/file/d/1GrVfD50mYznjljLpjaX-ROC2DQ92CPTc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1HsCnXWqpx79YGdvwhtVGfmK4FGIYighX/view?usp=drivesdk"
      },
      {
       "row": 11102,
@@ -342,18 +331,18 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T07:32:44"
+      "ts": "2026-12-18T07:38:41"
      },
      {
-      "row": 11129,
-      "company": "Orange Business Switzerland AG",
-      "title": "Senior Data Governance & Data Modelling Consultant",
-      "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
+      "row": 11142,
+      "company": "HSBC PB Services (Suisse) SA",
+      "title": "Market Delivery Lead - 70238",
+      "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
       "score": "",
       "note": "running · sin cerrar",
-      "ts": "2026-12-18T07:30:52",
-      "cv_pdf": "https://drive.google.com/file/d/1xRSbtZjmB_vJ1rNwyoYqV5a0_LyxtoAK/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1RpwXCL2CDIQ_zqVlNswxIjqk3sJs4a7h/view?usp=drivesdk"
+      "ts": "2026-12-18T07:36:46",
+      "cv_pdf": "https://drive.google.com/file/d/1GrVfD50mYznjljLpjaX-ROC2DQ92CPTc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1HsCnXWqpx79YGdvwhtVGfmK4FGIYighX/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -490,8 +479,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 104,
+    "count": 105,
     "cards": [
+     {
+      "row": 11129,
+      "company": "Orange Business Switzerland AG",
+      "title": "Senior Data Governance & Data Modelling Consultant",
+      "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
+      "score": "",
+      "note": "enviada · pasada paró en 6 avisos",
+      "ts": "2026-12-18T07:30:52",
+      "cv_pdf": "https://drive.google.com/file/d/1xRSbtZjmB_vJ1rNwyoYqV5a0_LyxtoAK/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1RpwXCL2CDIQ_zqVlNswxIjqk3sJs4a7h/view?usp=drivesdk"
+     },
      {
       "row": 10932,
       "company": "Banque Cantonale de Genève, Lancy-Centre",
@@ -2439,13 +2439,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 166,
-   "runs_today": 2,
+   "runs": 167,
+   "runs_today": 3,
    "last": {
-    "row": 11129,
-    "company": "Orange Business Switzerland AG",
-    "title": "Senior Data Governance & Data Modelling Consultant",
-    "started": "2026-12-18T07:30:52",
+    "row": 11142,
+    "company": "HSBC PB Services (Suisse) SA",
+    "title": "Market Delivery Lead - 70238",
+    "started": "2026-12-18T07:36:46",
     "applied": false
    },
    "limit": {
@@ -2510,10 +2510,10 @@
    "pid": 41756,
    "lane": 0
   },
-  "pending": 14,
+  "pending": 13,
   "counters": {
-   "pending": 14,
-   "sent": 3,
+   "pending": 13,
+   "sent": 4,
    "review": 0,
    "blocked": 0,
    "errors": 0,
@@ -2629,6 +2629,33 @@
  },
  "runs": [
   {
+   "row": 11142,
+   "folder": "11142_hsbc-pb-services-suisse-sa-market-delive",
+   "company": "HSBC PB Services (Suisse) SA",
+   "title": "Market Delivery Lead - 70238",
+   "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
+   "lang": "en",
+   "started": "2026-12-18T07:36:46",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": null
+  },
+  {
    "row": 11129,
    "folder": "11129_orange-business-switzerland-ag-senior-da",
    "company": "Orange Business Switzerland AG",
@@ -2636,24 +2663,24 @@
    "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
    "lang": "en",
    "started": "2026-12-18T07:30:52",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T07:34:38",
+   "dur_min": 3.8,
+   "phase": "done",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
+   "ok": true,
+   "applied": true,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 2,
+   "files_total": 2,
    "required_missing": 0,
    "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "avisos": 6,
+   "verify_ok": true
   },
   {
    "row": 10932,
