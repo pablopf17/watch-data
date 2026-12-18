@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-18T15:55:16",
+ "generated": "2026-12-18T16:00:51",
  "kpis": {
   "runs": 202,
-  "done": 191,
-  "ok": 79,
-  "ok_pct": 41.4,
+  "done": 192,
+  "ok": 80,
+  "ok_pct": 41.7,
   "applied": 52,
   "blocked": 89,
   "manual": 33,
-  "manual_pct": 17.3,
+  "manual_pct": 17.2,
   "median_min": 4.4,
-  "median_min_ok": 5.8,
+  "median_min_ok": 5.7,
   "median_min_applied": 6.3,
   "p90_min": 14.9,
   "per_hour": 5.5,
   "median_gap_min": 10.9,
   "last_24h": 14,
   "retries": 1,
-  "queue_pending": 15,
+  "queue_pending": 16,
   "claude_usage": {
    "h5": 7.0,
    "d7": 12.0,
    "h5_reset": "2026-12-18T18:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
-   "n_pairs": 124,
+   "stale": true,
+   "n_pairs": 125,
    "cross": 0,
    "median_h5": 3.0,
    "p90_h5": 11.0,
    "max_h5": 29.0,
-   "mean_h5": 4.35,
+   "mean_h5": 4.33,
    "tokens_per_cand_m": 0.72
   }
  },
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-18",
    "runs": 8,
-   "ok": 1,
+   "ok": 2,
    "applied": 2,
    "blocked": 6
   }
@@ -322,27 +322,16 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 1,
     "cards": [
      {
-      "row": 10452,
-      "company": "EY Suisse",
-      "title": "Assistant(e) Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
-      "score": 9,
+      "row": 11244,
+      "company": "Ernst & Young AG",
+      "title": "Risk Manager in Geneva - Non-financial risk management",
+      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+      "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T15:55:16"
-     },
-     {
-      "row": 10452,
-      "company": "EY Suisse",
-      "title": "Assistant(e) Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-18T15:49:57",
-      "cv_pdf": "https://drive.google.com/file/d/1v06Ekkfld6VuPbO4gokwtWJBmceCyLof/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1JKB-5tviYHGbfxLpty-utu-H5onqKjPY/view?usp=drivesdk"
+      "ts": "2026-12-18T16:00:51"
      }
     ],
     "more": 0
@@ -350,8 +339,19 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
+    "count": 13,
     "cards": [
+     {
+      "row": 10452,
+      "company": "EY Suisse",
+      "title": "Assistant(e) Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
+      "score": "",
+      "note": "9 avisos",
+      "ts": "2026-12-18T15:49:57",
+      "cv_pdf": "https://drive.google.com/file/d/1v06Ekkfld6VuPbO4gokwtWJBmceCyLof/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1JKB-5tviYHGbfxLpty-utu-H5onqKjPY/view?usp=drivesdk"
+     },
      {
       "row": 10388,
       "company": "LGT Capital Partners AG",
@@ -1668,7 +1668,7 @@
       "title": "Business Analyst - Secteur Luxe",
       "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-18T15:46:07",
       "cv_pdf": "https://drive.google.com/file/d/1tks6t98xkzF0ab_AyS4FVSyvLnCAMOhi/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/11eCGuAWErpVON09NJakGXB9rVC77BnZc/view?usp=drivesdk"
@@ -2528,28 +2528,28 @@
  "queue": {
   "exists": true,
   "running": {
-   "row": 10452,
-   "company": "EY Suisse",
-   "title": "Assistant(e) Asset Management Audit",
-   "score": 9,
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
-   "domain": "careers.ey.com",
+   "row": 11244,
+   "company": "Ernst & Young AG",
+   "title": "Risk Manager in Geneva - Non-financial risk management",
+   "score": 10,
+   "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+   "domain": "jobagent.ch",
    "status": "TAILORED",
    "state": "running",
    "note": "",
-   "started": "2026-12-18T15:49:43+01:00",
-   "pid": 17116,
+   "started": "2026-12-18T16:00:49+01:00",
+   "pid": 10324,
    "lane": 1
   },
-  "pending": 15,
+  "pending": 16,
   "counters": {
-   "pending": 15,
+   "pending": 16,
    "sent": 0,
    "review": 0,
-   "blocked": 3,
+   "blocked": 1,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 1
   },
   "config": {
    "max": 4,
@@ -2559,6 +2559,14 @@
    "per_domain": 0
   },
   "next": [
+   {
+    "row": 10452,
+    "company": "EY Suisse",
+    "title": "Assistant(e) Asset Management Audit",
+    "score": 9,
+    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
+    "domain": "careers.ey.com"
+   },
    {
     "row": 10805,
     "company": "SpeciTec SA",
@@ -2590,17 +2598,20 @@
     "score": 8,
     "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
     "domain": "jobup.ch"
-   },
-   {
-    "row": 10403,
-    "company": "UBP",
-    "title": "Internal Audit Manager",
-    "score": 7,
-    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
-    "domain": "iaadtu.fa.ocs.oraclecloud.eu"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-18T15:55:23+01:00",
+    "row": 10452,
+    "company": "EY Suisse",
+    "title": "Assistant(e) Asset Management Audit",
+    "score": 9,
+    "domain": "careers.ey.com",
+    "state": "review",
+    "note": "9 avisos",
+    "dur_s": 339
+   },
    {
     "ts": "2026-12-18T15:53:44+01:00",
     "row": 10388,
@@ -2644,17 +2655,6 @@
     "state": "sent",
     "note": "enviada (tracker)",
     "dur_s": null
-   },
-   {
-    "ts": "2026-12-02T09:02:36+01:00",
-    "row": 10543,
-    "company": "TotalEnergies Gas & Power Ltd",
-    "title": "Digital & Innovation Engineer",
-    "score": 9,
-    "domain": "job-room.ch",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 370
    }
   ]
  },
@@ -2667,24 +2667,24 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
    "lang": "en",
    "started": "2026-12-18T15:49:57",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T15:55:22",
+   "dur_min": 5.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
+   "form_reached": true,
+   "apply_path": "directo",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 2,
+   "avisos": 9,
+   "verify_ok": false
   },
   {
    "row": 10388,
