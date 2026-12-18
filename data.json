@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18T07:20:44",
+ "generated": "2026-12-18T07:26:42",
  "kpis": {
-  "runs": 196,
+  "runs": 197,
   "done": 186,
   "ok": 78,
   "ok_pct": 41.9,
@@ -15,32 +15,25 @@
   "p90_min": 14.8,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
-  "last_24h": 9,
+  "last_24h": 10,
   "retries": 1,
   "queue_pending": 15,
   "claude_usage": {
    "h5": 0.0,
    "d7": 12.0,
-   "h5_reset": null,
+   "h5_reset": "2026-12-18T11:20:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
-   "n_pairs": 116,
+   "stale": true,
+   "n_pairs": 117,
    "cross": 0,
    "median_h5": 4.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.57,
-   "tokens_per_cand_m": 0.76
+   "mean_h5": 4.53,
+   "tokens_per_cand_m": 0.75
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-04",
-   "runs": 15,
-   "ok": 3,
-   "applied": 3,
-   "blocked": 6
-  },
   {
    "d": "2026-11-05",
    "runs": 27,
@@ -131,6 +124,13 @@
    "ok": 4,
    "applied": 4,
    "blocked": 5
+  },
+  {
+   "d": "2026-12-18",
+   "runs": 1,
+   "ok": 0,
+   "applied": 0,
+   "blocked": 1
   }
  ],
  "blockers": [
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 17,
+    "count": 16,
     "cards": [
      {
       "row": 11242,
@@ -262,17 +262,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1e6Sfc_k6QS0XnjgqWIfqebUx9CdX99VM/view?usp=drivesdk"
      },
      {
-      "row": 10932,
-      "company": "Banque Cantonale de Genève, Lancy-Centre",
-      "title": "Spécialiste Compliance front",
-      "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-08",
-      "cv_pdf": "https://drive.google.com/file/d/1P7RHUho8ocWjkllblU5kaZ06jnw5zwJg/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1Ebbg9c7S1QwOzD0xaCQxvqHoH3iKaIDL/view?usp=drivesdk"
-     },
-     {
       "row": 10776,
       "company": "Bank Syz",
       "title": "Regulatory Reporting Specialist",
@@ -355,7 +344,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 2,
     "cards": [
      {
       "row": 11095,
@@ -364,7 +353,18 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T07:20:44"
+      "ts": "2026-12-18T07:26:42"
+     },
+     {
+      "row": 10932,
+      "company": "Banque Cantonale de Genève, Lancy-Centre",
+      "title": "Spécialiste Compliance front",
+      "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-18T07:24:21",
+      "cv_pdf": "https://drive.google.com/file/d/1P7RHUho8ocWjkllblU5kaZ06jnw5zwJg/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1Ebbg9c7S1QwOzD0xaCQxvqHoH3iKaIDL/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -2439,14 +2439,14 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 164,
-   "runs_today": 0,
+   "runs": 165,
+   "runs_today": 1,
    "last": {
-    "row": 10648,
-    "company": "BDO AG",
-    "title": "Auditor IT Senior (f/h/d) à 80-100%",
-    "started": "2026-12-17T19:20:47",
-    "applied": true
+    "row": 10932,
+    "company": "Banque Cantonale de Genève, Lancy-Centre",
+    "title": "Spécialiste Compliance front",
+    "started": "2026-12-18T07:24:21",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2628,6 +2628,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10932,
+   "folder": "10932_banque-cantonale-de-geneve-lancy-centre",
+   "company": "Banque Cantonale de Genève, Lancy-Centre",
+   "title": "Spécialiste Compliance front",
+   "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
+   "lang": "fr",
+   "started": "2026-12-18T07:24:21",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
+  },
   {
    "row": 10648,
    "folder": "10648_bdo-ag-auditor-it-senior-f-h-d-a-80-100",
