@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T07:50:46",
+ "generated": "2026-12-18T07:56:43",
  "kpis": {
   "runs": 199,
   "done": 189,
@@ -163,6 +163,17 @@
     "count": 14,
     "cards": [
      {
+      "row": 11243,
+      "company": "",
+      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-17",
+      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
+     },
+     {
       "row": 11242,
       "company": "UBP",
       "title": "Credit Risk Officer",
@@ -194,17 +205,6 @@
       "ts": "2026-12-14",
       "cv_pdf": "https://drive.google.com/file/d/1aqpjFcAxCaVyD9KakZ7YzNIKzrFZeUmC/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1B5Y5j4ucKIB41brjW-fzNu0vh7iPdA20/view?usp=drivesdk"
-     },
-     {
-      "row": 11095,
-      "company": "Dassault Aviation Business Services SA",
-      "title": "Analyste Qualité des Données / Référentiels Clients (h/f)",
-      "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-14",
-      "cv_pdf": "https://drive.google.com/file/d/18Yh4_Sj5oyx5PvsdZ578quAfo_uJcrC_/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1iGaAqaOmtebR4w7c3QBFDy1DhtZLCx5t/view?usp=drivesdk"
      },
      {
       "row": 10967,
@@ -331,7 +331,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T07:50:46"
+      "ts": "2026-12-18T07:56:43"
      }
     ],
     "more": 0
