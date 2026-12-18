@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T18:36:49",
+ "generated": "2026-12-18T18:42:49",
  "kpis": {
   "runs": 202,
-  "done": 190,
-  "ok": 80,
-  "ok_pct": 42.1,
+  "done": 192,
+  "ok": 82,
+  "ok_pct": 42.7,
   "applied": 52,
   "blocked": 88,
   "manual": 32,
-  "manual_pct": 16.8,
-  "median_min": 4.4,
+  "manual_pct": 16.7,
+  "median_min": 4.5,
   "median_min_ok": 5.7,
   "median_min_applied": 6.3,
   "p90_min": 14.9,
@@ -19,17 +19,17 @@
   "retries": 1,
   "queue_pending": 14,
   "claude_usage": {
-   "h5": 28.0,
+   "h5": 30.0,
    "d7": 13.0,
    "h5_reset": "2026-12-18T18:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 135,
+   "n_pairs": 136,
    "cross": 0,
    "median_h5": 3.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 4.22,
+   "mean_h5": 4.21,
    "tokens_per_cand_m": 0.7
   }
  },
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-18",
    "runs": 9,
-   "ok": 2,
+   "ok": 4,
    "applied": 2,
-   "blocked": 6
+   "blocked": 5
   }
  ],
  "blockers": [
@@ -333,24 +333,22 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 13,
     "cards": [
-     {
-      "row": 11244,
-      "company": "Ernst & Young AG",
-      "title": "Risk Manager in Geneva - Non-financial risk management",
-      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
-      "score": 10,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T18:36:49"
-     },
      {
       "row": 10805,
       "company": "SpeciTec SA",
       "title": "Senior Credit Risk Analyst - Permanent position - 100%",
       "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
       "score": "",
-      "note": "starting · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-18T18:36:12",
       "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
@@ -361,19 +359,11 @@
       "title": "Risk Manager in Geneva - Non-financial risk management",
       "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "9 avisos",
       "ts": "2026-12-18T18:31:04",
       "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 11,
-    "cards": [
+     },
      {
       "row": 10596,
       "company": "Banque Pictet & Cie SA",
@@ -2538,25 +2528,12 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11244,
-   "company": "Ernst & Young AG",
-   "title": "Risk Manager in Geneva - Non-financial risk management",
-   "score": 10,
-   "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
-   "domain": "jobagent.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-18T18:30:48+01:00",
-   "pid": 29900,
-   "lane": 1
-  },
+  "running": null,
   "pending": 14,
   "counters": {
    "pending": 14,
    "sent": 2,
-   "review": 0,
+   "review": 2,
    "blocked": 1,
    "errors": 0,
    "skipped": 0,
@@ -2613,6 +2590,28 @@
   ],
   "last": [
    {
+    "ts": "2026-12-18T18:40:52+01:00",
+    "row": 10805,
+    "company": "SpeciTec SA",
+    "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+    "score": 9,
+    "domain": "jobup.ch",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 294
+   },
+   {
+    "ts": "2026-12-18T18:37:28+01:00",
+    "row": 11244,
+    "company": "Ernst & Young AG",
+    "title": "Risk Manager in Geneva - Non-financial risk management",
+    "score": 10,
+    "domain": "jobagent.ch",
+    "state": "review",
+    "note": "9 avisos",
+    "dur_s": 399
+   },
+   {
     "ts": "2026-12-18T18:35:58+01:00",
     "row": 10452,
     "company": "EY Suisse",
@@ -2644,28 +2643,6 @@
     "state": "review",
     "note": "6 avisos",
     "dur_s": 246
-   },
-   {
-    "ts": "2026-12-18T17:21:05+01:00",
-    "row": 10452,
-    "company": "EY Suisse",
-    "title": "Assistant(e) Asset Management Audit",
-    "score": 9,
-    "domain": "careers.ey.com",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 186
-   },
-   {
-    "ts": "2026-12-18T17:18:34+01:00",
-    "row": 11244,
-    "company": "Ernst & Young AG",
-    "title": "Risk Manager in Geneva - Non-financial risk management",
-    "score": 10,
-    "domain": "jobagent.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 171
    }
   ]
  },
@@ -2678,23 +2655,23 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
    "lang": "en",
    "started": "2026-12-18T18:36:12",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-18T18:40:51",
+   "dur_min": 4.7,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "agregador",
    "files_verified": 1,
    "files_total": 2,
-   "required_missing": 1,
+   "required_missing": 0,
    "needs_approval": 1,
-   "avisos": 6,
+   "avisos": 5,
    "verify_ok": false
   },
   {
@@ -2759,24 +2736,24 @@
    "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
    "lang": "en",
    "started": "2026-12-18T18:31:04",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T18:37:27",
+   "dur_min": 6.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "sin_formulario",
+   "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
+   "form_reached": true,
    "apply_path": "intermedio",
-   "files_verified": 0,
+   "files_verified": 2,
    "files_total": 2,
-   "required_missing": 3,
+   "required_missing": 4,
    "needs_approval": 1,
-   "avisos": 6,
-   "verify_ok": false
+   "avisos": 9,
+   "verify_ok": true
   },
   {
    "row": 10388,
