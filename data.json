@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T06:32:33",
+ "generated": "2026-12-18T06:38:44",
  "kpis": {
   "runs": 196,
   "done": 186,
@@ -160,8 +160,30 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 15,
+    "count": 17,
     "cards": [
+     {
+      "row": 11242,
+      "company": "UBP",
+      "title": "Credit Risk Officer",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-17",
+      "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
+     },
+     {
+      "row": 11241,
+      "company": "UBP",
+      "title": "Credit Reporting Officer",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-17",
+      "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
+     },
      {
       "row": 11142,
       "company": "HSBC PB Services (Suisse) SA",
@@ -342,7 +364,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T06:32:33"
+      "ts": "2026-12-18T06:38:44"
      }
     ],
     "more": 0
@@ -2409,7 +2431,7 @@
     "more": 0
    }
   ],
-  "total": 210
+  "total": 212
  },
  "engines": [
   {
