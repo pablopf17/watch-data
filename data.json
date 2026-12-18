@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T16:18:48",
+ "generated": "2026-12-18T16:24:49",
  "kpis": {
   "runs": 202,
   "done": 192,
   "ok": 80,
   "ok_pct": 41.7,
   "applied": 52,
-  "blocked": 89,
+  "blocked": 90,
   "manual": 32,
   "manual_pct": 16.7,
   "median_min": 4.5,
@@ -130,13 +130,13 @@
    "runs": 9,
    "ok": 2,
    "applied": 2,
-   "blocked": 6
+   "blocked": 7
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 49
+   "n": 50
   },
   {
    "reason": "login / cuenta",
@@ -1658,7 +1658,7 @@
       "title": "Assistant(e) Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Assistant%28e%29-Asset-Management-Audit-1212/1459800033/",
       "score": "",
-      "note": "sin formulario",
+      "note": "sin_formulario",
       "ts": "2026-12-18T16:06:24",
       "cv_pdf": "https://drive.google.com/file/d/1v06Ekkfld6VuPbO4gokwtWJBmceCyLof/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1JKB-5tviYHGbfxLpty-utu-H5onqKjPY/view?usp=drivesdk"
@@ -2650,17 +2650,17 @@
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "agregador",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
    "verify_ok": false
   },
   {
