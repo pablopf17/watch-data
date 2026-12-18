@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T19:54:51",
+ "generated": "2026-12-18T20:42:46",
  "kpis": {
   "runs": 206,
   "done": 196,
   "ok": 82,
   "ok_pct": 41.8,
   "applied": 52,
-  "blocked": 91,
+  "blocked": 90,
   "manual": 32,
   "manual_pct": 16.3,
   "median_min": 4.4,
@@ -130,13 +130,13 @@
    "runs": 13,
    "ok": 4,
    "applied": 2,
-   "blocked": 8
+   "blocked": 7
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 52
+   "n": 51
   },
   {
    "reason": "login / cuenta",
@@ -1660,7 +1660,7 @@
       "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
       "url": "https://www.linkedin.com/jobs/view/4496116897",
       "score": "",
-      "note": "sin_formulario",
+      "note": "sin formulario",
       "ts": "2026-12-18T19:50:23",
       "cv_pdf": "https://drive.google.com/file/d/1oJAPhz6eZrFS7yy4gvlmkoGnqoPR-yvT/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1nw1F662wAxd1Aw1CmxZBtAfK_c-SkpBJ/view?usp=drivesdk"
@@ -2661,17 +2661,17 @@
    "status": "TAILORED",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "sin_formulario",
+   "blocked": "",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
    "apply_path": "",
    "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
+   "files_total": 0,
+   "required_missing": 0,
    "needs_approval": 0,
-   "avisos": 3,
+   "avisos": 0,
    "verify_ok": false
   },
   {
