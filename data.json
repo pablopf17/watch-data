@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:58:59",
+ "generated": "2026-12-18T06:32:33",
  "kpis": {
   "runs": 196,
   "done": 186,
@@ -19,11 +19,11 @@
   "retries": 1,
   "queue_pending": 15,
   "claude_usage": {
-   "h5": 23.0,
+   "h5": 0.0,
    "d7": 12.0,
-   "h5_reset": "2026-12-17T20:50:00+00:00",
+   "h5_reset": null,
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 116,
    "cross": 0,
    "median_h5": 4.0,
@@ -342,7 +342,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-17T22:58:59"
+      "ts": "2026-12-18T06:32:33"
      }
     ],
     "more": 0
@@ -2418,7 +2418,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 164,
-   "runs_today": 9,
+   "runs_today": 0,
    "last": {
     "row": 10648,
     "company": "BDO AG",
