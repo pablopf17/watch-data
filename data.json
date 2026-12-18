@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-18T07:38:41",
+ "generated": "2026-12-18T07:44:41",
  "kpis": {
   "runs": 199,
-  "done": 188,
+  "done": 189,
   "ok": 79,
-  "ok_pct": 42.0,
+  "ok_pct": 41.8,
   "applied": 51,
-  "blocked": 85,
+  "blocked": 86,
   "manual": 32,
-  "manual_pct": 17.0,
+  "manual_pct": 16.9,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 6.2,
@@ -24,13 +24,13 @@
    "h5_reset": "2026-12-18T11:20:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 118,
+   "n_pairs": 119,
    "cross": 0,
-   "median_h5": 4.0,
+   "median_h5": 3.0,
    "p90_h5": 12.0,
    "max_h5": 29.0,
-   "mean_h5": 4.51,
-   "tokens_per_cand_m": 0.75
+   "mean_h5": 4.47,
+   "tokens_per_cand_m": 0.74
   }
  },
  "per_day": [
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 47
+   "n": 48
   },
   {
    "reason": "login / cuenta",
@@ -322,7 +322,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 1,
     "cards": [
      {
       "row": 11095,
@@ -331,18 +331,7 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T07:38:41"
-     },
-     {
-      "row": 11142,
-      "company": "HSBC PB Services (Suisse) SA",
-      "title": "Market Delivery Lead - 70238",
-      "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-18T07:36:46",
-      "cv_pdf": "https://drive.google.com/file/d/1GrVfD50mYznjljLpjaX-ROC2DQ92CPTc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1HsCnXWqpx79YGdvwhtVGfmK4FGIYighX/view?usp=drivesdk"
+      "ts": "2026-12-18T07:44:41"
      }
     ],
     "more": 0
@@ -1640,8 +1629,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 81,
+    "count": 82,
     "cards": [
+     {
+      "row": 11142,
+      "company": "HSBC PB Services (Suisse) SA",
+      "title": "Market Delivery Lead - 70238",
+      "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-18T07:36:46",
+      "cv_pdf": "https://drive.google.com/file/d/1GrVfD50mYznjljLpjaX-ROC2DQ92CPTc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1HsCnXWqpx79YGdvwhtVGfmK4FGIYighX/view?usp=drivesdk"
+     },
      {
       "row": 11211,
       "company": "Swissquote Bank SA",
@@ -2636,10 +2636,10 @@
    "url": "https://www.job-room.ch/job-search/fd6a988d-60d2-43c8-840c-057328afcc54",
    "lang": "en",
    "started": "2026-12-18T07:36:46",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T07:38:50",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "sin_formulario",
@@ -2653,7 +2653,7 @@
    "required_missing": 3,
    "needs_approval": 1,
    "avisos": 5,
-   "verify_ok": null
+   "verify_ok": false
   },
   {
    "row": 11129,
