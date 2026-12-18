@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-18T07:26:42",
+ "generated": "2026-12-18T07:32:44",
  "kpis": {
-  "runs": 197,
-  "done": 186,
+  "runs": 198,
+  "done": 187,
   "ok": 78,
-  "ok_pct": 41.9,
+  "ok_pct": 41.7,
   "applied": 50,
-  "blocked": 84,
+  "blocked": 85,
   "manual": 32,
-  "manual_pct": 17.2,
-  "median_min": 4.5,
+  "manual_pct": 17.1,
+  "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 6.3,
   "p90_min": 14.8,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
-  "last_24h": 10,
+  "last_24h": 11,
   "retries": 1,
-  "queue_pending": 15,
+  "queue_pending": 14,
   "claude_usage": {
-   "h5": 0.0,
+   "h5": 1.0,
    "d7": 12.0,
    "h5_reset": "2026-12-18T11:20:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 117,
    "cross": 0,
    "median_h5": 4.0,
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-18",
-   "runs": 1,
+   "runs": 2,
    "ok": 0,
    "applied": 0,
    "blocked": 1
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 46
+   "n": 47
   },
   {
    "reason": "login / cuenta",
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 16,
+    "count": 15,
     "cards": [
      {
       "row": 11242,
@@ -194,17 +194,6 @@
       "ts": "2026-12-15",
       "cv_pdf": "https://drive.google.com/file/d/1GrVfD50mYznjljLpjaX-ROC2DQ92CPTc/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1HsCnXWqpx79YGdvwhtVGfmK4FGIYighX/view?usp=drivesdk"
-     },
-     {
-      "row": 11129,
-      "company": "Orange Business Switzerland AG",
-      "title": "Senior Data Governance & Data Modelling Consultant",
-      "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-12-15",
-      "cv_pdf": "https://drive.google.com/file/d/1xRSbtZjmB_vJ1rNwyoYqV5a0_LyxtoAK/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1RpwXCL2CDIQ_zqVlNswxIjqk3sJs4a7h/view?usp=drivesdk"
      },
      {
       "row": 11102,
@@ -353,18 +342,18 @@
       "url": "https://www.jobagent.ch/job/analyste-qualite%CC%81-des-donne%CC%81es-re%CC%81fe%CC%81rentiels-clients-h-f/3257673735",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T07:26:42"
+      "ts": "2026-12-18T07:32:44"
      },
      {
-      "row": 10932,
-      "company": "Banque Cantonale de Genève, Lancy-Centre",
-      "title": "Spécialiste Compliance front",
-      "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
+      "row": 11129,
+      "company": "Orange Business Switzerland AG",
+      "title": "Senior Data Governance & Data Modelling Consultant",
+      "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
       "score": "",
       "note": "running · sin cerrar",
-      "ts": "2026-12-18T07:24:21",
-      "cv_pdf": "https://drive.google.com/file/d/1P7RHUho8ocWjkllblU5kaZ06jnw5zwJg/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1Ebbg9c7S1QwOzD0xaCQxvqHoH3iKaIDL/view?usp=drivesdk"
+      "ts": "2026-12-18T07:30:52",
+      "cv_pdf": "https://drive.google.com/file/d/1xRSbtZjmB_vJ1rNwyoYqV5a0_LyxtoAK/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1RpwXCL2CDIQ_zqVlNswxIjqk3sJs4a7h/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -501,8 +490,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 103,
+    "count": 104,
     "cards": [
+     {
+      "row": 10932,
+      "company": "Banque Cantonale de Genève, Lancy-Centre",
+      "title": "Spécialiste Compliance front",
+      "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
+      "score": "",
+      "note": "enviada · pasada paró en sin_formulario",
+      "ts": "2026-12-18T07:24:21",
+      "cv_pdf": "https://drive.google.com/file/d/1P7RHUho8ocWjkllblU5kaZ06jnw5zwJg/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1Ebbg9c7S1QwOzD0xaCQxvqHoH3iKaIDL/view?usp=drivesdk"
+     },
      {
       "row": 10648,
       "company": "BDO AG",
@@ -2439,13 +2439,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 165,
-   "runs_today": 1,
+   "runs": 166,
+   "runs_today": 2,
    "last": {
-    "row": 10932,
-    "company": "Banque Cantonale de Genève, Lancy-Centre",
-    "title": "Spécialiste Compliance front",
-    "started": "2026-12-18T07:24:21",
+    "row": 11129,
+    "company": "Orange Business Switzerland AG",
+    "title": "Senior Data Governance & Data Modelling Consultant",
+    "started": "2026-12-18T07:30:52",
     "applied": false
    },
    "limit": {
@@ -2510,10 +2510,10 @@
    "pid": 41756,
    "lane": 0
   },
-  "pending": 15,
+  "pending": 14,
   "counters": {
-   "pending": 15,
-   "sent": 1,
+   "pending": 14,
+   "sent": 3,
    "review": 0,
    "blocked": 0,
    "errors": 0,
@@ -2553,20 +2553,20 @@
     "domain": "careers.ey.com"
    },
    {
-    "row": 10932,
-    "company": "Banque Cantonale de Genève, Lancy-Centre",
-    "title": "Spécialiste Compliance front",
-    "score": 8,
-    "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
-    "domain": "job-room.ch"
-   },
-   {
     "row": 11102,
     "company": "Vyntra Switzerland SA",
     "title": "Fraud Intelligence Analyst Full-Time",
     "score": 8,
     "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
     "domain": "jobagent.ch"
+   },
+   {
+    "row": 10403,
+    "company": "UBP",
+    "title": "Internal Audit Manager",
+    "score": 7,
+    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
+    "domain": "iaadtu.fa.ocs.oraclecloud.eu"
    }
   ],
   "last": [
@@ -2577,8 +2577,8 @@
     "title": "Analyste Qualité des Données / Référentiels Clients (h/f)",
     "score": 10,
     "domain": "jobagent.ch",
-    "state": "stopped",
-    "note": "fichero STOP detectado",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": null
    },
    {
@@ -2629,6 +2629,33 @@
  },
  "runs": [
   {
+   "row": 11129,
+   "folder": "11129_orange-business-switzerland-ag-senior-da",
+   "company": "Orange Business Switzerland AG",
+   "title": "Senior Data Governance & Data Modelling Consultant",
+   "url": "https://www.jobagent.ch/mail/job/3257753841/34465947",
+   "lang": "en",
+   "started": "2026-12-18T07:30:52",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
    "row": 10932,
    "folder": "10932_banque-cantonale-de-geneve-lancy-centre",
    "company": "Banque Cantonale de Genève, Lancy-Centre",
@@ -2636,10 +2663,10 @@
    "url": "https://www.job-room.ch/job-search/ad16040f-d923-4619-b844-9080faa10598",
    "lang": "fr",
    "started": "2026-12-18T07:24:21",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T07:26:38",
+   "dur_min": 2.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "sin_formulario",
