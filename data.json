@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-18T19:48:52",
+ "generated": "2026-12-18T19:54:51",
  "kpis": {
-  "runs": 204,
-  "done": 193,
+  "runs": 206,
+  "done": 196,
   "ok": 82,
-  "ok_pct": 42.5,
+  "ok_pct": 41.8,
   "applied": 52,
-  "blocked": 89,
+  "blocked": 91,
   "manual": 32,
-  "manual_pct": 16.6,
+  "manual_pct": 16.3,
   "median_min": 4.4,
   "median_min_ok": 5.7,
   "median_min_applied": 6.3,
-  "p90_min": 14.9,
-  "per_hour": 5.45,
-  "median_gap_min": 11.0,
-  "last_24h": 12,
+  "p90_min": 14.8,
+  "per_hour": 5.56,
+  "median_gap_min": 10.8,
+  "last_24h": 13,
   "retries": 1,
-  "queue_pending": 12,
+  "queue_pending": 11,
   "claude_usage": {
-   "h5": 0.0,
-   "d7": 13.0,
+   "h5": 2.0,
+   "d7": 14.0,
    "h5_reset": "2026-12-18T23:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 137,
+   "stale": false,
+   "n_pairs": 140,
    "cross": 0,
    "median_h5": 3.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 4.18,
-   "tokens_per_cand_m": 0.69
+   "mean_h5": 4.11,
+   "tokens_per_cand_m": 0.68
   }
  },
  "per_day": [
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-18",
-   "runs": 11,
+   "runs": 13,
    "ok": 4,
    "applied": 2,
-   "blocked": 6
+   "blocked": 8
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 50
+   "n": 52
   },
   {
    "reason": "login / cuenta",
@@ -160,30 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 13,
+    "count": 11,
     "cards": [
-     {
-      "row": 11292,
-      "company": "QNB Group",
-      "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
-      "url": "https://www.linkedin.com/jobs/view/4496116897",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-18",
-      "cv_pdf": "https://drive.google.com/file/d/1oJAPhz6eZrFS7yy4gvlmkoGnqoPR-yvT/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1nw1F662wAxd1Aw1CmxZBtAfK_c-SkpBJ/view?usp=drivesdk"
-     },
-     {
-      "row": 11246,
-      "company": "Banque de Commerce et de Placements SA",
-      "title": "Compliance Officer",
-      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-18",
-      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
-     },
      {
       "row": 11243,
       "company": "",
@@ -311,36 +289,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 14,
     "cards": [
-     {
-      "row": 11102,
-      "company": "Vyntra Switzerland SA",
-      "title": "Fraud Intelligence Analyst Full-Time",
-      "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
-      "score": 8,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-18T19:48:52"
-     },
      {
       "row": 11102,
       "company": "Vyntra Switzerland SA",
       "title": "Fraud Intelligence Analyst Full-Time",
       "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "4 avisos",
       "ts": "2026-12-18T19:46:13",
       "cv_pdf": "https://drive.google.com/file/d/1aqpjFcAxCaVyD9KakZ7YzNIKzrFZeUmC/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1B5Y5j4ucKIB41brjW-fzNu0vh7iPdA20/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 13,
-    "cards": [
+     },
      {
       "row": 10805,
       "company": "SpeciTec SA",
@@ -1684,8 +1652,30 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 81,
+    "count": 83,
     "cards": [
+     {
+      "row": 11292,
+      "company": "QNB Group",
+      "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+      "url": "https://www.linkedin.com/jobs/view/4496116897",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-18T19:50:23",
+      "cv_pdf": "https://drive.google.com/file/d/1oJAPhz6eZrFS7yy4gvlmkoGnqoPR-yvT/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1nw1F662wAxd1Aw1CmxZBtAfK_c-SkpBJ/view?usp=drivesdk"
+     },
+     {
+      "row": 11246,
+      "company": "Banque de Commerce et de Placements SA",
+      "title": "Compliance Officer",
+      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-18T19:49:22",
+      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2481,13 +2471,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 172,
-   "runs_today": 11,
+   "runs": 174,
+   "runs_today": 13,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-18T19:46:13",
+    "row": 11292,
+    "company": "QNB Group",
+    "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+    "started": "2026-12-18T19:50:23",
     "applied": false
    },
    "limit": {
@@ -2538,26 +2528,13 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11102,
-   "company": "Vyntra Switzerland SA",
-   "title": "Fraud Intelligence Analyst Full-Time",
-   "score": 8,
-   "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
-   "domain": "jobagent.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-18T19:45:48+01:00",
-   "pid": 38276,
-   "lane": 1
-  },
-  "pending": 12,
+  "running": null,
+  "pending": 11,
   "counters": {
-   "pending": 12,
+   "pending": 11,
    "sent": 0,
-   "review": 0,
-   "blocked": 1,
+   "review": 1,
+   "blocked": 3,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2570,14 +2547,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 11292,
-    "company": "QNB Group",
-    "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
-    "score": 8,
-    "url": "https://www.linkedin.com/jobs/view/4496116897",
-    "domain": "linkedin.com"
-   },
    {
     "row": 10403,
     "company": "UBP",
@@ -2609,9 +2578,50 @@
     "score": 7,
     "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
     "domain": "job-room.ch"
+   },
+   {
+    "row": 9850,
+    "company": "Swissquote",
+    "title": "Compliance Officer - Sanctions Gland, Switzerland",
+    "score": 6,
+    "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+    "domain": "jobs.smartrecruiters.com"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-18T19:52:34+01:00",
+    "row": 11292,
+    "company": "QNB Group",
+    "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+    "score": 8,
+    "domain": "linkedin.com",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 162
+   },
+   {
+    "ts": "2026-12-18T19:52:13+01:00",
+    "row": 11246,
+    "company": "Banque de Commerce et de Placements SA",
+    "title": "Compliance Officer",
+    "score": 8,
+    "domain": "jobup.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 210
+   },
+   {
+    "ts": "2026-12-18T19:49:52+01:00",
+    "row": 11102,
+    "company": "Vyntra Switzerland SA",
+    "title": "Fraud Intelligence Analyst Full-Time",
+    "score": 8,
+    "domain": "jobagent.ch",
+    "state": "review",
+    "note": "4 avisos",
+    "dur_s": 243
+   },
    {
     "ts": "2026-12-18T19:48:42+01:00",
     "row": 10451,
@@ -2633,43 +2643,64 @@
     "state": "review",
     "note": "5 avisos",
     "dur_s": 294
-   },
-   {
-    "ts": "2026-12-18T18:37:28+01:00",
-    "row": 11244,
-    "company": "Ernst & Young AG",
-    "title": "Risk Manager in Geneva - Non-financial risk management",
-    "score": 10,
-    "domain": "jobagent.ch",
-    "state": "review",
-    "note": "9 avisos",
-    "dur_s": 399
-   },
-   {
-    "ts": "2026-12-18T18:35:58+01:00",
-    "row": 10452,
-    "company": "EY Suisse",
-    "title": "Assistant(e) Asset Management Audit",
-    "score": 9,
-    "domain": "careers.ey.com",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 168
-   },
-   {
-    "ts": "2026-12-18T18:33:09+01:00",
-    "row": 10864,
-    "company": "",
-    "title": "Business Analyst - Secteur Luxe",
-    "score": 10,
-    "domain": "job-room.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 141
    }
   ]
  },
  "runs": [
+  {
+   "row": 11292,
+   "folder": "11292_qnb-group-financial-analyst-regulatory-r",
+   "company": "QNB Group",
+   "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+   "url": "https://www.linkedin.com/jobs/view/4496116897",
+   "lang": "en",
+   "started": "2026-12-18T19:50:23",
+   "finished": "2026-12-18T19:52:33",
+   "dur_min": 2.2,
+   "phase": "done",
+   "status": "TAILORED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 3,
+   "verify_ok": false
+  },
+  {
+   "row": 11246,
+   "folder": "11246_banque-de-commerce-et-de-placements-sa-c",
+   "company": "Banque de Commerce et de Placements SA",
+   "title": "Compliance Officer",
+   "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+   "lang": "en",
+   "started": "2026-12-18T19:49:22",
+   "finished": "2026-12-18T19:52:12",
+   "dur_min": 2.8,
+   "phase": "done",
+   "status": "TAILORED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 4,
+   "verify_ok": false
+  },
   {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
@@ -2705,10 +2736,10 @@
    "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
    "lang": "en",
    "started": "2026-12-18T19:46:13",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-18T19:49:51",
+   "dur_min": 3.6,
+   "phase": "done",
+   "status": "TAILORED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
@@ -2718,11 +2749,11 @@
    "form_reached": false,
    "apply_path": "",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
+   "files_total": 2,
+   "required_missing": 3,
    "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "avisos": 4,
+   "verify_ok": false
   },
   {
    "row": 10805,
