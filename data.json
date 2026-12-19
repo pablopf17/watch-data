@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-19T12:20:37",
+ "generated": "2026-12-19T12:26:34",
  "kpis": {
   "runs": 215,
-  "done": 204,
-  "ok": 88,
-  "ok_pct": 43.1,
-  "applied": 60,
+  "done": 205,
+  "ok": 89,
+  "ok_pct": 43.4,
+  "applied": 61,
   "blocked": 94,
   "manual": 32,
-  "manual_pct": 15.7,
+  "manual_pct": 15.6,
   "median_min": 4.5,
-  "median_min_ok": 5.9,
-  "median_min_applied": 7.3,
+  "median_min_ok": 5.8,
+  "median_min_applied": 7.0,
   "p90_min": 17.5,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-19T16:10:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 163,
+   "n_pairs": 164,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.76,
+   "mean_h5": 3.75,
    "tokens_per_cand_m": 0.62
   }
  },
@@ -128,8 +128,8 @@
   {
    "d": "2026-12-19",
    "runs": 11,
-   "ok": 5,
-   "applied": 7,
+   "ok": 6,
+   "applied": 8,
    "blocked": 5
   }
  ],
@@ -190,7 +190,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 1,
     "cards": [
      {
       "row": 10937,
@@ -199,18 +199,7 @@
       "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T12:20:37"
-     },
-     {
-      "row": 10952,
-      "company": "Raiffeisen Schweiz Genossenschaft",
-      "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
-      "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-19T12:17:38",
-      "cv_pdf": "https://drive.google.com/file/d/1o7aU8pMjZH4cVfMsxDo-VfxYdL8uFOew/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1CX777lA3ksaTLCJAzj1tAo6hn-RSyZFj/view?usp=drivesdk"
+      "ts": "2026-12-19T12:26:34"
      }
     ],
     "more": 0
@@ -369,8 +358,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 118,
+    "count": 119,
     "cards": [
+     {
+      "row": 10952,
+      "company": "Raiffeisen Schweiz Genossenschaft",
+      "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+      "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
+      "score": "",
+      "note": "enviada · pasada paró en 9 avisos",
+      "ts": "2026-12-19T12:17:38",
+      "cv_pdf": "https://drive.google.com/file/d/1o7aU8pMjZH4cVfMsxDo-VfxYdL8uFOew/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1CX777lA3ksaTLCJAzj1tAo6hn-RSyZFj/view?usp=drivesdk"
+     },
      {
       "row": 10509,
       "company": "VAUDOISE ASSURANCES HOLDING SA",
@@ -2488,7 +2488,7 @@
     "company": "Raiffeisen Schweiz Genossenschaft",
     "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
     "started": "2026-12-19T12:17:38",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2555,7 +2555,7 @@
   "pending": 1,
   "counters": {
    "pending": 1,
-   "sent": 6,
+   "sent": 7,
    "review": 0,
    "blocked": 2,
    "errors": 0,
@@ -2580,6 +2580,17 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-19T12:21:28+01:00",
+    "row": 10952,
+    "company": "Raiffeisen Schweiz Genossenschaft",
+    "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+    "score": 6,
+    "domain": "jobagent.ch",
+    "state": "sent",
+    "note": "enviada",
+    "dur_s": 243
+   },
    {
     "ts": "2026-12-19T12:17:25+01:00",
     "row": 10776,
@@ -2623,17 +2634,6 @@
     "state": "timeout",
     "note": "sin cerrar en 600s",
     "dur_s": null
-   },
-   {
-    "ts": "2026-12-19T11:03:07+01:00",
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "score": 6,
-    "domain": "jobagent.ch",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 132
    }
   ]
  },
@@ -2646,24 +2646,24 @@
    "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
    "lang": "de",
    "started": "2026-12-19T12:17:38",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T12:21:28",
+   "dur_min": 3.8,
+   "phase": "done",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
+   "ok": true,
+   "applied": true,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 3,
+   "files_total": 4,
    "required_missing": 0,
    "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "avisos": 9,
+   "verify_ok": false
   },
   {
    "row": 11243,
