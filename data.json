@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-19T20:11:34",
+ "generated": "2026-12-19T20:35:36",
  "kpis": {
   "runs": 216,
-  "done": 206,
+  "done": 205,
   "ok": 90,
-  "ok_pct": 43.7,
-  "applied": 63,
-  "blocked": 94,
-  "manual": 31,
-  "manual_pct": 15.0,
+  "ok_pct": 43.9,
+  "applied": 64,
+  "blocked": 93,
+  "manual": 30,
+  "manual_pct": 14.6,
   "median_min": 4.5,
   "median_min_ok": 5.9,
-  "median_min_applied": 7.6,
-  "p90_min": 19.3,
-  "per_hour": 5.17,
-  "median_gap_min": 11.6,
-  "last_24h": 19,
+  "median_min_applied": 7.7,
+  "p90_min": 19.5,
+  "per_hour": 5.08,
+  "median_gap_min": 11.8,
+  "last_24h": 20,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -64,10 +64,10 @@
   },
   {
    "d": "2026-11-11",
-   "runs": 12,
+   "runs": 11,
    "ok": 4,
    "applied": 3,
-   "blocked": 5
+   "blocked": 4
   },
   {
    "d": "2026-11-17",
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 17,
+   "runs": 18,
    "ok": 9,
-   "applied": 10,
-   "blocked": 8
+   "applied": 11,
+   "blocked": 9
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 24
+   "n": 23
   },
   {
    "reason": "otro",
@@ -167,26 +167,27 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 9575,
+      "company": "Richemont",
+      "title": "Business Performance & Data Analytics Project Manager",
+      "url": "https://www.linkedin.com/jobs/view/4479362300/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T20:34:44",
+      "cv_pdf": "https://drive.google.com/file/d/18JQvhxdcF5yqgCY5NJmpRjdTJCFrJSMR/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/166GrHiWQgZjv7FswMQOzIS2j1Fa_Yrso/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 10,
+    "count": 8,
     "cards": [
-     {
-      "row": 9534,
-      "company": "Deloitte AG",
-      "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
-      "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
-      "score": "",
-      "note": "sesion_navegador",
-      "ts": "2026-12-19T20:04:40",
-      "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
-     },
      {
       "row": 11244,
       "company": "Ernst & Young AG",
@@ -274,17 +275,6 @@
       "ts": "2026-11-17T14:05:19",
       "cv_pdf": "https://drive.google.com/file/d/1yOYPWtBmohpEGM5wM2Zrc0Qj4wLhf_xL/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1j9UyLb5b710WGTgiacumLN6e1bYw5js7/view?usp=drivesdk"
-     },
-     {
-      "row": 9575,
-      "company": "Richemont",
-      "title": "Business Performance & Data Analytics Project Manager",
-      "url": "https://www.linkedin.com/jobs/view/4479362300/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-11T18:33:08",
-      "cv_pdf": "https://drive.google.com/file/d/18JQvhxdcF5yqgCY5NJmpRjdTJCFrJSMR/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/166GrHiWQgZjv7FswMQOzIS2j1Fa_Yrso/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -292,8 +282,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 122,
+    "count": 123,
     "cards": [
+     {
+      "row": 9534,
+      "company": "Deloitte AG",
+      "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
+      "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
+      "score": "",
+      "note": "enviada · pasada paró en sesion_navegador",
+      "ts": "2026-12-19T20:04:40",
+      "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
+     },
      {
       "row": 11223,
       "company": "Grant Thornton Advisory AG",
@@ -2458,12 +2459,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 182,
-   "runs_today": 15,
+   "runs_today": 16,
    "last": {
-    "row": 9534,
-    "company": "Deloitte AG",
-    "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
-    "started": "2026-12-19T20:04:40",
+    "row": 9575,
+    "company": "Richemont",
+    "title": "Business Performance & Data Analytics Project Manager",
+    "started": "2026-12-19T20:34:44",
     "applied": false
    },
    "limit": {
@@ -2526,7 +2527,7 @@
    "login_blocked": 0
   },
   "config": {
-   "max": 4,
+   "max": 3,
    "min_score": 0,
    "engine": "claude",
    "timeout": 600,
@@ -2593,6 +2594,33 @@
  },
  "runs": [
   {
+   "row": 9575,
+   "folder": "9575_richemont-business-performance-data-anal",
+   "company": "Richemont",
+   "title": "Business Performance & Data Analytics Project Manager",
+   "url": "https://www.linkedin.com/jobs/view/4479362300/",
+   "lang": "en",
+   "started": "2026-12-19T20:34:44",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "linkedin_external",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 2,
+   "avisos": 5,
+   "verify_ok": false
+  },
+  {
    "row": 9534,
    "folder": "9534_deloitte-ag-senior-consultant-manager-ba",
    "company": "Deloitte AG",
@@ -2600,16 +2628,16 @@
    "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
    "lang": "en",
    "started": "2026-12-19T20:04:40",
-   "finished": "2026-12-19T20:10:42",
-   "dur_min": 6.0,
+   "finished": "2026-12-19T20:31:12",
+   "dur_min": 26.5,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "sesion_navegador",
    "manual": false,
    "ok": false,
-   "applied": false,
+   "applied": true,
    "form_reached": true,
    "apply_path": "directo",
    "files_verified": 0,
@@ -4276,33 +4304,6 @@
    "started": "2026-11-11T18:35:26",
    "finished": "2026-11-11T18:42:56",
    "dur_min": 7.5,
-   "phase": "done",
-   "status": "PENDING APPROVAL",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "linkedin_external",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 2,
-   "avisos": 5,
-   "verify_ok": false
-  },
-  {
-   "row": 9575,
-   "folder": "9575_richemont-business-performance-data-anal",
-   "company": "Richemont",
-   "title": "Business Performance & Data Analytics Project Manager",
-   "url": "https://www.linkedin.com/jobs/view/4479362300/",
-   "lang": "en",
-   "started": "2026-11-11T18:33:08",
-   "finished": "2026-11-11T18:42:51",
-   "dur_min": 9.7,
    "phase": "done",
    "status": "PENDING APPROVAL",
    "status_at_start": "PENDING APPROVAL",
