@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-19T17:11:33",
+ "generated": "2026-12-19T17:47:33",
  "kpis": {
   "runs": 216,
-  "done": 206,
-  "ok": 89,
-  "ok_pct": 43.2,
+  "done": 205,
+  "ok": 88,
+  "ok_pct": 42.9,
   "applied": 61,
   "blocked": 95,
   "manual": 33,
-  "manual_pct": 16.0,
+  "manual_pct": 16.1,
   "median_min": 4.5,
-  "median_min_ok": 5.8,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.0,
-  "p90_min": 17.4,
-  "per_hour": 5.36,
-  "median_gap_min": 11.2,
-  "last_24h": 18,
+  "p90_min": 17.5,
+  "per_hour": 5.17,
+  "median_gap_min": 11.6,
+  "last_24h": 19,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -99,8 +99,8 @@
   },
   {
    "d": "2026-11-23",
-   "runs": 8,
-   "ok": 1,
+   "runs": 7,
+   "ok": 0,
    "applied": 0,
    "blocked": 7
   },
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 12,
+   "runs": 13,
    "ok": 6,
    "applied": 8,
    "blocked": 6
@@ -167,14 +167,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10369,
+      "company": "Coni & Partner AG",
+      "title": "Operational Risk Specialist Bank",
+      "url": "https://www.jobagent.ch/mail/job/3257435965/34465947",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-19T17:46:43",
+      "cv_pdf": "https://drive.google.com/file/d/1T7uA1rOqg4JU9OGp48K3uwq261Wwho6m/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1A1HXiaAI7v5evhwhVC896lCXhc926894/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 14,
+    "count": 13,
     "cards": [
      {
       "row": 11242,
@@ -274,17 +286,6 @@
       "ts": "2026-11-23T12:46:51",
       "cv_pdf": "https://drive.google.com/file/d/1-NMomvsFQRXTCoe85kXTTA1JrFTDePX3/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1Ukybz5xIK1y_Lj0lGs9bE03IwhVQoFQM/view?usp=drivesdk"
-     },
-     {
-      "row": 10369,
-      "company": "Coni & Partner AG",
-      "title": "Operational Risk Specialist Bank",
-      "url": "https://www.jobagent.ch/mail/job/3257435965/34465947",
-      "score": "",
-      "note": "6 avisos",
-      "ts": "2026-11-23T12:36:39",
-      "cv_pdf": "https://drive.google.com/file/d/1T7uA1rOqg4JU9OGp48K3uwq261Wwho6m/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1A1HXiaAI7v5evhwhVC896lCXhc926894/view?usp=drivesdk"
      },
      {
       "row": 9212,
@@ -2458,12 +2459,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 184,
-   "runs_today": 12,
+   "runs_today": 13,
    "last": {
-    "row": 11242,
-    "company": "UBP",
-    "title": "Credit Risk Officer",
-    "started": "2026-12-19T14:16:04",
+    "row": 10369,
+    "company": "Coni & Partner AG",
+    "title": "Operational Risk Specialist Bank",
+    "started": "2026-12-19T17:46:43",
     "applied": false
    },
    "limit": {
@@ -2592,6 +2593,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 10369,
+   "folder": "10369_coni-partner-ag-operational-risk-special",
+   "company": "Coni & Partner AG",
+   "title": "Operational Risk Specialist Bank",
+   "url": "https://www.jobagent.ch/mail/job/3257435965/34465947",
+   "lang": "en",
+   "started": "2026-12-19T17:46:43",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
   {
    "row": 11242,
    "folder": "11242_ubp-credit-risk-officer",
@@ -3752,33 +3780,6 @@
    "needs_approval": 2,
    "avisos": 5,
    "verify_ok": true
-  },
-  {
-   "row": 10369,
-   "folder": "10369_coni-partner-ag-operational-risk-special",
-   "company": "Coni & Partner AG",
-   "title": "Operational Risk Specialist Bank",
-   "url": "https://www.jobagent.ch/mail/job/3257435965/34465947",
-   "lang": "en",
-   "started": "2026-11-23T12:36:39",
-   "finished": "2026-11-23T12:41:38",
-   "dur_min": 5.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 0,
-   "needs_approval": 1,
-   "avisos": 6,
-   "verify_ok": false
   },
   {
    "row": 10370,
