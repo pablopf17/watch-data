@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-19T18:47:34",
+ "generated": "2026-12-19T18:53:35",
  "kpis": {
   "runs": 216,
   "done": 205,
-  "ok": 87,
-  "ok_pct": 42.4,
-  "applied": 61,
-  "blocked": 96,
+  "ok": 88,
+  "ok_pct": 42.9,
+  "applied": 62,
+  "blocked": 95,
   "manual": 33,
   "manual_pct": 16.1,
-  "median_min": 4.4,
-  "median_min_ok": 5.8,
-  "median_min_applied": 7.0,
-  "p90_min": 17.9,
+  "median_min": 4.5,
+  "median_min_ok": 5.9,
+  "median_min_applied": 7.3,
+  "p90_min": 18.7,
   "per_hour": 5.36,
   "median_gap_min": 11.2,
   "last_24h": 18,
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-19",
    "runs": 16,
-   "ok": 6,
-   "applied": 8,
-   "blocked": 9
+   "ok": 7,
+   "applied": 9,
+   "blocked": 8
   }
  ],
  "blockers": [
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 13
+   "n": 12
   },
   {
    "reason": "captcha",
@@ -186,7 +186,7 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 11,
+    "count": 10,
     "cards": [
      {
       "row": 11223,
@@ -220,17 +220,6 @@
       "ts": "2026-12-19T18:04:41",
       "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
-     },
-     {
-      "row": 11242,
-      "company": "UBP",
-      "title": "Credit Risk Officer",
-      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
-      "score": "",
-      "note": "2fa",
-      "ts": "2026-12-19T17:57:26",
-      "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
      },
      {
       "row": 11179,
@@ -315,8 +304,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 120,
+    "count": 121,
     "cards": [
+     {
+      "row": 11242,
+      "company": "UBP",
+      "title": "Credit Risk Officer",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+      "score": "",
+      "note": "enviada · pasada paró en 3 avisos",
+      "ts": "2026-12-19T17:57:26",
+      "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
+     },
      {
       "row": 10952,
       "company": "Raiffeisen Schweiz Genossenschaft",
@@ -2519,9 +2519,9 @@
   "pending": 0,
   "counters": {
    "pending": 0,
-   "sent": 0,
+   "sent": 1,
    "review": 0,
-   "blocked": 1,
+   "blocked": 0,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 1
@@ -2542,8 +2542,8 @@
     "title": "Credit Risk Officer",
     "score": 6,
     "domain": "iaadtu.fa.ocs.oraclecloud.eu",
-    "state": "blocked",
-    "note": "login",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 126
    },
    {
@@ -2709,23 +2709,23 @@
    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
    "lang": "en",
    "started": "2026-12-19T17:57:26",
-   "finished": "2026-12-19T17:59:35",
-   "dur_min": 2.1,
+   "finished": "2026-12-19T18:48:18",
+   "dur_min": 50.9,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "2fa",
+   "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
+   "ok": true,
+   "applied": true,
+   "form_reached": true,
    "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 4,
-   "needs_approval": 1,
-   "avisos": 5,
+   "files_verified": 4,
+   "files_total": 4,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 3,
    "verify_ok": false
   },
   {
