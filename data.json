@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-19T09:33:54",
+ "generated": "2026-12-19T09:39:55",
  "kpis": {
   "runs": 213,
-  "done": 201,
-  "ok": 87,
-  "ok_pct": 43.3,
+  "done": 203,
+  "ok": 89,
+  "ok_pct": 43.8,
   "applied": 58,
   "blocked": 92,
   "manual": 32,
-  "manual_pct": 15.9,
+  "manual_pct": 15.8,
   "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 6.8,
-  "p90_min": 15.5,
-  "per_hour": 5.56,
-  "median_gap_min": 10.8,
+  "p90_min": 15.4,
+  "per_hour": 5.45,
+  "median_gap_min": 11.0,
   "last_24h": 17,
   "retries": 1,
-  "queue_pending": 5,
+  "queue_pending": 3,
   "claude_usage": {
-   "h5": 15.0,
+   "h5": 17.0,
    "d7": 15.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 156,
+   "n_pairs": 159,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.84,
-   "tokens_per_cand_m": 0.64
+   "mean_h5": 3.81,
+   "tokens_per_cand_m": 0.63
   }
  },
  "per_day": [
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-19",
    "runs": 9,
-   "ok": 4,
+   "ok": 6,
    "applied": 5,
-   "blocked": 4
+   "blocked": 3
   }
  ],
  "blockers": [
@@ -212,24 +212,32 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 1,
     "cards": [
      {
-      "row": 9850,
-      "company": "Swissquote",
-      "title": "Compliance Officer - Sanctions Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "row": 10776,
+      "company": "Bank Syz",
+      "title": "Regulatory Reporting Specialist",
+      "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T09:33:54"
-     },
+      "ts": "2026-12-19T09:39:55"
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 16,
+    "cards": [
      {
       "row": 11243,
       "company": "",
       "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
       "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-19T09:31:11",
       "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
@@ -240,19 +248,11 @@
       "title": "Compliance Officer - Sanctions Gland, Switzerland",
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-19T09:31:11",
       "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 14,
-    "cards": [
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -1693,7 +1693,7 @@
       "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-19T08:20:17",
+      "ts": "2026-12-19T09:34:59",
       "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
      },
@@ -2484,10 +2484,10 @@
    "runs": 181,
    "runs_today": 9,
    "last": {
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "started": "2026-12-19T09:31:11",
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "started": "2026-12-19T09:34:59",
     "applied": false
    },
    "limit": {
@@ -2539,25 +2539,25 @@
  "queue": {
   "exists": true,
   "running": {
-   "row": 9850,
-   "company": "Swissquote",
-   "title": "Compliance Officer - Sanctions Gland, Switzerland",
+   "row": 10776,
+   "company": "Bank Syz",
+   "title": "Regulatory Reporting Specialist",
    "score": 6,
-   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-   "domain": "jobs.smartrecruiters.com",
+   "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
+   "domain": "syzgroup.com",
    "status": "TAILORED",
    "state": "running",
    "note": "",
-   "started": "2026-12-19T09:30:54+01:00",
-   "pid": 33636,
+   "started": "2026-12-19T09:36:22+01:00",
+   "pid": 20120,
    "lane": 1
   },
-  "pending": 5,
+  "pending": 3,
   "counters": {
-   "pending": 5,
+   "pending": 3,
    "sent": 4,
-   "review": 0,
-   "blocked": 0,
+   "review": 2,
+   "blocked": 1,
    "errors": 0,
    "skipped": 4,
    "login_blocked": 0
@@ -2570,22 +2570,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "score": 6,
-    "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
-    "domain": "jobagent.ch"
-   },
-   {
-    "row": 10776,
-    "company": "Bank Syz",
-    "title": "Regulatory Reporting Specialist",
-    "score": 6,
-    "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
-    "domain": "syzgroup.com"
-   },
    {
     "row": 10937,
     "company": "CACEIS (Switzerland) SA",
@@ -2613,6 +2597,39 @@
   ],
   "last": [
    {
+    "ts": "2026-12-19T09:37:07+01:00",
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "score": 6,
+    "domain": "jobagent.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 141
+   },
+   {
+    "ts": "2026-12-19T09:36:22+01:00",
+    "row": 9850,
+    "company": "Swissquote",
+    "title": "Compliance Officer - Sanctions Gland, Switzerland",
+    "score": 6,
+    "domain": "jobs.smartrecruiters.com",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 327
+   },
+   {
+    "ts": "2026-12-19T09:34:46+01:00",
+    "row": 11243,
+    "company": "",
+    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 231
+   },
+   {
     "ts": "2026-12-19T08:26:14+01:00",
     "row": 10674,
     "company": "SpeciTec SA",
@@ -2633,43 +2650,37 @@
     "state": "blocked",
     "note": "adjunto_no_verificado",
     "dur_s": 411
-   },
-   {
-    "ts": "2026-12-19T08:22:23+01:00",
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "score": 6,
-    "domain": "jobagent.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 141
-   },
-   {
-    "ts": "2026-12-19T08:20:02+01:00",
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "score": 7,
-    "domain": "job-room.ch",
-    "state": "review",
-    "note": "6 avisos",
-    "dur_s": 249
-   },
-   {
-    "ts": "2026-12-19T07:11:26+01:00",
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "score": 7,
-    "domain": "job-room.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 135
    }
   ]
  },
  "runs": [
+  {
+   "row": 10509,
+   "folder": "10509_vaudoise-assurances-holding-sa-responsab",
+   "company": "VAUDOISE ASSURANCES HOLDING SA",
+   "title": "Responsable Portfolio Management Office - 80-100%",
+   "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
+   "lang": "fr",
+   "started": "2026-12-19T09:34:59",
+   "finished": "2026-12-19T09:37:05",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11243,
    "folder": "11243_chef-de-projet-business-analyst-implemen",
@@ -2678,15 +2689,15 @@
    "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
    "lang": "fr",
    "started": "2026-12-19T09:31:11",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T09:34:43",
+   "dur_min": 3.5,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "agregador",
@@ -2694,7 +2705,7 @@
    "files_total": 2,
    "required_missing": 0,
    "needs_approval": 1,
-   "avisos": 6,
+   "avisos": 5,
    "verify_ok": false
   },
   {
@@ -2705,23 +2716,23 @@
    "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
    "lang": "en",
    "started": "2026-12-19T09:31:11",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T09:36:20",
+   "dur_min": 5.2,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "adjunto_no_verificado",
+   "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
    "files_verified": 0,
-   "files_total": 4,
+   "files_total": 2,
    "required_missing": 1,
    "needs_approval": 1,
-   "avisos": 7,
+   "avisos": 5,
    "verify_ok": false
   },
   {
@@ -2749,33 +2760,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 8,
-   "verify_ok": false
-  },
-  {
-   "row": 10509,
-   "folder": "10509_vaudoise-assurances-holding-sa-responsab",
-   "company": "VAUDOISE ASSURANCES HOLDING SA",
-   "title": "Responsable Portfolio Management Office - 80-100%",
-   "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
-   "lang": "fr",
-   "started": "2026-12-19T08:20:17",
-   "finished": "2026-12-19T08:22:22",
-   "dur_min": 2.1,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 5,
    "verify_ok": false
   },
   {
