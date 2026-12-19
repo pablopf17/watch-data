@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:09:55",
+ "generated": "2026-12-19T11:15:56",
  "kpis": {
   "runs": 213,
   "done": 203,
@@ -19,7 +19,7 @@
   "retries": 1,
   "queue_pending": 2,
   "claude_usage": {
-   "h5": 33.0,
+   "h5": 34.0,
    "d7": 17.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -212,18 +212,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 10776,
-      "company": "Bank Syz",
-      "title": "Regulatory Reporting Specialist",
-      "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
-      "score": 6,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T11:09:55"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -2538,20 +2528,7 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 10776,
-   "company": "Bank Syz",
-   "title": "Regulatory Reporting Specialist",
-   "score": 6,
-   "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
-   "domain": "syzgroup.com",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-19T11:02:52+01:00",
-   "pid": 20928,
-   "lane": 0
-  },
+  "running": null,
   "pending": 2,
   "counters": {
    "pending": 2,
@@ -2560,7 +2537,8 @@
    "blocked": 2,
    "errors": 0,
    "skipped": 5,
-   "login_blocked": 0
+   "login_blocked": 0,
+   "timeout": 2
   },
   "config": {
    "max": 4,
@@ -2588,6 +2566,28 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-19T11:13:09+01:00",
+    "row": 10937,
+    "company": "CACEIS (Switzerland) SA",
+    "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
+    "score": 6,
+    "domain": "jobagent.ch",
+    "state": "timeout",
+    "note": "sin cerrar en 600s",
+    "dur_s": null
+   },
+   {
+    "ts": "2026-12-19T11:12:54+01:00",
+    "row": 10776,
+    "company": "Bank Syz",
+    "title": "Regulatory Reporting Specialist",
+    "score": 6,
+    "domain": "syzgroup.com",
+    "state": "timeout",
+    "note": "sin cerrar en 600s",
+    "dur_s": null
+   },
    {
     "ts": "2026-12-19T11:03:07+01:00",
     "row": 10509,
@@ -2620,28 +2620,6 @@
     "state": "timeout",
     "note": "sin cerrar en 600s",
     "dur_s": null
-   },
-   {
-    "ts": "2026-12-19T09:37:07+01:00",
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "score": 6,
-    "domain": "jobagent.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 141
-   },
-   {
-    "ts": "2026-12-19T09:36:22+01:00",
-    "row": 9850,
-    "company": "Swissquote",
-    "title": "Compliance Officer - Sanctions Gland, Switzerland",
-    "score": 6,
-    "domain": "jobs.smartrecruiters.com",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 327
    }
   ]
  },
