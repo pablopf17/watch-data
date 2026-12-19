@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-19T07:33:58",
+ "generated": "2026-12-19T07:39:57",
  "kpis": {
   "runs": 210,
-  "done": 200,
+  "done": 199,
   "ok": 87,
-  "ok_pct": 43.5,
+  "ok_pct": 43.7,
   "applied": 55,
-  "blocked": 91,
-  "manual": 33,
-  "manual_pct": 16.5,
+  "blocked": 90,
+  "manual": 32,
+  "manual_pct": 16.1,
   "median_min": 4.4,
   "median_min_ok": 5.7,
   "median_min_applied": 6.5,
-  "p90_min": 15.6,
-  "per_hour": 6.06,
-  "median_gap_min": 9.9,
-  "last_24h": 16,
+  "p90_min": 15.7,
+  "per_hour": 5.77,
+  "median_gap_min": 10.4,
+  "last_24h": 14,
   "retries": 1,
   "queue_pending": 7,
   "claude_usage": {
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 26
+   "n": 25
   },
   {
    "reason": "otro",
@@ -245,14 +245,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 16,
+    "count": 1,
     "cards": [
      {
       "row": 11241,
@@ -260,11 +253,19 @@
       "title": "Credit Reporting Officer",
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
       "score": "",
-      "note": "login",
-      "ts": "2026-12-19T07:06:14",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-19T07:39:48",
       "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 15,
+    "cards": [
      {
       "row": 11246,
       "company": "Banque de Commerce et de Placements SA",
@@ -2474,10 +2475,10 @@
    "runs": 178,
    "runs_today": 4,
    "last": {
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "started": "2026-12-19T07:09:30",
+    "row": 11241,
+    "company": "UBP",
+    "title": "Credit Reporting Officer",
+    "started": "2026-12-19T07:39:48",
     "applied": false
    },
    "limit": {
@@ -2648,6 +2649,33 @@
  },
  "runs": [
   {
+   "row": 11241,
+   "folder": "11241_ubp-credit-reporting-officer",
+   "company": "UBP",
+   "title": "Credit Reporting Officer",
+   "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
+   "lang": "en",
+   "started": "2026-12-19T07:39:48",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 4,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
+  {
    "row": 11243,
    "folder": "11243_chef-de-projet-business-analyst-implemen",
    "company": "",
@@ -2672,33 +2700,6 @@
    "required_missing": 3,
    "needs_approval": 1,
    "avisos": 4,
-   "verify_ok": false
-  },
-  {
-   "row": 11241,
-   "folder": "11241_ubp-credit-reporting-officer",
-   "company": "UBP",
-   "title": "Credit Reporting Officer",
-   "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
-   "lang": "en",
-   "started": "2026-12-19T07:06:14",
-   "finished": "2026-12-19T07:09:09",
-   "dur_min": 2.9,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 4,
-   "needs_approval": 1,
-   "avisos": 6,
    "verify_ok": false
   },
   {
