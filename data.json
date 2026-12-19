@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-19T10:58:06",
+ "generated": "2026-12-19T11:03:55",
  "kpis": {
   "runs": 213,
   "done": 203,
-  "ok": 89,
-  "ok_pct": 43.8,
-  "applied": 58,
-  "blocked": 92,
+  "ok": 88,
+  "ok_pct": 43.3,
+  "applied": 59,
+  "blocked": 93,
   "manual": 32,
   "manual_pct": 15.8,
   "median_min": 4.5,
-  "median_min_ok": 5.8,
-  "median_min_applied": 6.8,
-  "p90_min": 15.4,
+  "median_min_ok": 5.9,
+  "median_min_applied": 7.0,
+  "p90_min": 16.7,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
   "last_24h": 17,
   "retries": 1,
-  "queue_pending": 3,
+  "queue_pending": 2,
   "claude_usage": {
-   "h5": 27.0,
+   "h5": 29.0,
    "d7": 16.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 159,
+   "n_pairs": 161,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.81,
+   "mean_h5": 3.8,
    "tokens_per_cand_m": 0.63
   }
  },
@@ -128,15 +128,15 @@
   {
    "d": "2026-12-19",
    "runs": 9,
-   "ok": 6,
-   "applied": 5,
-   "blocked": 3
+   "ok": 5,
+   "applied": 6,
+   "blocked": 4
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 50
+   "n": 51
   },
   {
    "reason": "login / cuenta",
@@ -212,37 +212,25 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10776,
+      "company": "Bank Syz",
+      "title": "Regulatory Reporting Specialist",
+      "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-19T11:03:55"
+     }
+    ],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 15,
+    "count": 13,
     "cards": [
-     {
-      "row": 11243,
-      "company": "",
-      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-      "score": "",
-      "note": "5 avisos",
-      "ts": "2026-12-19T09:31:11",
-      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
-     },
-     {
-      "row": 9850,
-      "company": "Swissquote",
-      "title": "Compliance Officer - Sanctions Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-      "score": "",
-      "note": "5 avisos",
-      "ts": "2026-12-19T09:31:11",
-      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
-     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -392,8 +380,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 116,
+    "count": 117,
     "cards": [
+     {
+      "row": 9850,
+      "company": "Swissquote",
+      "title": "Compliance Officer - Sanctions Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "score": "",
+      "note": "enviada · pasada paró en 5 avisos",
+      "ts": "2026-12-19T09:31:11",
+      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
+     },
      {
       "row": 10674,
       "company": "SpeciTec SA",
@@ -1674,7 +1673,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 81,
+    "count": 82,
     "cards": [
      {
       "row": 10509,
@@ -1683,9 +1682,20 @@
       "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-19T09:34:59",
+      "ts": "2026-12-19T11:01:11",
       "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
+     },
+     {
+      "row": 11243,
+      "company": "",
+      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-19T11:01:09",
+      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
      },
      {
       "row": 10864,
@@ -2477,7 +2487,7 @@
     "row": 10509,
     "company": "VAUDOISE ASSURANCES HOLDING SA",
     "title": "Responsable Portfolio Management Office - 80-100%",
-    "started": "2026-12-19T09:34:59",
+    "started": "2026-12-19T11:01:11",
     "applied": false
    },
    "limit": {
@@ -2528,17 +2538,29 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 3,
+  "running": {
+   "row": 10776,
+   "company": "Bank Syz",
+   "title": "Regulatory Reporting Specialist",
+   "score": 6,
+   "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
+   "domain": "syzgroup.com",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-19T11:02:52+01:00",
+   "pid": 20928,
+   "lane": 0
+  },
+  "pending": 2,
   "counters": {
-   "pending": 3,
-   "sent": 4,
-   "review": 2,
-   "blocked": 1,
+   "pending": 2,
+   "sent": 5,
+   "review": 0,
+   "blocked": 2,
    "errors": 0,
-   "skipped": 4,
-   "login_blocked": 0,
-   "timeout": 1
+   "skipped": 5,
+   "login_blocked": 0
   },
   "config": {
    "max": 4,
@@ -2548,14 +2570,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 10937,
-    "company": "CACEIS (Switzerland) SA",
-    "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
-    "score": 6,
-    "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
-    "domain": "jobagent.ch"
-   },
    {
     "row": 10952,
     "company": "Raiffeisen Schweiz Genossenschaft",
@@ -2574,6 +2588,28 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-19T11:03:07+01:00",
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "score": 6,
+    "domain": "jobagent.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 132
+   },
+   {
+    "ts": "2026-12-19T11:02:52+01:00",
+    "row": 11243,
+    "company": "",
+    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 117
+   },
    {
     "ts": "2026-12-19T09:46:23+01:00",
     "row": 10776,
@@ -2603,31 +2639,9 @@
     "title": "Compliance Officer - Sanctions Gland, Switzerland",
     "score": 6,
     "domain": "jobs.smartrecruiters.com",
-    "state": "review",
-    "note": "5 avisos",
-    "dur_s": 327
-   },
-   {
-    "ts": "2026-12-19T09:34:46+01:00",
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "score": 7,
-    "domain": "job-room.ch",
-    "state": "review",
-    "note": "5 avisos",
-    "dur_s": 231
-   },
-   {
-    "ts": "2026-12-19T08:26:14+01:00",
-    "row": 10674,
-    "company": "SpeciTec SA",
-    "title": "Regulatory Tax Compliance Officer - CDI à 100%",
-    "score": 6,
-    "domain": "jobup.ch",
     "state": "sent",
     "note": "enviada (tracker)",
-    "dur_s": 231
+    "dur_s": 327
    }
   ]
  },
@@ -2639,9 +2653,9 @@
    "title": "Responsable Portfolio Management Office - 80-100%",
    "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
    "lang": "fr",
-   "started": "2026-12-19T09:34:59",
-   "finished": "2026-12-19T09:37:05",
-   "dur_min": 2.1,
+   "started": "2026-12-19T11:01:11",
+   "finished": "2026-12-19T11:03:05",
+   "dur_min": 1.9,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
@@ -2666,22 +2680,22 @@
    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
    "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
    "lang": "fr",
-   "started": "2026-12-19T09:31:11",
-   "finished": "2026-12-19T09:34:43",
-   "dur_min": 3.5,
+   "started": "2026-12-19T11:01:09",
+   "finished": "2026-12-19T11:02:50",
+   "dur_min": 1.7,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario",
    "manual": false,
-   "ok": true,
+   "ok": false,
    "applied": false,
-   "form_reached": true,
+   "form_reached": false,
    "apply_path": "agregador",
-   "files_verified": 1,
+   "files_verified": 0,
    "files_total": 2,
-   "required_missing": 0,
+   "required_missing": 3,
    "needs_approval": 1,
    "avisos": 5,
    "verify_ok": false
@@ -2694,16 +2708,16 @@
    "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
    "lang": "en",
    "started": "2026-12-19T09:31:11",
-   "finished": "2026-12-19T09:36:20",
-   "dur_min": 5.2,
+   "finished": "2026-12-19T10:59:50",
+   "dur_min": 88.7,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
    "ok": true,
-   "applied": false,
+   "applied": true,
    "form_reached": true,
    "apply_path": "directo",
    "files_verified": 0,
