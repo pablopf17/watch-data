@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-19T18:41:37",
+ "generated": "2026-12-19T18:47:34",
  "kpis": {
   "runs": 216,
   "done": 205,
-  "ok": 88,
-  "ok_pct": 42.9,
+  "ok": 87,
+  "ok_pct": 42.4,
   "applied": 61,
-  "blocked": 95,
-  "manual": 32,
-  "manual_pct": 15.6,
+  "blocked": 96,
+  "manual": 33,
+  "manual_pct": 16.1,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
+  "median_min_ok": 5.8,
   "median_min_applied": 7.0,
-  "p90_min": 17.5,
-  "per_hour": 5.45,
-  "median_gap_min": 11.0,
+  "p90_min": 17.9,
+  "per_hour": 5.36,
+  "median_gap_min": 11.2,
   "last_24h": 18,
   "retries": 1,
   "queue_pending": 0,
@@ -24,13 +24,13 @@
    "h5_reset": "2026-12-19T21:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 171,
+   "n_pairs": 172,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.63,
-   "tokens_per_cand_m": 0.6
+   "mean_h5": 3.66,
+   "tokens_per_cand_m": 0.61
   }
  },
  "per_day": [
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-19",
    "runs": 16,
-   "ok": 7,
+   "ok": 6,
    "applied": 8,
    "blocked": 9
   }
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 25
+   "n": 26
   },
   {
    "reason": "otro",
@@ -170,15 +170,15 @@
     "count": 1,
     "cards": [
      {
-      "row": 11223,
-      "company": "Grant Thornton Advisory AG",
-      "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
-      "url": "https://www.jobs.ch/fr/offres-emplois/detail/05643e80-17df-412d-ad7c-f9bbd5ade201",
+      "row": 11244,
+      "company": "Ernst & Young AG",
+      "title": "Risk Manager in Geneva - Non-financial risk management",
+      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
       "score": "",
       "note": "running · sin cerrar",
-      "ts": "2026-12-19T18:12:59",
-      "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
+      "ts": "2026-12-19T18:44:42",
+      "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -188,6 +188,17 @@
     "label": "🟠 Revisión · necesitan a Pablo",
     "count": 11,
     "cards": [
+     {
+      "row": 11223,
+      "company": "Grant Thornton Advisory AG",
+      "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
+      "url": "https://www.jobs.ch/fr/offres-emplois/detail/05643e80-17df-412d-ad7c-f9bbd5ade201",
+      "score": "",
+      "note": "login",
+      "ts": "2026-12-19T18:12:59",
+      "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -220,17 +231,6 @@
       "ts": "2026-12-19T17:57:26",
       "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
-     },
-     {
-      "row": 11244,
-      "company": "Ernst & Young AG",
-      "title": "Risk Manager in Geneva - Non-financial risk management",
-      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
-      "score": "",
-      "note": "11 avisos",
-      "ts": "2026-12-19T17:49:27",
-      "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
      },
      {
       "row": 11179,
@@ -2458,8 +2458,8 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 183,
-   "runs_today": 15,
+   "runs": 182,
+   "runs_today": 14,
    "last": {
     "row": 10451,
     "company": "EY Suisse",
@@ -2481,13 +2481,13 @@
    "label": "Hermes",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Local\\hermes\\hermes-agent\\.hermes\\bin\\hermes.EXE",
-   "runs": 17,
-   "runs_today": 1,
+   "runs": 18,
+   "runs_today": 2,
    "last": {
-    "row": 11223,
-    "company": "Grant Thornton Advisory AG",
-    "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
-    "started": "2026-12-19T18:12:59",
+    "row": 11244,
+    "company": "Ernst & Young AG",
+    "title": "Risk Manager in Geneva - Non-financial risk management",
+    "started": "2026-12-19T18:44:42",
     "applied": false
    },
    "limit": null,
@@ -2594,6 +2594,33 @@
  },
  "runs": [
   {
+   "row": 11244,
+   "folder": "11244_ernst-young-ag-risk-manager-in-geneva-no",
+   "company": "Ernst & Young AG",
+   "title": "Risk Manager in Geneva - Non-financial risk management",
+   "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+   "lang": "en",
+   "started": "2026-12-19T18:44:42",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "hermes",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 2,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 11,
+   "verify_ok": true
+  },
+  {
    "row": 11223,
    "folder": "11223_grant-thornton-advisory-ag-senior-consul",
    "company": "Grant Thornton Advisory AG",
@@ -2601,24 +2628,24 @@
    "url": "https://www.jobs.ch/fr/offres-emplois/detail/05643e80-17df-412d-ad7c-f9bbd5ade201",
    "lang": "en",
    "started": "2026-12-19T18:12:59",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T18:43:44",
+   "dur_min": 30.8,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "hermes",
-   "blocked": "sin_formulario",
-   "manual": false,
+   "blocked": "login",
+   "manual": true,
    "ok": false,
    "applied": false,
-   "form_reached": false,
+   "form_reached": true,
    "apply_path": "agregador",
-   "files_verified": 0,
+   "files_verified": 2,
    "files_total": 2,
-   "required_missing": 3,
+   "required_missing": 1,
    "needs_approval": 1,
-   "avisos": 5,
-   "verify_ok": false
+   "avisos": 6,
+   "verify_ok": true
   },
   {
    "row": 10451,
@@ -2700,33 +2727,6 @@
    "needs_approval": 1,
    "avisos": 5,
    "verify_ok": false
-  },
-  {
-   "row": 11244,
-   "folder": "11244_ernst-young-ag-risk-manager-in-geneva-no",
-   "company": "Ernst & Young AG",
-   "title": "Risk Manager in Geneva - Non-financial risk management",
-   "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
-   "lang": "en",
-   "started": "2026-12-19T17:49:27",
-   "finished": "2026-12-19T17:55:46",
-   "dur_min": 6.3,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "intermedio",
-   "files_verified": 2,
-   "files_total": 2,
-   "required_missing": 0,
-   "needs_approval": 1,
-   "avisos": 11,
-   "verify_ok": true
   },
   {
    "row": 10369,
