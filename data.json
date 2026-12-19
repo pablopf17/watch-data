@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T06:51:31",
+ "generated": "2026-12-19T07:04:09",
  "kpis": {
-  "runs": 206,
+  "runs": 208,
   "done": 196,
   "ok": 85,
   "ok_pct": 43.4,
@@ -13,11 +13,11 @@
   "median_min_ok": 5.7,
   "median_min_applied": 6.2,
   "p90_min": 14.8,
-  "per_hour": 5.56,
-  "median_gap_min": 10.8,
-  "last_24h": 13,
+  "per_hour": 5.77,
+  "median_gap_min": 10.4,
+  "last_24h": 15,
   "retries": 1,
-  "queue_pending": 11,
+  "queue_pending": 9,
   "claude_usage": {
    "h5": 0.0,
    "d7": 14.0,
@@ -34,13 +34,6 @@
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-04",
-   "runs": 15,
-   "ok": 3,
-   "applied": 3,
-   "blocked": 6
-  },
   {
    "d": "2026-11-05",
    "runs": 27,
@@ -131,6 +124,13 @@
    "ok": 7,
    "applied": 3,
    "blocked": 6
+  },
+  {
+   "d": "2026-12-19",
+   "runs": 2,
+   "ok": 0,
+   "applied": 0,
+   "blocked": 0
   }
  ],
  "blockers": [
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 11,
+    "count": 9,
     "cards": [
      {
       "row": 11243,
@@ -194,17 +194,6 @@
       "ts": "2026-12-17",
       "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
-     },
-     {
-      "row": 10967,
-      "company": "EY Suisse",
-      "title": "Senior in Financial Investigation and Compliance",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-in-Financial-Investigation-and-Compliance-1212/1464309333/",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-12-09",
-      "cv_pdf": "https://drive.google.com/file/d/1bfuZ4W0J7RMhzVrNRe1vRtGtoBL3w3FZ/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1OzTi4HYFYqyioKAvxwXXUCOxBfSZz0YS/view?usp=drivesdk"
      },
      {
       "row": 10952,
@@ -262,17 +251,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
      },
      {
-      "row": 10403,
-      "company": "UBP",
-      "title": "Internal Audit Manager",
-      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-11-23",
-      "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
-     },
-     {
       "row": 9850,
       "company": "Swissquote",
       "title": "Compliance Officer - Sanctions Gland, Switzerland",
@@ -289,8 +267,40 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 3,
+    "cards": [
+     {
+      "row": 10403,
+      "company": "UBP",
+      "title": "Internal Audit Manager",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
+      "score": 7,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-19T07:04:09"
+     },
+     {
+      "row": 10403,
+      "company": "UBP",
+      "title": "Internal Audit Manager",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-19T07:01:24",
+      "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
+     },
+     {
+      "row": 10967,
+      "company": "EY Suisse",
+      "title": "Senior in Financial Investigation and Compliance",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-in-Financial-Investigation-and-Compliance-1212/1464309333/",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-19T07:01:24",
+      "cv_pdf": "https://drive.google.com/file/d/1bfuZ4W0J7RMhzVrNRe1vRtGtoBL3w3FZ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1OzTi4HYFYqyioKAvxwXXUCOxBfSZz0YS/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2471,13 +2481,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 174,
-   "runs_today": 0,
+   "runs": 176,
+   "runs_today": 2,
    "last": {
-    "row": 11292,
-    "company": "QNB Group",
-    "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
-    "started": "2026-12-18T21:05:15",
+    "row": 10403,
+    "company": "UBP",
+    "title": "Internal Audit Manager",
+    "started": "2026-12-19T07:01:24",
     "applied": false
    },
    "limit": {
@@ -2528,12 +2538,25 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 11,
+  "running": {
+   "row": 10403,
+   "company": "UBP",
+   "title": "Internal Audit Manager",
+   "score": 7,
+   "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
+   "domain": "iaadtu.fa.ocs.oraclecloud.eu",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-19T07:01:00+01:00",
+   "pid": 3276,
+   "lane": 0
+  },
+  "pending": 9,
   "counters": {
-   "pending": 11,
-   "sent": 2,
-   "review": 2,
+   "pending": 9,
+   "sent": 0,
+   "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2547,22 +2570,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 10403,
-    "company": "UBP",
-    "title": "Internal Audit Manager",
-    "score": 7,
-    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
-    "domain": "iaadtu.fa.ocs.oraclecloud.eu"
-   },
-   {
-    "row": 10967,
-    "company": "EY Suisse",
-    "title": "Senior in Financial Investigation and Compliance",
-    "score": 7,
-    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-in-Financial-Investigation-and-Compliance-1212/1464309333/",
-    "domain": "careers.ey.com"
-   },
    {
     "row": 11241,
     "company": "UBP",
@@ -2586,6 +2593,22 @@
     "score": 6,
     "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
     "domain": "jobs.smartrecruiters.com"
+   },
+   {
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "score": 6,
+    "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
+    "domain": "jobagent.ch"
+   },
+   {
+    "row": 10674,
+    "company": "SpeciTec SA",
+    "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+    "score": 6,
+    "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
+    "domain": "jobup.ch"
    }
   ],
   "last": [
@@ -2647,6 +2670,60 @@
   ]
  },
  "runs": [
+  {
+   "row": 10403,
+   "folder": "10403_ubp-internal-audit-manager",
+   "company": "UBP",
+   "title": "Internal Audit Manager",
+   "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
+   "lang": "en",
+   "started": "2026-12-19T07:01:24",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 10967,
+   "folder": "10967_ey-suisse-senior-in-financial-investigat",
+   "company": "EY Suisse",
+   "title": "Senior in Financial Investigation and Compliance",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Senior-in-Financial-Investigation-and-Compliance-1212/1464309333/",
+   "lang": "en",
+   "started": "2026-12-19T07:01:24",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 11292,
    "folder": "11292_qnb-group-financial-analyst-regulatory-r",
