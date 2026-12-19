@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:29:35",
+ "generated": "2026-12-19T15:35:37",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -19,8 +19,8 @@
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 15.0,
-   "d7": 18.0,
+   "h5": 18.0,
+   "d7": 19.0,
    "h5_reset": "2026-12-19T16:10:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
@@ -2523,7 +2523,7 @@
    "blocked": 1,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 1
   },
   "config": {
    "max": 4,
