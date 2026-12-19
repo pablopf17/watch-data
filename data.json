@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-19T08:15:56",
+ "generated": "2026-12-19T08:21:55",
  "kpis": {
-  "runs": 210,
+  "runs": 212,
   "done": 200,
-  "ok": 87,
-  "ok_pct": 43.5,
-  "applied": 56,
-  "blocked": 91,
+  "ok": 88,
+  "ok_pct": 44.0,
+  "applied": 57,
+  "blocked": 90,
   "manual": 32,
   "manual_pct": 16.0,
   "median_min": 4.5,
   "median_min_ok": 5.8,
-  "median_min_applied": 6.6,
+  "median_min_applied": 6.7,
   "p90_min": 15.6,
-  "per_hour": 5.5,
-  "median_gap_min": 10.9,
-  "last_24h": 14,
+  "per_hour": 5.77,
+  "median_gap_min": 10.4,
+  "last_24h": 16,
   "retries": 1,
-  "queue_pending": 6,
+  "queue_pending": 5,
   "claude_usage": {
-   "h5": 9.0,
+   "h5": 13.0,
    "d7": 15.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 153,
+   "stale": false,
+   "n_pairs": 154,
    "cross": 0,
-   "median_h5": 2.0,
+   "median_h5": 3.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
    "mean_h5": 3.88,
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 6,
-   "ok": 4,
-   "applied": 3,
-   "blocked": 2
+   "runs": 8,
+   "ok": 5,
+   "applied": 4,
+   "blocked": 1
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 50
+   "n": 49
   },
   {
    "reason": "login / cuenta",
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 7,
+    "count": 5,
     "cards": [
      {
       "row": 11242,
@@ -216,28 +216,6 @@
       "ts": "2026-12-02",
       "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
-     },
-     {
-      "row": 10509,
-      "company": "VAUDOISE ASSURANCES HOLDING SA",
-      "title": "Responsable Portfolio Management Office - 80-100%",
-      "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-11-26",
-      "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
-     },
-     {
-      "row": 9850,
-      "company": "Swissquote",
-      "title": "Compliance Officer - Sanctions Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-11-13",
-      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -245,7 +223,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 3,
     "cards": [
      {
       "row": 9850,
@@ -254,7 +232,29 @@
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T08:15:56"
+      "ts": "2026-12-19T08:21:55"
+     },
+     {
+      "row": 10509,
+      "company": "VAUDOISE ASSURANCES HOLDING SA",
+      "title": "Responsable Portfolio Management Office - 80-100%",
+      "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T08:20:17",
+      "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
+     },
+     {
+      "row": 9850,
+      "company": "Swissquote",
+      "title": "Compliance Officer - Sanctions Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T08:16:07",
+      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -265,15 +265,15 @@
     "count": 15,
     "cards": [
      {
-      "row": 11246,
-      "company": "Banque de Commerce et de Placements SA",
-      "title": "Compliance Officer",
-      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+      "row": 11243,
+      "company": "",
+      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
-      "note": "8 avisos",
-      "ts": "2026-12-19T08:10:35",
-      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
+      "note": "6 avisos",
+      "ts": "2026-12-19T08:16:07",
+      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
      },
      {
       "row": 10451,
@@ -435,8 +435,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 113,
+    "count": 114,
     "cards": [
+     {
+      "row": 11246,
+      "company": "Banque de Commerce et de Placements SA",
+      "title": "Compliance Officer",
+      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+      "score": "",
+      "note": "enviada · pasada paró en 8 avisos",
+      "ts": "2026-12-19T08:10:35",
+      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
+     },
      {
       "row": 11241,
       "company": "UBP",
@@ -1684,19 +1695,8 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 81,
+    "count": 80,
     "cards": [
-     {
-      "row": 11243,
-      "company": "",
-      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-19T07:09:30",
-      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
-     },
      {
       "row": 10864,
       "company": "",
@@ -2481,13 +2481,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 178,
-   "runs_today": 6,
+   "runs": 180,
+   "runs_today": 8,
    "last": {
-    "row": 11246,
-    "company": "Banque de Commerce et de Placements SA",
-    "title": "Compliance Officer",
-    "started": "2026-12-19T08:10:35",
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "started": "2026-12-19T08:20:17",
     "applied": false
    },
    "limit": {
@@ -2552,11 +2552,11 @@
    "pid": 28620,
    "lane": 1
   },
-  "pending": 6,
+  "pending": 5,
   "counters": {
-   "pending": 6,
+   "pending": 5,
    "sent": 3,
-   "review": 0,
+   "review": 1,
    "blocked": 0,
    "errors": 0,
    "skipped": 3,
@@ -2570,14 +2570,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "score": 6,
-    "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
-    "domain": "jobagent.ch"
-   },
    {
     "row": 10674,
     "company": "SpeciTec SA",
@@ -2609,9 +2601,28 @@
     "score": 6,
     "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
     "domain": "jobagent.ch"
+   },
+   {
+    "row": 11242,
+    "company": "UBP",
+    "title": "Credit Risk Officer",
+    "score": 6,
+    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+    "domain": "iaadtu.fa.ocs.oraclecloud.eu"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-19T08:20:02+01:00",
+    "row": 11243,
+    "company": "",
+    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "review",
+    "note": "6 avisos",
+    "dur_s": 249
+   },
    {
     "ts": "2026-12-19T07:11:26+01:00",
     "row": 11243,
@@ -2655,31 +2666,47 @@
     "state": "sent",
     "note": "enviada (tracker)",
     "dur_s": 297
-   },
-   {
-    "ts": "2026-12-18T21:09:35+01:00",
-    "row": 11246,
-    "company": "Banque de Commerce et de Placements SA",
-    "title": "Compliance Officer",
-    "score": 8,
-    "domain": "jobup.ch",
-    "state": "review",
-    "note": "10 avisos",
-    "dur_s": 273
    }
   ]
  },
  "runs": [
   {
-   "row": 11246,
-   "folder": "11246_banque-de-commerce-et-de-placements-sa-c",
-   "company": "Banque de Commerce et de Placements SA",
-   "title": "Compliance Officer",
-   "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
-   "lang": "en",
-   "started": "2026-12-19T08:10:35",
-   "finished": "2026-12-19T08:14:16",
-   "dur_min": 3.7,
+   "row": 10509,
+   "folder": "10509_vaudoise-assurances-holding-sa-responsab",
+   "company": "VAUDOISE ASSURANCES HOLDING SA",
+   "title": "Responsable Portfolio Management Office - 80-100%",
+   "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
+   "lang": "fr",
+   "started": "2026-12-19T08:20:17",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11243,
+   "folder": "11243_chef-de-projet-business-analyst-implemen",
+   "company": "",
+   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
+   "lang": "fr",
+   "started": "2026-12-19T08:16:07",
+   "finished": "2026-12-19T08:20:01",
+   "dur_min": 3.9,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
@@ -2688,6 +2715,60 @@
    "manual": false,
    "ok": true,
    "applied": false,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
+  {
+   "row": 9850,
+   "folder": "9850_swissquote-compliance-officer-sanctions",
+   "company": "Swissquote",
+   "title": "Compliance Officer - Sanctions Gland, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+   "lang": "en",
+   "started": "2026-12-19T08:16:07",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11246,
+   "folder": "11246_banque-de-commerce-et-de-placements-sa-c",
+   "company": "Banque de Commerce et de Placements SA",
+   "title": "Compliance Officer",
+   "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+   "lang": "en",
+   "started": "2026-12-19T08:10:35",
+   "finished": "2026-12-19T08:20:25",
+   "dur_min": 9.8,
+   "phase": "done",
+   "status": "APPLIED",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": true,
+   "applied": true,
    "form_reached": true,
    "apply_path": "intermedio",
    "files_verified": 4,
@@ -2749,33 +2830,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 9,
-   "verify_ok": false
-  },
-  {
-   "row": 11243,
-   "folder": "11243_chef-de-projet-business-analyst-implemen",
-   "company": "",
-   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-   "lang": "fr",
-   "started": "2026-12-19T07:09:30",
-   "finished": "2026-12-19T07:11:24",
-   "dur_min": 1.9,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 4,
    "verify_ok": false
   },
   {
