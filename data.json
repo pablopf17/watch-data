@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:03:55",
+ "generated": "2026-12-19T11:09:55",
  "kpis": {
   "runs": 213,
   "done": 203,
@@ -19,8 +19,8 @@
   "retries": 1,
   "queue_pending": 2,
   "claude_usage": {
-   "h5": 29.0,
-   "d7": 16.0,
+   "h5": 33.0,
+   "d7": 17.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
@@ -221,7 +221,7 @@
       "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T11:03:55"
+      "ts": "2026-12-19T11:09:55"
      }
     ],
     "more": 0
@@ -1692,7 +1692,7 @@
       "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
       "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-19T11:01:09",
       "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
