@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-19T19:59:36",
+ "generated": "2026-12-19T20:05:35",
  "kpis": {
   "runs": 216,
-  "done": 206,
-  "ok": 91,
-  "ok_pct": 44.2,
+  "done": 205,
+  "ok": 90,
+  "ok_pct": 43.9,
   "applied": 63,
   "blocked": 93,
   "manual": 31,
-  "manual_pct": 15.0,
+  "manual_pct": 15.1,
   "median_min": 4.5,
-  "median_min_ok": 6.0,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.6,
-  "p90_min": 19.5,
+  "p90_min": 19.3,
   "per_hour": 5.17,
   "median_gap_min": 11.6,
   "last_24h": 19,
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-19",
    "runs": 17,
-   "ok": 10,
+   "ok": 9,
    "applied": 10,
    "blocked": 7
   }
@@ -167,14 +167,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 10,
+    "count": 1,
     "cards": [
      {
       "row": 9534,
@@ -182,11 +175,19 @@
       "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
       "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
       "score": "",
-      "note": "5 avisos",
-      "ts": "2026-12-19T19:22:57",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T20:04:40",
       "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 9,
+    "cards": [
      {
       "row": 11244,
       "company": "Ernst & Young AG",
@@ -2457,13 +2458,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 181,
-   "runs_today": 14,
+   "runs": 182,
+   "runs_today": 15,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-19T18:09:11",
+    "row": 9534,
+    "company": "Deloitte AG",
+    "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
+    "started": "2026-12-19T20:04:40",
     "applied": false
    },
    "limit": {
@@ -2480,13 +2481,13 @@
    "label": "Hermes",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Local\\hermes\\hermes-agent\\.hermes\\bin\\hermes.EXE",
-   "runs": 19,
-   "runs_today": 3,
+   "runs": 18,
+   "runs_today": 2,
    "last": {
-    "row": 9534,
-    "company": "Deloitte AG",
-    "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
-    "started": "2026-12-19T19:22:57",
+    "row": 11244,
+    "company": "Ernst & Young AG",
+    "title": "Risk Manager in Geneva - Non-financial risk management",
+    "started": "2026-12-19T18:44:42",
     "applied": false
    },
    "limit": null,
@@ -2599,16 +2600,16 @@
    "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
    "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
    "lang": "en",
-   "started": "2026-12-19T19:22:57",
-   "finished": "2026-12-19T19:58:33",
-   "dur_min": 35.6,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "started": "2026-12-19T20:04:40",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
    "status_at_start": "PENDING APPROVAL",
-   "engine": "hermes",
+   "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": true,
+   "ok": false,
    "applied": false,
    "form_reached": true,
    "apply_path": "agregador",
