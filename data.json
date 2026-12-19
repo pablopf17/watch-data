@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-19T08:27:54",
+ "generated": "2026-12-19T08:33:55",
  "kpis": {
   "runs": 213,
   "done": 203,
   "ok": 88,
   "ok_pct": 43.3,
-  "applied": 57,
+  "applied": 58,
   "blocked": 93,
   "manual": 32,
   "manual_pct": 15.8,
   "median_min": 4.5,
   "median_min_ok": 5.8,
-  "median_min_applied": 6.7,
+  "median_min_applied": 6.8,
   "p90_min": 15.4,
   "per_hour": 6.0,
   "median_gap_min": 10.0,
@@ -129,7 +129,7 @@
    "d": "2026-12-19",
    "runs": 9,
    "ok": 5,
-   "applied": 4,
+   "applied": 5,
    "blocked": 4
   }
  ],
@@ -219,19 +219,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 17,
+    "count": 16,
     "cards": [
-     {
-      "row": 10674,
-      "company": "SpeciTec SA",
-      "title": "Regulatory Tax Compliance Officer - CDI à 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
-      "score": "",
-      "note": "verificacion_email",
-      "ts": "2026-12-19T08:22:37",
-      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
-     },
      {
       "row": 11243,
       "company": "",
@@ -414,8 +403,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 114,
+    "count": 115,
     "cards": [
+     {
+      "row": 10674,
+      "company": "SpeciTec SA",
+      "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
+      "score": "",
+      "note": "enviada · pasada paró en verificacion_email",
+      "ts": "2026-12-19T08:22:37",
+      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
+     },
      {
       "row": 11246,
       "company": "Banque de Commerce et de Placements SA",
@@ -2478,7 +2478,7 @@
     "company": "SpeciTec SA",
     "title": "Regulatory Tax Compliance Officer - CDI à 100%",
     "started": "2026-12-19T08:22:37",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2532,9 +2532,9 @@
   "pending": 4,
   "counters": {
    "pending": 4,
-   "sent": 3,
+   "sent": 4,
    "review": 1,
-   "blocked": 3,
+   "blocked": 2,
    "errors": 0,
    "skipped": 3,
    "login_blocked": 0
@@ -2588,8 +2588,8 @@
     "title": "Regulatory Tax Compliance Officer - CDI à 100%",
     "score": 6,
     "domain": "jobup.ch",
-    "state": "blocked",
-    "note": "verificacion_email",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 231
    },
    {
@@ -2647,16 +2647,16 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
    "lang": "fr",
    "started": "2026-12-19T08:22:37",
-   "finished": "2026-12-19T08:26:14",
-   "dur_min": 3.6,
+   "finished": "2026-12-19T08:30:42",
+   "dur_min": 8.1,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "verificacion_email",
    "manual": false,
    "ok": false,
-   "applied": false,
+   "applied": true,
    "form_reached": true,
    "apply_path": "directo",
    "files_verified": 1,
