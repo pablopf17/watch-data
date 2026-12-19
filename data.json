@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:51:57",
+ "generated": "2026-12-19T07:57:56",
  "kpis": {
   "runs": 210,
   "done": 200,
@@ -19,18 +19,18 @@
   "retries": 1,
   "queue_pending": 7,
   "claude_usage": {
-   "h5": 8.0,
+   "h5": 9.0,
    "d7": 15.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 150,
+   "n_pairs": 152,
    "cross": 0,
    "median_h5": 3.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.95,
-   "tokens_per_cand_m": 0.66
+   "mean_h5": 3.91,
+   "tokens_per_cand_m": 0.65
   }
  },
  "per_day": [
@@ -2655,8 +2655,8 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
    "lang": "en",
    "started": "2026-12-19T07:42:23",
-   "finished": "2026-12-19T07:49:44",
-   "dur_min": 7.3,
+   "finished": "2026-12-19T07:55:35",
+   "dur_min": 13.2,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
@@ -2671,7 +2671,7 @@
    "files_total": 2,
    "required_missing": 0,
    "needs_approval": 0,
-   "avisos": 7,
+   "avisos": 5,
    "verify_ok": false
   },
   {
