@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T14:03:29",
+ "generated": "2026-12-19T14:15:47",
  "kpis": {
   "runs": 215,
   "done": 205,
@@ -17,13 +17,13 @@
   "median_gap_min": 11.0,
   "last_24h": 19,
   "retries": 1,
-  "queue_pending": 1,
+  "queue_pending": 0,
   "claude_usage": {
    "h5": 4.0,
    "d7": 17.0,
    "h5_reset": "2026-12-19T16:10:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 164,
    "cross": 0,
    "median_h5": 2.0,
@@ -179,8 +179,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11242,
+      "company": "UBP",
+      "title": "Credit Risk Officer",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-19T14:15:47"
+     }
+    ],
     "more": 0
    },
    {
@@ -2515,17 +2525,29 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 1,
+  "running": {
+   "row": 11242,
+   "company": "UBP",
+   "title": "Credit Risk Officer",
+   "score": 6,
+   "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+   "domain": "iaadtu.fa.ocs.oraclecloud.eu",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-19T14:15:42+01:00",
+   "pid": 4816,
+   "lane": 0
+  },
+  "pending": 0,
   "counters": {
-   "pending": 1,
-   "sent": 7,
+   "pending": 0,
+   "sent": 0,
    "review": 0,
-   "blocked": 2,
+   "blocked": 0,
    "errors": 0,
-   "skipped": 6,
-   "login_blocked": 0,
-   "timeout": 1
+   "skipped": 0,
+   "login_blocked": 0
   },
   "config": {
    "max": 4,
@@ -2534,16 +2556,7 @@
    "timeout": 600,
    "per_domain": 0
   },
-  "next": [
-   {
-    "row": 11242,
-    "company": "UBP",
-    "title": "Credit Risk Officer",
-    "score": 6,
-    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
-    "domain": "iaadtu.fa.ocs.oraclecloud.eu"
-   }
-  ],
+  "next": [],
   "last": [
    {
     "ts": "2026-12-19T12:27:02+01:00",
