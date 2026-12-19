@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-19T07:10:01",
+ "generated": "2026-12-19T07:16:17",
  "kpis": {
   "runs": 210,
-  "done": 199,
+  "done": 200,
   "ok": 86,
-  "ok_pct": 43.2,
+  "ok_pct": 43.0,
   "applied": 53,
-  "blocked": 91,
+  "blocked": 92,
   "manual": 34,
-  "manual_pct": 17.1,
+  "manual_pct": 17.0,
   "median_min": 4.4,
   "median_min_ok": 5.7,
   "median_min_applied": 6.2,
-  "p90_min": 14.8,
+  "p90_min": 14.7,
   "per_hour": 6.06,
   "median_gap_min": 9.9,
   "last_24h": 17,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 146,
+   "n_pairs": 147,
    "cross": 0,
    "median_h5": 3.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 4.03,
+   "mean_h5": 4.01,
    "tokens_per_cand_m": 0.67
   }
  },
@@ -130,13 +130,13 @@
    "runs": 4,
    "ok": 1,
    "applied": 0,
-   "blocked": 2
+   "blocked": 3
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 49
+   "n": 50
   },
   {
    "reason": "login / cuenta",
@@ -245,29 +245,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
-    "cards": [
-     {
-      "row": 11243,
-      "company": "",
-      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-      "score": 7,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T07:10:01"
-     },
-     {
-      "row": 11243,
-      "company": "",
-      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-19T07:09:30",
-      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -1695,8 +1674,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 80,
+    "count": 81,
     "cards": [
+     {
+      "row": 11243,
+      "company": "",
+      "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+      "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-19T07:09:30",
+      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
+     },
      {
       "row": 10864,
       "company": "",
@@ -2538,26 +2528,13 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11243,
-   "company": "",
-   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-   "score": 7,
-   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-   "domain": "job-room.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-19T07:09:10+01:00",
-   "pid": 12480,
-   "lane": 1
-  },
+  "running": null,
   "pending": 7,
   "counters": {
    "pending": 7,
    "sent": 0,
    "review": 1,
-   "blocked": 2,
+   "blocked": 3,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2613,6 +2590,17 @@
   ],
   "last": [
    {
+    "ts": "2026-12-19T07:11:26+01:00",
+    "row": 11243,
+    "company": "",
+    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 135
+   },
+   {
     "ts": "2026-12-19T07:09:49+01:00",
     "row": 10967,
     "company": "EY Suisse",
@@ -2655,17 +2643,6 @@
     "state": "review",
     "note": "10 avisos",
     "dur_s": 273
-   },
-   {
-    "ts": "2026-12-18T21:06:34+01:00",
-    "row": 11292,
-    "company": "QNB Group",
-    "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
-    "score": 8,
-    "domain": "linkedin.com",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 90
    }
   ]
  },
@@ -2678,24 +2655,24 @@
    "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
    "lang": "fr",
    "started": "2026-12-19T07:09:30",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T07:11:24",
+   "dur_min": 1.9,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "agregador",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
   },
   {
    "row": 11241,
