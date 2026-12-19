@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-19T08:21:55",
+ "generated": "2026-12-19T08:27:54",
  "kpis": {
-  "runs": 212,
-  "done": 200,
+  "runs": 213,
+  "done": 203,
   "ok": 88,
-  "ok_pct": 44.0,
+  "ok_pct": 43.3,
   "applied": 57,
-  "blocked": 90,
+  "blocked": 93,
   "manual": 32,
-  "manual_pct": 16.0,
+  "manual_pct": 15.8,
   "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 6.7,
-  "p90_min": 15.6,
-  "per_hour": 5.77,
-  "median_gap_min": 10.4,
-  "last_24h": 16,
+  "p90_min": 15.4,
+  "per_hour": 6.0,
+  "median_gap_min": 10.0,
+  "last_24h": 17,
   "retries": 1,
-  "queue_pending": 5,
+  "queue_pending": 4,
   "claude_usage": {
-   "h5": 13.0,
+   "h5": 14.0,
    "d7": 15.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 154,
+   "n_pairs": 156,
    "cross": 0,
-   "median_h5": 3.0,
+   "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.88,
+   "mean_h5": 3.84,
    "tokens_per_cand_m": 0.64
   }
  },
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 8,
+   "runs": 9,
    "ok": 5,
    "applied": 4,
-   "blocked": 1
+   "blocked": 4
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 49
+   "n": 50
   },
   {
    "reason": "login / cuenta",
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 12
+   "n": 14
   },
   {
    "reason": "captcha",
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 5,
+    "count": 4,
     "cards": [
      {
       "row": 11242,
@@ -205,17 +205,6 @@
       "ts": "2026-12-03",
       "cv_pdf": "https://drive.google.com/file/d/1OIBZ5bSiVv1DErb9DTAA3h-V_2l8UBWv/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1R4EC_6RUweu6VhKojvjA6J9seJnVEXXS/view?usp=drivesdk"
-     },
-     {
-      "row": 10674,
-      "company": "SpeciTec SA",
-      "title": "Regulatory Tax Compliance Officer - CDI à 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-12-02",
-      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -223,47 +212,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
-    "cards": [
-     {
-      "row": 9850,
-      "company": "Swissquote",
-      "title": "Compliance Officer - Sanctions Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-      "score": 6,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T08:21:55"
-     },
-     {
-      "row": 10509,
-      "company": "VAUDOISE ASSURANCES HOLDING SA",
-      "title": "Responsable Portfolio Management Office - 80-100%",
-      "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-19T08:20:17",
-      "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
-     },
-     {
-      "row": 9850,
-      "company": "Swissquote",
-      "title": "Compliance Officer - Sanctions Gland, Switzerland",
-      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-19T08:16:07",
-      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 15,
+    "count": 17,
     "cards": [
+     {
+      "row": 10674,
+      "company": "SpeciTec SA",
+      "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
+      "score": "",
+      "note": "verificacion_email",
+      "ts": "2026-12-19T08:22:37",
+      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
+     },
      {
       "row": 11243,
       "company": "",
@@ -274,6 +242,17 @@
       "ts": "2026-12-19T08:16:07",
       "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
+     },
+     {
+      "row": 9850,
+      "company": "Swissquote",
+      "title": "Compliance Officer - Sanctions Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "score": "",
+      "note": "adjunto_no_verificado",
+      "ts": "2026-12-19T08:16:07",
+      "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
      },
      {
       "row": 10451,
@@ -498,7 +477,7 @@
       "title": "Fraud Intelligence Analyst Full-Time",
       "url": "https://www.jobagent.ch/job/fraud-intelligence-analyst-full-time/3257745875",
       "score": "",
-      "note": "enviada · pasada paró en 6 avisos",
+      "note": "con respuesta · pasada paró en 6 avisos",
       "ts": "2026-12-18T21:01:04",
       "cv_pdf": "https://drive.google.com/file/d/1aqpjFcAxCaVyD9KakZ7YzNIKzrFZeUmC/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1B5Y5j4ucKIB41brjW-fzNu0vh7iPdA20/view?usp=drivesdk"
@@ -1695,8 +1674,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 80,
+    "count": 81,
     "cards": [
+     {
+      "row": 10509,
+      "company": "VAUDOISE ASSURANCES HOLDING SA",
+      "title": "Responsable Portfolio Management Office - 80-100%",
+      "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-19T08:20:17",
+      "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
+     },
      {
       "row": 10864,
       "company": "",
@@ -2481,13 +2471,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 180,
-   "runs_today": 8,
+   "runs": 181,
+   "runs_today": 9,
    "last": {
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "started": "2026-12-19T08:20:17",
+    "row": 10674,
+    "company": "SpeciTec SA",
+    "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+    "started": "2026-12-19T08:22:37",
     "applied": false
    },
    "limit": {
@@ -2538,26 +2528,13 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 9850,
-   "company": "Swissquote",
-   "title": "Compliance Officer - Sanctions Gland, Switzerland",
-   "score": 6,
-   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-   "domain": "jobs.smartrecruiters.com",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-19T08:15:53+01:00",
-   "pid": 28620,
-   "lane": 1
-  },
-  "pending": 5,
+  "running": null,
+  "pending": 4,
   "counters": {
-   "pending": 5,
+   "pending": 4,
    "sent": 3,
    "review": 1,
-   "blocked": 0,
+   "blocked": 3,
    "errors": 0,
    "skipped": 3,
    "login_blocked": 0
@@ -2570,14 +2547,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 10674,
-    "company": "SpeciTec SA",
-    "title": "Regulatory Tax Compliance Officer - CDI à 100%",
-    "score": 6,
-    "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
-    "domain": "jobup.ch"
-   },
    {
     "row": 10776,
     "company": "Bank Syz",
@@ -2613,6 +2582,39 @@
   ],
   "last": [
    {
+    "ts": "2026-12-19T08:26:14+01:00",
+    "row": 10674,
+    "company": "SpeciTec SA",
+    "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+    "score": 6,
+    "domain": "jobup.ch",
+    "state": "blocked",
+    "note": "verificacion_email",
+    "dur_s": 231
+   },
+   {
+    "ts": "2026-12-19T08:22:44+01:00",
+    "row": 9850,
+    "company": "Swissquote",
+    "title": "Compliance Officer - Sanctions Gland, Switzerland",
+    "score": 6,
+    "domain": "jobs.smartrecruiters.com",
+    "state": "blocked",
+    "note": "adjunto_no_verificado",
+    "dur_s": 411
+   },
+   {
+    "ts": "2026-12-19T08:22:23+01:00",
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "score": 6,
+    "domain": "jobagent.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 141
+   },
+   {
     "ts": "2026-12-19T08:20:02+01:00",
     "row": 11243,
     "company": "",
@@ -2633,43 +2635,37 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 135
-   },
-   {
-    "ts": "2026-12-19T07:09:49+01:00",
-    "row": 10967,
-    "company": "EY Suisse",
-    "title": "Senior in Financial Investigation and Compliance",
-    "score": 7,
-    "domain": "careers.ey.com",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 528
-   },
-   {
-    "ts": "2026-12-19T07:09:10+01:00",
-    "row": 11241,
-    "company": "UBP",
-    "title": "Credit Reporting Officer",
-    "score": 7,
-    "domain": "iaadtu.fa.ocs.oraclecloud.eu",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 192
-   },
-   {
-    "ts": "2026-12-19T07:05:57+01:00",
-    "row": 10403,
-    "company": "UBP",
-    "title": "Internal Audit Manager",
-    "score": 7,
-    "domain": "iaadtu.fa.ocs.oraclecloud.eu",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 297
    }
   ]
  },
  "runs": [
+  {
+   "row": 10674,
+   "folder": "10674_specitec-sa-regulatory-tax-compliance-of",
+   "company": "SpeciTec SA",
+   "title": "Regulatory Tax Compliance Officer - CDI à 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
+   "lang": "fr",
+   "started": "2026-12-19T08:22:37",
+   "finished": "2026-12-19T08:26:14",
+   "dur_min": 3.6,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "verificacion_email",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "directo",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 8,
+   "verify_ok": false
+  },
   {
    "row": 10509,
    "folder": "10509_vaudoise-assurances-holding-sa-responsab",
@@ -2678,24 +2674,24 @@
    "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
    "lang": "fr",
    "started": "2026-12-19T08:20:17",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T08:22:22",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "agregador",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
   },
   {
    "row": 11243,
@@ -2732,24 +2728,24 @@
    "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
    "lang": "en",
    "started": "2026-12-19T08:16:07",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T08:22:42",
+   "dur_min": 6.6,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "adjunto_no_verificado",
    "manual": false,
    "ok": false,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
+   "form_reached": true,
+   "apply_path": "directo",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 4,
+   "required_missing": 1,
+   "needs_approval": 1,
+   "avisos": 7,
+   "verify_ok": false
   },
   {
    "row": 11246,
