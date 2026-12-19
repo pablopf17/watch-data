@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-19T19:17:35",
+ "generated": "2026-12-19T19:23:37",
  "kpis": {
   "runs": 216,
   "done": 205,
-  "ok": 89,
-  "ok_pct": 43.4,
+  "ok": 90,
+  "ok_pct": 43.9,
   "applied": 63,
-  "blocked": 94,
-  "manual": 32,
-  "manual_pct": 15.6,
+  "blocked": 93,
+  "manual": 31,
+  "manual_pct": 15.1,
   "median_min": 4.5,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
-  "p90_min": 18.7,
-  "per_hour": 5.36,
-  "median_gap_min": 11.2,
-  "last_24h": 18,
+  "p90_min": 19.3,
+  "per_hour": 5.17,
+  "median_gap_min": 11.6,
+  "last_24h": 19,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -24,13 +24,13 @@
    "h5_reset": "2026-12-19T21:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 172,
+   "n_pairs": 173,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.66,
-   "tokens_per_cand_m": 0.61
+   "mean_h5": 3.64,
+   "tokens_per_cand_m": 0.6
   }
  },
  "per_day": [
@@ -64,10 +64,10 @@
   },
   {
    "d": "2026-11-11",
-   "runs": 13,
+   "runs": 12,
    "ok": 4,
    "applied": 3,
-   "blocked": 6
+   "blocked": 5
   },
   {
    "d": "2026-11-17",
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 16,
-   "ok": 8,
+   "runs": 17,
+   "ok": 9,
    "applied": 10,
-   "blocked": 7
+   "blocked": 8
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 25
+   "n": 24
   },
   {
    "reason": "otro",
@@ -170,15 +170,15 @@
     "count": 1,
     "cards": [
      {
-      "row": 11244,
-      "company": "Ernst & Young AG",
-      "title": "Risk Manager in Geneva - Non-financial risk management",
-      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+      "row": 9534,
+      "company": "Deloitte AG",
+      "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
+      "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
       "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-19T18:44:42",
-      "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-19T19:22:57",
+      "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -188,6 +188,17 @@
     "label": "🟠 Revisión · necesitan a Pablo",
     "count": 9,
     "cards": [
+     {
+      "row": 11244,
+      "company": "Ernst & Young AG",
+      "title": "Risk Manager in Geneva - Non-financial risk management",
+      "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
+      "score": "",
+      "note": "8 avisos",
+      "ts": "2026-12-19T18:44:42",
+      "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -275,17 +286,6 @@
       "ts": "2026-11-11T18:33:08",
       "cv_pdf": "https://drive.google.com/file/d/18JQvhxdcF5yqgCY5NJmpRjdTJCFrJSMR/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/166GrHiWQgZjv7FswMQOzIS2j1Fa_Yrso/view?usp=drivesdk"
-     },
-     {
-      "row": 9534,
-      "company": "Deloitte AG",
-      "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
-      "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-11T18:25:25",
-      "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -2458,7 +2458,7 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 182,
+   "runs": 181,
    "runs_today": 14,
    "last": {
     "row": 10451,
@@ -2481,13 +2481,13 @@
    "label": "Hermes",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Local\\hermes\\hermes-agent\\.hermes\\bin\\hermes.EXE",
-   "runs": 18,
-   "runs_today": 2,
+   "runs": 19,
+   "runs_today": 3,
    "last": {
-    "row": 11244,
-    "company": "Ernst & Young AG",
-    "title": "Risk Manager in Geneva - Non-financial risk management",
-    "started": "2026-12-19T18:44:42",
+    "row": 9534,
+    "company": "Deloitte AG",
+    "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
+    "started": "2026-12-19T19:22:57",
     "applied": false
    },
    "limit": null,
@@ -2594,6 +2594,33 @@
  },
  "runs": [
   {
+   "row": 9534,
+   "folder": "9534_deloitte-ag-senior-consultant-manager-ba",
+   "company": "Deloitte AG",
+   "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
+   "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
+   "lang": "en",
+   "started": "2026-12-19T19:22:57",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "hermes",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 2,
+   "avisos": 5,
+   "verify_ok": false
+  },
+  {
    "row": 11244,
    "folder": "11244_ernst-young-ag-risk-manager-in-geneva-no",
    "company": "Ernst & Young AG",
@@ -2601,23 +2628,23 @@
    "url": "https://www.jobagent.ch/mail/job/32577a7a51/34465947",
    "lang": "en",
    "started": "2026-12-19T18:44:42",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T19:21:13",
+   "dur_min": 36.5,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "hermes",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "intermedio",
    "files_verified": 2,
    "files_total": 2,
-   "required_missing": 0,
+   "required_missing": 2,
    "needs_approval": 1,
-   "avisos": 11,
+   "avisos": 8,
    "verify_ok": true
   },
   {
@@ -4319,33 +4346,6 @@
    "required_missing": 1,
    "needs_approval": 1,
    "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 9534,
-   "folder": "9534_deloitte-ag-senior-consultant-manager-ba",
-   "company": "Deloitte AG",
-   "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
-   "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
-   "lang": "en",
-   "started": "2026-11-11T18:25:25",
-   "finished": "2026-11-11T18:42:45",
-   "dur_min": 17.3,
-   "phase": "done",
-   "status": "PENDING APPROVAL",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 2,
-   "avisos": 5,
    "verify_ok": false
   },
   {
