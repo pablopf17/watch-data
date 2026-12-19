@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:59:53",
+ "generated": "2026-12-19T18:05:37",
  "kpis": {
   "runs": 216,
   "done": 205,
@@ -7,29 +7,29 @@
   "ok_pct": 42.9,
   "applied": 61,
   "blocked": 95,
-  "manual": 32,
-  "manual_pct": 15.6,
+  "manual": 30,
+  "manual_pct": 14.6,
   "median_min": 4.5,
   "median_min_ok": 5.9,
   "median_min_applied": 7.0,
   "p90_min": 17.5,
-  "per_hour": 5.36,
-  "median_gap_min": 11.2,
-  "last_24h": 19,
+  "per_hour": 5.45,
+  "median_gap_min": 11.0,
+  "last_24h": 21,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 4.0,
+   "h5": 5.0,
    "d7": 19.0,
    "h5_reset": "2026-12-19T21:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 168,
+   "stale": false,
+   "n_pairs": 169,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.68,
+   "mean_h5": 3.67,
    "tokens_per_cand_m": 0.61
   }
  },
@@ -99,10 +99,10 @@
   },
   {
    "d": "2026-11-23",
-   "runs": 7,
+   "runs": 6,
    "ok": 0,
    "applied": 0,
-   "blocked": 7
+   "blocked": 6
   },
   {
    "d": "2026-12-02",
@@ -113,10 +113,10 @@
   },
   {
    "d": "2026-12-17",
-   "runs": 9,
+   "runs": 8,
    "ok": 4,
    "applied": 4,
-   "blocked": 5
+   "blocked": 4
   },
   {
    "d": "2026-12-18",
@@ -127,24 +127,24 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 14,
+   "runs": 16,
    "ok": 7,
    "applied": 8,
-   "blocked": 7
+   "blocked": 9
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 53
+   "n": 54
   },
   {
    "reason": "login / cuenta",
-   "n": 25
+   "n": 23
   },
   {
    "reason": "otro",
-   "n": 13
+   "n": 14
   },
   {
    "reason": "captcha",
@@ -170,15 +170,15 @@
     "count": 1,
     "cards": [
      {
-      "row": 11242,
-      "company": "UBP",
-      "title": "Credit Risk Officer",
-      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+      "row": 8142,
+      "company": "Tudor Watch",
+      "title": "Data analyst",
+      "url": "https://www.linkedin.com/jobs/view/4477181870/",
       "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-19T17:57:26",
-      "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-19T18:04:41",
+      "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -186,8 +186,19 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
+    "count": 11,
     "cards": [
+     {
+      "row": 11242,
+      "company": "UBP",
+      "title": "Credit Risk Officer",
+      "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
+      "score": "",
+      "note": "2fa",
+      "ts": "2026-12-19T17:57:26",
+      "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
+     },
      {
       "row": 11244,
       "company": "Ernst & Young AG",
@@ -231,28 +242,6 @@
       "ts": "2026-12-17T17:17:56",
       "cv_pdf": "https://drive.google.com/file/d/1cO4ehsurhh7rLaE8CldApii2Je9axWZ7/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1tTB98p-pZrmF15j9b0bpNj58jGeLDBJv/view?usp=drivesdk"
-     },
-     {
-      "row": 11223,
-      "company": "Grant Thornton Advisory AG",
-      "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
-      "url": "https://recruitingapp-2843.umantis.com/Vacancies/606/Application/New/1?lang=fre",
-      "score": "",
-      "note": "login",
-      "ts": "2026-12-17T13:30:15",
-      "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
-     },
-     {
-      "row": 8142,
-      "company": "Tudor Watch",
-      "title": "Data analyst",
-      "url": "https://www.linkedin.com/jobs/view/4477181870/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-23T12:59:35",
-      "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
      },
      {
       "row": 8985,
@@ -1641,8 +1630,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 83,
+    "count": 84,
     "cards": [
+     {
+      "row": 11223,
+      "company": "Grant Thornton Advisory AG",
+      "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
+      "url": "https://www.jobs.ch/fr/offres-emplois/detail/05643e80-17df-412d-ad7c-f9bbd5ade201",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-19T18:00:13",
+      "cv_pdf": "https://drive.google.com/file/d/1r1jMmJenc6K9hlayh8w03S7pr6pG40eq/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1orZwqiq9imUgJkt4iO8N6NgmPhrbmYtI/view?usp=drivesdk"
+     },
      {
       "row": 10369,
       "company": "Coni & Partner AG",
@@ -2459,12 +2459,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 184,
-   "runs_today": 14,
+   "runs_today": 16,
    "last": {
-    "row": 11242,
-    "company": "UBP",
-    "title": "Credit Risk Officer",
-    "started": "2026-12-19T17:57:26",
+    "row": 8142,
+    "company": "Tudor Watch",
+    "title": "Data analyst",
+    "started": "2026-12-19T18:04:41",
     "applied": false
    },
    "limit": {
@@ -2594,6 +2594,60 @@
  },
  "runs": [
   {
+   "row": 8142,
+   "folder": "8142_tudor-watch-data-analyst",
+   "company": "Tudor Watch",
+   "title": "Data analyst",
+   "url": "https://www.linkedin.com/jobs/view/4477181870/",
+   "lang": "fr",
+   "started": "2026-12-19T18:04:41",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "linkedin_external",
+   "files_verified": 4,
+   "files_total": 4,
+   "required_missing": 1,
+   "needs_approval": 2,
+   "avisos": 5,
+   "verify_ok": true
+  },
+  {
+   "row": 11223,
+   "folder": "11223_grant-thornton-advisory-ag-senior-consul",
+   "company": "Grant Thornton Advisory AG",
+   "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
+   "url": "https://www.jobs.ch/fr/offres-emplois/detail/05643e80-17df-412d-ad7c-f9bbd5ade201",
+   "lang": "en",
+   "started": "2026-12-19T18:00:13",
+   "finished": "2026-12-19T18:03:16",
+   "dur_min": 3.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
+  {
    "row": 11242,
    "folder": "11242_ubp-credit-risk-officer",
    "company": "UBP",
@@ -2601,10 +2655,10 @@
    "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1923",
    "lang": "en",
    "started": "2026-12-19T17:57:26",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T17:59:35",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "2fa",
@@ -3404,33 +3458,6 @@
    "verify_ok": false
   },
   {
-   "row": 11223,
-   "folder": "11223_grant-thornton-advisory-ag-senior-consul",
-   "company": "Grant Thornton Advisory AG",
-   "title": "Senior Consultant - Regulatory & Compliance FS 80-100% (w/m/d)",
-   "url": "https://recruitingapp-2843.umantis.com/Vacancies/606/Application/New/1?lang=fre",
-   "lang": "en",
-   "started": "2026-12-17T13:30:15",
-   "finished": "2026-12-17T13:31:46",
-   "dur_min": 1.5,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 4,
-   "needs_approval": 2,
-   "avisos": 6,
-   "verify_ok": false
-  },
-  {
    "row": 11140,
    "folder": "11140_portfolio-analysis-group-project-managem",
    "company": "",
@@ -3618,33 +3645,6 @@
    "needs_approval": 0,
    "avisos": 3,
    "verify_ok": false
-  },
-  {
-   "row": 8142,
-   "folder": "8142_tudor-watch-data-analyst",
-   "company": "Tudor Watch",
-   "title": "Data analyst",
-   "url": "https://www.linkedin.com/jobs/view/4477181870/",
-   "lang": "fr",
-   "started": "2026-11-23T12:59:35",
-   "finished": "2026-11-23T13:03:15",
-   "dur_min": 3.7,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "linkedin_external",
-   "files_verified": 4,
-   "files_total": 4,
-   "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 5,
-   "verify_ok": true
   },
   {
    "row": 8206,
