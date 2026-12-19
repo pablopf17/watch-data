@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:32:34",
+ "generated": "2026-12-19T12:56:34",
  "kpis": {
   "runs": 215,
   "done": 205,
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 2,
+    "count": 1,
     "cards": [
      {
       "row": 11242,
@@ -172,17 +172,6 @@
       "ts": "2026-12-17",
       "cv_pdf": "https://drive.google.com/file/d/1P5ioVW-uOPdLnSRFgpT2c9VdNAgbzn-B/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
-     },
-     {
-      "row": 10937,
-      "company": "CACEIS (Switzerland) SA",
-      "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
-      "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-12-09",
-      "cv_pdf": "https://drive.google.com/file/d/1dAvRmCe0u508cjSwsiMfbNNQsFzT1oY8/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1e6Sfc_k6QS0XnjgqWIfqebUx9CdX99VM/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -1672,9 +1661,7 @@
       "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-19T12:15:48",
-      "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
+      "ts": "2026-12-19T12:15:48"
      },
      {
       "row": 10776,
@@ -2463,7 +2450,7 @@
     "more": 0
    }
   ],
-  "total": 216
+  "total": 215
  },
  "engines": [
   {
