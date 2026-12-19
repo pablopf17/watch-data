@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-19T08:33:55",
+ "generated": "2026-12-19T09:33:54",
  "kpis": {
   "runs": 213,
-  "done": 203,
-  "ok": 88,
+  "done": 201,
+  "ok": 87,
   "ok_pct": 43.3,
   "applied": 58,
-  "blocked": 93,
+  "blocked": 92,
   "manual": 32,
-  "manual_pct": 15.8,
+  "manual_pct": 15.9,
   "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 6.8,
-  "p90_min": 15.4,
-  "per_hour": 6.0,
-  "median_gap_min": 10.0,
+  "p90_min": 15.5,
+  "per_hour": 5.56,
+  "median_gap_min": 10.8,
   "last_24h": 17,
   "retries": 1,
-  "queue_pending": 4,
+  "queue_pending": 5,
   "claude_usage": {
-   "h5": 14.0,
+   "h5": 15.0,
    "d7": 15.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-19",
    "runs": 9,
-   "ok": 5,
+   "ok": 4,
    "applied": 5,
    "blocked": 4
   }
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 14
+   "n": 13
   },
   {
    "reason": "captcha",
@@ -212,23 +212,25 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 16,
+    "count": 3,
     "cards": [
+     {
+      "row": 9850,
+      "company": "Swissquote",
+      "title": "Compliance Officer - Sanctions Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-19T09:33:54"
+     },
      {
       "row": 11243,
       "company": "",
       "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
       "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-19T08:16:07",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T09:31:11",
       "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
      },
@@ -238,11 +240,19 @@
       "title": "Compliance Officer - Sanctions Gland, Switzerland",
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
       "score": "",
-      "note": "adjunto_no_verificado",
-      "ts": "2026-12-19T08:16:07",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T09:31:11",
       "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 14,
+    "cards": [
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2474,11 +2484,11 @@
    "runs": 181,
    "runs_today": 9,
    "last": {
-    "row": 10674,
-    "company": "SpeciTec SA",
-    "title": "Regulatory Tax Compliance Officer - CDI à 100%",
-    "started": "2026-12-19T08:22:37",
-    "applied": true
+    "row": 11243,
+    "company": "",
+    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+    "started": "2026-12-19T09:31:11",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2528,15 +2538,28 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 4,
+  "running": {
+   "row": 9850,
+   "company": "Swissquote",
+   "title": "Compliance Officer - Sanctions Gland, Switzerland",
+   "score": 6,
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+   "domain": "jobs.smartrecruiters.com",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-19T09:30:54+01:00",
+   "pid": 33636,
+   "lane": 1
+  },
+  "pending": 5,
   "counters": {
-   "pending": 4,
+   "pending": 5,
    "sent": 4,
-   "review": 1,
-   "blocked": 2,
+   "review": 0,
+   "blocked": 0,
    "errors": 0,
-   "skipped": 3,
+   "skipped": 4,
    "login_blocked": 0
   },
   "config": {
@@ -2547,6 +2570,14 @@
    "per_domain": 0
   },
   "next": [
+   {
+    "row": 10509,
+    "company": "VAUDOISE ASSURANCES HOLDING SA",
+    "title": "Responsable Portfolio Management Office - 80-100%",
+    "score": 6,
+    "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
+    "domain": "jobagent.ch"
+   },
    {
     "row": 10776,
     "company": "Bank Syz",
@@ -2640,6 +2671,60 @@
  },
  "runs": [
   {
+   "row": 11243,
+   "folder": "11243_chef-de-projet-business-analyst-implemen",
+   "company": "",
+   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
+   "lang": "fr",
+   "started": "2026-12-19T09:31:11",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
+  {
+   "row": 9850,
+   "folder": "9850_swissquote-compliance-officer-sanctions",
+   "company": "Swissquote",
+   "title": "Compliance Officer - Sanctions Gland, Switzerland",
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+   "lang": "en",
+   "started": "2026-12-19T09:31:11",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "adjunto_no_verificado",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 4,
+   "required_missing": 1,
+   "needs_approval": 1,
+   "avisos": 7,
+   "verify_ok": false
+  },
+  {
    "row": 10674,
    "folder": "10674_specitec-sa-regulatory-tax-compliance-of",
    "company": "SpeciTec SA",
@@ -2691,60 +2776,6 @@
    "required_missing": 3,
    "needs_approval": 1,
    "avisos": 5,
-   "verify_ok": false
-  },
-  {
-   "row": 11243,
-   "folder": "11243_chef-de-projet-business-analyst-implemen",
-   "company": "",
-   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-   "lang": "fr",
-   "started": "2026-12-19T08:16:07",
-   "finished": "2026-12-19T08:20:01",
-   "dur_min": 3.9,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "agregador",
-   "files_verified": 1,
-   "files_total": 2,
-   "required_missing": 0,
-   "needs_approval": 1,
-   "avisos": 6,
-   "verify_ok": false
-  },
-  {
-   "row": 9850,
-   "folder": "9850_swissquote-compliance-officer-sanctions",
-   "company": "Swissquote",
-   "title": "Compliance Officer - Sanctions Gland, Switzerland",
-   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-   "lang": "en",
-   "started": "2026-12-19T08:16:07",
-   "finished": "2026-12-19T08:22:42",
-   "dur_min": 6.6,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "adjunto_no_verificado",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 4,
-   "required_missing": 1,
-   "needs_approval": 1,
-   "avisos": 7,
    "verify_ok": false
   },
   {
