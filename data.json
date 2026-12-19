@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T07:57:56",
+ "generated": "2026-12-19T08:15:56",
  "kpis": {
   "runs": 210,
   "done": 200,
@@ -13,24 +13,24 @@
   "median_min_ok": 5.8,
   "median_min_applied": 6.6,
   "p90_min": 15.6,
-  "per_hour": 5.77,
-  "median_gap_min": 10.4,
+  "per_hour": 5.5,
+  "median_gap_min": 10.9,
   "last_24h": 14,
   "retries": 1,
-  "queue_pending": 7,
+  "queue_pending": 6,
   "claude_usage": {
    "h5": 9.0,
    "d7": 15.0,
    "h5_reset": "2026-12-19T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
-   "n_pairs": 152,
+   "stale": true,
+   "n_pairs": 153,
    "cross": 0,
-   "median_h5": 3.0,
+   "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.91,
-   "tokens_per_cand_m": 0.65
+   "mean_h5": 3.88,
+   "tokens_per_cand_m": 0.64
   }
  },
  "per_day": [
@@ -120,15 +120,15 @@
   },
   {
    "d": "2026-12-18",
-   "runs": 12,
-   "ok": 6,
+   "runs": 11,
+   "ok": 5,
    "applied": 3,
    "blocked": 6
   },
   {
    "d": "2026-12-19",
-   "runs": 5,
-   "ok": 3,
+   "runs": 6,
+   "ok": 4,
    "applied": 3,
    "blocked": 2
   }
@@ -245,8 +245,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 9850,
+      "company": "Swissquote",
+      "title": "Compliance Officer - Sanctions Gland, Switzerland",
+      "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-19T08:15:56"
+     }
+    ],
     "more": 0
    },
    {
@@ -254,6 +264,17 @@
     "label": "🟠 Revisión · necesitan a Pablo",
     "count": 15,
     "cards": [
+     {
+      "row": 11246,
+      "company": "Banque de Commerce et de Placements SA",
+      "title": "Compliance Officer",
+      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+      "score": "",
+      "note": "8 avisos",
+      "ts": "2026-12-19T08:10:35",
+      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -264,17 +285,6 @@
       "ts": "2026-12-19T07:42:23",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     },
-     {
-      "row": 11246,
-      "company": "Banque de Commerce et de Placements SA",
-      "title": "Compliance Officer",
-      "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
-      "score": "",
-      "note": "10 avisos",
-      "ts": "2026-12-18T21:05:13",
-      "cv_pdf": "https://drive.google.com/file/d/1JSrsulaqj_W6hUMK0BmTfW7ybxtB2czR/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1IX_dN7Pc1Sxwc9LNu8I7_JUO8STKBs9e/view?usp=drivesdk"
      },
      {
       "row": 10805,
@@ -2472,12 +2482,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 178,
-   "runs_today": 5,
+   "runs_today": 6,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-19T07:42:23",
+    "row": 11246,
+    "company": "Banque de Commerce et de Placements SA",
+    "title": "Compliance Officer",
+    "started": "2026-12-19T08:10:35",
     "applied": false
    },
    "limit": {
@@ -2528,15 +2538,28 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 7,
+  "running": {
+   "row": 9850,
+   "company": "Swissquote",
+   "title": "Compliance Officer - Sanctions Gland, Switzerland",
+   "score": 6,
+   "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
+   "domain": "jobs.smartrecruiters.com",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-19T08:15:53+01:00",
+   "pid": 28620,
+   "lane": 1
+  },
+  "pending": 6,
   "counters": {
-   "pending": 7,
+   "pending": 6,
    "sent": 3,
    "review": 0,
-   "blocked": 1,
+   "blocked": 0,
    "errors": 0,
-   "skipped": 0,
+   "skipped": 3,
    "login_blocked": 0
   },
   "config": {
@@ -2547,14 +2570,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 9850,
-    "company": "Swissquote",
-    "title": "Compliance Officer - Sanctions Gland, Switzerland",
-    "score": 6,
-    "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
-    "domain": "jobs.smartrecruiters.com"
-   },
    {
     "row": 10509,
     "company": "VAUDOISE ASSURANCES HOLDING SA",
@@ -2585,6 +2600,14 @@
     "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
     "score": 6,
     "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
+    "domain": "jobagent.ch"
+   },
+   {
+    "row": 10952,
+    "company": "Raiffeisen Schweiz Genossenschaft",
+    "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+    "score": 6,
+    "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
     "domain": "jobagent.ch"
    }
   ],
@@ -2647,6 +2670,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11246,
+   "folder": "11246_banque-de-commerce-et-de-placements-sa-c",
+   "company": "Banque de Commerce et de Placements SA",
+   "title": "Compliance Officer",
+   "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
+   "lang": "en",
+   "started": "2026-12-19T08:10:35",
+   "finished": "2026-12-19T08:14:16",
+   "dur_min": 3.7,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": true,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 4,
+   "files_total": 4,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 8,
+   "verify_ok": true
+  },
   {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
@@ -2808,33 +2858,6 @@
    "needs_approval": 0,
    "avisos": 3,
    "verify_ok": false
-  },
-  {
-   "row": 11246,
-   "folder": "11246_banque-de-commerce-et-de-placements-sa-c",
-   "company": "Banque de Commerce et de Placements SA",
-   "title": "Compliance Officer",
-   "url": "https://www.jobup.ch/fr/emplois/detail/05e2b3db-4885-4530-9bdf-53c4b331c753",
-   "lang": "en",
-   "started": "2026-12-18T21:05:13",
-   "finished": "2026-12-18T21:09:34",
-   "dur_min": 4.3,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "intermedio",
-   "files_verified": 4,
-   "files_total": 4,
-   "required_missing": 0,
-   "needs_approval": 1,
-   "avisos": 10,
-   "verify_ok": true
   },
   {
    "row": 11102,
