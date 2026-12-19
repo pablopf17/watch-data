@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:26:34",
+ "generated": "2026-12-19T12:32:34",
  "kpis": {
   "runs": 215,
   "done": 205,
@@ -190,18 +190,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 10937,
-      "company": "CACEIS (Switzerland) SA",
-      "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
-      "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
-      "score": 6,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T12:26:34"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -2538,20 +2528,7 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 10937,
-   "company": "CACEIS (Switzerland) SA",
-   "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
-   "score": 6,
-   "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
-   "domain": "jobagent.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-19T12:17:01+01:00",
-   "pid": 25276,
-   "lane": 0
-  },
+  "running": null,
   "pending": 1,
   "counters": {
    "pending": 1,
@@ -2560,7 +2537,8 @@
    "blocked": 2,
    "errors": 0,
    "skipped": 6,
-   "login_blocked": 0
+   "login_blocked": 0,
+   "timeout": 1
   },
   "config": {
    "max": 4,
@@ -2580,6 +2558,17 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-19T12:27:02+01:00",
+    "row": 10937,
+    "company": "CACEIS (Switzerland) SA",
+    "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
+    "score": 6,
+    "domain": "jobagent.ch",
+    "state": "timeout",
+    "note": "sin cerrar en 600s",
+    "dur_s": null
+   },
    {
     "ts": "2026-12-19T12:21:28+01:00",
     "row": 10952,
@@ -2620,17 +2609,6 @@
     "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
     "score": 6,
     "domain": "jobagent.ch",
-    "state": "timeout",
-    "note": "sin cerrar en 600s",
-    "dur_s": null
-   },
-   {
-    "ts": "2026-12-19T11:12:54+01:00",
-    "row": 10776,
-    "company": "Bank Syz",
-    "title": "Regulatory Reporting Specialist",
-    "score": 6,
-    "domain": "syzgroup.com",
     "state": "timeout",
     "note": "sin cerrar en 600s",
     "dur_s": null
