@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-19T12:02:35",
+ "generated": "2026-12-19T12:20:37",
  "kpis": {
-  "runs": 213,
-  "done": 203,
+  "runs": 215,
+  "done": 204,
   "ok": 88,
-  "ok_pct": 43.3,
+  "ok_pct": 43.1,
   "applied": 60,
-  "blocked": 93,
+  "blocked": 94,
   "manual": 32,
-  "manual_pct": 15.8,
+  "manual_pct": 15.7,
   "median_min": 4.5,
   "median_min_ok": 5.9,
   "median_min_applied": 7.3,
   "p90_min": 17.5,
   "per_hour": 5.45,
   "median_gap_min": 11.0,
-  "last_24h": 17,
+  "last_24h": 19,
   "retries": 1,
-  "queue_pending": 2,
+  "queue_pending": 1,
   "claude_usage": {
-   "h5": 0.0,
+   "h5": 3.0,
    "d7": 17.0,
-   "h5_reset": null,
+   "h5_reset": "2026-12-19T16:10:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 161,
+   "n_pairs": 163,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.8,
-   "tokens_per_cand_m": 0.63
+   "mean_h5": 3.76,
+   "tokens_per_cand_m": 0.62
   }
  },
  "per_day": [
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-19",
-   "runs": 9,
+   "runs": 11,
    "ok": 5,
    "applied": 7,
-   "blocked": 4
+   "blocked": 5
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 51
+   "n": 52
   },
   {
    "reason": "login / cuenta",
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 4,
+    "count": 2,
     "cards": [
      {
       "row": 11242,
@@ -174,17 +174,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1F3NjS0yRCO5o1XVY4GnU4wLQfCNOFO1g/view?usp=drivesdk"
      },
      {
-      "row": 10952,
-      "company": "Raiffeisen Schweiz Genossenschaft",
-      "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
-      "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-12-09",
-      "cv_pdf": "https://drive.google.com/file/d/1o7aU8pMjZH4cVfMsxDo-VfxYdL8uFOew/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1CX777lA3ksaTLCJAzj1tAo6hn-RSyZFj/view?usp=drivesdk"
-     },
-     {
       "row": 10937,
       "company": "CACEIS (Switzerland) SA",
       "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
@@ -194,17 +183,6 @@
       "ts": "2026-12-09",
       "cv_pdf": "https://drive.google.com/file/d/1dAvRmCe0u508cjSwsiMfbNNQsFzT1oY8/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1e6Sfc_k6QS0XnjgqWIfqebUx9CdX99VM/view?usp=drivesdk"
-     },
-     {
-      "row": 10776,
-      "company": "Bank Syz",
-      "title": "Regulatory Reporting Specialist",
-      "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-12-03",
-      "cv_pdf": "https://drive.google.com/file/d/1OIBZ5bSiVv1DErb9DTAA3h-V_2l8UBWv/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1R4EC_6RUweu6VhKojvjA6J9seJnVEXXS/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -212,8 +190,29 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 2,
+    "cards": [
+     {
+      "row": 10937,
+      "company": "CACEIS (Switzerland) SA",
+      "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
+      "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-19T12:20:37"
+     },
+     {
+      "row": 10952,
+      "company": "Raiffeisen Schweiz Genossenschaft",
+      "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+      "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T12:17:38",
+      "cv_pdf": "https://drive.google.com/file/d/1o7aU8pMjZH4cVfMsxDo-VfxYdL8uFOew/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1CX777lA3ksaTLCJAzj1tAo6hn-RSyZFj/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -1674,7 +1673,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 81,
+    "count": 82,
     "cards": [
      {
       "row": 11243,
@@ -1683,9 +1682,20 @@
       "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-19T11:01:09",
+      "ts": "2026-12-19T12:15:48",
       "cv_pdf": "https://drive.google.com/file/d/1OlvxHPRDgKjaU-K_WdfufjjBqsF81HDp/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/14-NNurZ6lLuZsBTLHW_D6yxntrHq8iDK/view?usp=drivesdk"
+     },
+     {
+      "row": 10776,
+      "company": "Bank Syz",
+      "title": "Regulatory Reporting Specialist",
+      "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-19T12:15:47",
+      "cv_pdf": "https://drive.google.com/file/d/1OIBZ5bSiVv1DErb9DTAA3h-V_2l8UBWv/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1R4EC_6RUweu6VhKojvjA6J9seJnVEXXS/view?usp=drivesdk"
      },
      {
       "row": 10864,
@@ -2471,14 +2481,14 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 181,
-   "runs_today": 9,
+   "runs": 183,
+   "runs_today": 11,
    "last": {
-    "row": 10509,
-    "company": "VAUDOISE ASSURANCES HOLDING SA",
-    "title": "Responsable Portfolio Management Office - 80-100%",
-    "started": "2026-12-19T11:01:11",
-    "applied": true
+    "row": 10952,
+    "company": "Raiffeisen Schweiz Genossenschaft",
+    "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+    "started": "2026-12-19T12:17:38",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2528,17 +2538,29 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 2,
+  "running": {
+   "row": 10937,
+   "company": "CACEIS (Switzerland) SA",
+   "title": "VIE CONTROLEUR DEPOSITAIRE (H/F) M/F",
+   "score": 6,
+   "url": "https://www.jobagent.ch/mail/job/32576b6274/34465947",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-19T12:17:01+01:00",
+   "pid": 25276,
+   "lane": 0
+  },
+  "pending": 1,
   "counters": {
-   "pending": 2,
+   "pending": 1,
    "sent": 6,
    "review": 0,
-   "blocked": 1,
+   "blocked": 2,
    "errors": 0,
-   "skipped": 5,
-   "login_blocked": 0,
-   "timeout": 2
+   "skipped": 6,
+   "login_blocked": 0
   },
   "config": {
    "max": 4,
@@ -2549,14 +2571,6 @@
   },
   "next": [
    {
-    "row": 10952,
-    "company": "Raiffeisen Schweiz Genossenschaft",
-    "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
-    "score": 6,
-    "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
-    "domain": "jobagent.ch"
-   },
-   {
     "row": 11242,
     "company": "UBP",
     "title": "Credit Risk Officer",
@@ -2566,6 +2580,28 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-19T12:17:25+01:00",
+    "row": 10776,
+    "company": "Bank Syz",
+    "title": "Regulatory Reporting Specialist",
+    "score": 6,
+    "domain": "syzgroup.com",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 114
+   },
+   {
+    "ts": "2026-12-19T12:17:01+01:00",
+    "row": 11243,
+    "company": "",
+    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 90
+   },
    {
     "ts": "2026-12-19T11:13:09+01:00",
     "row": 10937,
@@ -2598,32 +2634,91 @@
     "state": "sent",
     "note": "enviada (tracker)",
     "dur_s": 132
-   },
-   {
-    "ts": "2026-12-19T11:02:52+01:00",
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "score": 7,
-    "domain": "job-room.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 117
-   },
-   {
-    "ts": "2026-12-19T09:46:23+01:00",
-    "row": 10776,
-    "company": "Bank Syz",
-    "title": "Regulatory Reporting Specialist",
-    "score": 6,
-    "domain": "syzgroup.com",
-    "state": "timeout",
-    "note": "sin cerrar en 600s",
-    "dur_s": null
    }
   ]
  },
  "runs": [
+  {
+   "row": 10952,
+   "folder": "10952_raiffeisen-schweiz-genossenschaft-mitarb",
+   "company": "Raiffeisen Schweiz Genossenschaft",
+   "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
+   "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
+   "lang": "de",
+   "started": "2026-12-19T12:17:38",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11243,
+   "folder": "11243_chef-de-projet-business-analyst-implemen",
+   "company": "",
+   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
+   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
+   "lang": "fr",
+   "started": "2026-12-19T12:15:48",
+   "finished": "2026-12-19T12:16:59",
+   "dur_min": 1.2,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
+  {
+   "row": 10776,
+   "folder": "10776_bank-syz-regulatory-reporting-specialist",
+   "company": "Bank Syz",
+   "title": "Regulatory Reporting Specialist",
+   "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
+   "lang": "en",
+   "started": "2026-12-19T12:15:47",
+   "finished": "2026-12-19T12:17:23",
+   "dur_min": 1.6,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 10509,
    "folder": "10509_vaudoise-assurances-holding-sa-responsab",
@@ -2642,33 +2737,6 @@
    "manual": false,
    "ok": false,
    "applied": true,
-   "form_reached": false,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 5,
-   "verify_ok": false
-  },
-  {
-   "row": 11243,
-   "folder": "11243_chef-de-projet-business-analyst-implemen",
-   "company": "",
-   "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-   "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
-   "lang": "fr",
-   "started": "2026-12-19T11:01:09",
-   "finished": "2026-12-19T11:02:50",
-   "dur_min": 1.7,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
    "form_reached": false,
    "apply_path": "agregador",
    "files_verified": 0,
