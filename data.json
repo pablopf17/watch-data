@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:39:55",
+ "generated": "2026-12-19T09:45:55",
  "kpis": {
   "runs": 213,
   "done": 203,
@@ -221,7 +221,7 @@
       "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-19T09:39:55"
+      "ts": "2026-12-19T09:45:55"
      }
     ],
     "more": 0
@@ -229,7 +229,7 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 16,
+    "count": 15,
     "cards": [
      {
       "row": 11243,
@@ -285,17 +285,6 @@
       "ts": "2026-12-18T18:31:04",
       "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
-     },
-     {
-      "row": 10596,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Forward-Deployed Engineer",
-      "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
-      "score": "",
-      "note": "login",
-      "ts": "2026-12-17T18:59:01",
-      "cv_pdf": "https://drive.google.com/file/d/1JNUO-xdK78Ci515WkY99mXIIwu7G1k5a/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1BrYGew2IM_xDkA_Guckh8dPYhy9IWRO3/view?usp=drivesdk"
      },
      {
       "row": 11179,
@@ -413,7 +402,7 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 115,
+    "count": 116,
     "cards": [
      {
       "row": 10674,
@@ -421,7 +410,7 @@
       "title": "Regulatory Tax Compliance Officer - CDI à 100%",
       "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
       "score": "",
-      "note": "enviada · pasada paró en verificacion_email",
+      "note": "con respuesta · pasada paró en verificacion_email",
       "ts": "2026-12-19T08:22:37",
       "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
@@ -443,7 +432,7 @@
       "title": "Credit Reporting Officer",
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
       "score": "",
-      "note": "enviada · pasada paró en 9 avisos",
+      "note": "con respuesta · pasada paró en 9 avisos",
       "ts": "2026-12-19T07:39:48",
       "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
@@ -454,7 +443,7 @@
       "title": "Internal Audit Manager",
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
       "score": "",
-      "note": "enviada · pasada paró en 7 avisos",
+      "note": "con respuesta · pasada paró en 7 avisos",
       "ts": "2026-12-19T07:01:24",
       "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
@@ -559,6 +548,17 @@
       "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
      },
      {
+      "row": 10596,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Forward-Deployed Engineer",
+      "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
+      "score": "",
+      "note": "con respuesta · pasada paró en login",
+      "ts": "2026-12-17T18:59:01",
+      "cv_pdf": "https://drive.google.com/file/d/1JNUO-xdK78Ci515WkY99mXIIwu7G1k5a/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1BrYGew2IM_xDkA_Guckh8dPYhy9IWRO3/view?usp=drivesdk"
+     },
+     {
       "row": 10450,
       "company": "EY Suisse",
       "title": "Senior Asset Management Audit",
@@ -575,7 +575,7 @@
       "title": "Strategy & Portfolio Analyst",
       "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
       "score": "",
-      "note": "enviada · pasada paró en 7 avisos",
+      "note": "con respuesta · pasada paró en 7 avisos",
       "ts": "2026-12-17T16:58:37",
       "cv_pdf": "https://drive.google.com/file/d/1mhRyqWe4PNyh0j4x-t8cIJekeGWgsN9g/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1KrCt0vTHXW0na6dqB8eaXVVvJVLumHwA/view?usp=drivesdk"
@@ -586,7 +586,7 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "enviada · pasada paró en 6 avisos",
+      "note": "con respuesta · pasada paró en 6 avisos",
       "ts": "2026-12-17T10:42:54",
       "cv_pdf": "https://drive.google.com/file/d/1t0baCwf6-vEZp4R7RxUoLy0bRVK2vSkv/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1dF77YHy2Qs7QE1rBFuJXIvFWXHeTrtO_/view?usp=drivesdk"
