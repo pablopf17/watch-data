@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:05:37",
+ "generated": "2026-12-19T18:11:34",
  "kpis": {
   "runs": 216,
   "done": 205,
@@ -7,9 +7,9 @@
   "ok_pct": 42.9,
   "applied": 61,
   "blocked": 95,
-  "manual": 30,
-  "manual_pct": 14.6,
-  "median_min": 4.5,
+  "manual": 31,
+  "manual_pct": 15.1,
+  "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.0,
   "p90_min": 17.5,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-19T21:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 169,
+   "n_pairs": 170,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.67,
+   "mean_h5": 3.65,
    "tokens_per_cand_m": 0.61
   }
  },
@@ -140,11 +140,11 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 23
+   "n": 24
   },
   {
    "reason": "otro",
-   "n": 14
+   "n": 13
   },
   {
    "reason": "captcha",
@@ -170,15 +170,15 @@
     "count": 1,
     "cards": [
      {
-      "row": 8142,
-      "company": "Tudor Watch",
-      "title": "Data analyst",
-      "url": "https://www.linkedin.com/jobs/view/4477181870/",
+      "row": 10451,
+      "company": "EY Suisse",
+      "title": "Manager Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-19T18:04:41",
-      "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
+      "note": "running · sin cerrar",
+      "ts": "2026-12-19T18:09:11",
+      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -188,6 +188,17 @@
     "label": "🟠 Revisión · necesitan a Pablo",
     "count": 11,
     "cards": [
+     {
+      "row": 8142,
+      "company": "Tudor Watch",
+      "title": "Data analyst",
+      "url": "https://www.linkedin.com/jobs/view/4477181870/",
+      "score": "",
+      "note": "login",
+      "ts": "2026-12-19T18:04:41",
+      "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
+     },
      {
       "row": 11242,
       "company": "UBP",
@@ -209,17 +220,6 @@
       "ts": "2026-12-19T17:49:27",
       "cv_pdf": "https://drive.google.com/file/d/1T8n7mBGE8bref8CQf7TnVZlXq2yX2upt/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1mb_RMV2i-Dk8eXhd1ya9S_Qj1I4-g-6l/view?usp=drivesdk"
-     },
-     {
-      "row": 10451,
-      "company": "EY Suisse",
-      "title": "Manager Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-      "score": "",
-      "note": "pestana_no_accesible",
-      "ts": "2026-12-19T07:42:23",
-      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
      },
      {
       "row": 10805,
@@ -2461,10 +2461,10 @@
    "runs": 184,
    "runs_today": 16,
    "last": {
-    "row": 8142,
-    "company": "Tudor Watch",
-    "title": "Data analyst",
-    "started": "2026-12-19T18:04:41",
+    "row": 10451,
+    "company": "EY Suisse",
+    "title": "Manager Asset Management Audit",
+    "started": "2026-12-19T18:09:11",
     "applied": false
    },
    "limit": {
@@ -2594,6 +2594,33 @@
  },
  "runs": [
   {
+   "row": 10451,
+   "folder": "10451_ey-suisse-manager-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Manager Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+   "lang": "en",
+   "started": "2026-12-19T18:09:11",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "pestana_no_accesible",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 5,
+   "verify_ok": false
+  },
+  {
    "row": 8142,
    "folder": "8142_tudor-watch-data-analyst",
    "company": "Tudor Watch",
@@ -2601,24 +2628,24 @@
    "url": "https://www.linkedin.com/jobs/view/4477181870/",
    "lang": "fr",
    "started": "2026-12-19T18:04:41",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-19T18:07:47",
+   "dur_min": 3.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "login",
    "manual": true,
    "ok": false,
    "applied": false,
-   "form_reached": true,
-   "apply_path": "linkedin_external",
-   "files_verified": 4,
-   "files_total": 4,
-   "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 5,
-   "verify_ok": true
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
   },
   {
    "row": 11223,
@@ -2916,33 +2943,6 @@
    "needs_approval": 1,
    "avisos": 8,
    "verify_ok": true
-  },
-  {
-   "row": 10451,
-   "folder": "10451_ey-suisse-manager-asset-management-audit",
-   "company": "EY Suisse",
-   "title": "Manager Asset Management Audit",
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-   "lang": "en",
-   "started": "2026-12-19T07:42:23",
-   "finished": "2026-12-19T07:55:35",
-   "dur_min": 13.2,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "pestana_no_accesible",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "intermedio",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 5,
-   "verify_ok": false
   },
   {
    "row": 11241,
