@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T19:23:37",
+ "generated": "2026-12-19T19:29:36",
  "kpis": {
   "runs": 216,
   "done": 205,
@@ -175,7 +175,7 @@
       "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
       "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
       "score": "",
-      "note": "starting · sin cerrar",
+      "note": "running · sin cerrar",
       "ts": "2026-12-19T19:22:57",
       "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
@@ -2603,7 +2603,7 @@
    "started": "2026-12-19T19:22:57",
    "finished": null,
    "dur_min": null,
-   "phase": "starting",
+   "phase": "running",
    "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "hermes",
