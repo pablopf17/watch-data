@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-19T19:29:36",
+ "generated": "2026-12-19T19:59:36",
  "kpis": {
   "runs": 216,
-  "done": 205,
-  "ok": 90,
-  "ok_pct": 43.9,
+  "done": 206,
+  "ok": 91,
+  "ok_pct": 44.2,
   "applied": 63,
   "blocked": 93,
   "manual": 31,
-  "manual_pct": 15.1,
+  "manual_pct": 15.0,
   "median_min": 4.5,
-  "median_min_ok": 5.9,
+  "median_min_ok": 6.0,
   "median_min_applied": 7.6,
-  "p90_min": 19.3,
+  "p90_min": 19.5,
   "per_hour": 5.17,
   "median_gap_min": 11.6,
   "last_24h": 19,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-19T21:40:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 173,
+   "n_pairs": 174,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.64,
+   "mean_h5": 3.61,
    "tokens_per_cand_m": 0.6
   }
  },
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-19",
    "runs": 17,
-   "ok": 9,
+   "ok": 10,
    "applied": 10,
-   "blocked": 8
+   "blocked": 7
   }
  ],
  "blockers": [
@@ -167,7 +167,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 10,
     "cards": [
      {
       "row": 9534,
@@ -175,19 +182,11 @@
       "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
       "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-19T19:22:57",
       "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 9,
-    "cards": [
+     },
      {
       "row": 11244,
       "company": "Ernst & Young AG",
@@ -2601,24 +2600,24 @@
    "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
    "lang": "en",
    "started": "2026-12-19T19:22:57",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-19T19:58:33",
+   "dur_min": 35.6,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "hermes",
-   "blocked": "login",
-   "manual": true,
-   "ok": false,
+   "blocked": "",
+   "manual": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
+   "form_reached": true,
    "apply_path": "agregador",
-   "files_verified": 0,
+   "files_verified": 2,
    "files_total": 2,
-   "required_missing": 3,
+   "required_missing": 0,
    "needs_approval": 2,
    "avisos": 5,
-   "verify_ok": false
+   "verify_ok": true
   },
   {
    "row": 11244,
