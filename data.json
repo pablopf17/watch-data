@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:14:14",
+ "generated": "2026-12-20T20:32:15",
  "kpis": {
   "runs": 219,
   "done": 209,
@@ -15,7 +15,7 @@
   "p90_min": 19.2,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
-  "last_24h": 13,
+  "last_24h": 12,
   "retries": 1,
   "queue_pending": 1,
   "claude_usage": {
