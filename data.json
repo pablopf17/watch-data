@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T09:37:13",
+ "generated": "2026-12-20T10:07:27",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -9,38 +9,31 @@
   "blocked": 93,
   "manual": 29,
   "manual_pct": 14.1,
-  "median_min": 4.5,
+  "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.6,
   "p90_min": 19.3,
-  "per_hour": 5.17,
-  "median_gap_min": 11.6,
-  "last_24h": 13,
+  "per_hour": 5.08,
+  "median_gap_min": 11.8,
+  "last_24h": 16,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 0.0,
+   "h5": 2.0,
    "d7": 20.0,
-   "h5_reset": null,
+   "h5_reset": "2026-12-20T14:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 177,
+   "n_pairs": 180,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.59,
-   "tokens_per_cand_m": 0.6
+   "mean_h5": 3.55,
+   "tokens_per_cand_m": 0.59
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-05",
-   "runs": 27,
-   "ok": 15,
-   "applied": 12,
-   "blocked": 9
-  },
   {
    "d": "2026-11-06",
    "runs": 29,
@@ -120,10 +113,10 @@
   },
   {
    "d": "2026-12-18",
-   "runs": 10,
-   "ok": 4,
+   "runs": 7,
+   "ok": 3,
    "applied": 3,
-   "blocked": 6
+   "blocked": 4
   },
   {
    "d": "2026-12-19",
@@ -131,6 +124,13 @@
    "ok": 10,
    "applied": 12,
    "blocked": 8
+  },
+  {
+   "d": "2026-12-20",
+   "runs": 3,
+   "ok": 1,
+   "applied": 0,
+   "blocked": 2
   }
  ],
  "blockers": [
@@ -261,6 +261,28 @@
     "label": "✅ Enviada / con respuesta",
     "count": 124,
     "cards": [
+     {
+      "row": 11292,
+      "company": "QNB Group",
+      "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+      "url": "https://www.linkedin.com/jobs/view/4496116897",
+      "score": "",
+      "note": "enviada · pasada paró en candidatura previa",
+      "ts": "2026-12-20T10:05:29",
+      "cv_pdf": "https://drive.google.com/file/d/1oJAPhz6eZrFS7yy4gvlmkoGnqoPR-yvT/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1nw1F662wAxd1Aw1CmxZBtAfK_c-SkpBJ/view?usp=drivesdk"
+     },
+     {
+      "row": 10805,
+      "company": "SpeciTec SA",
+      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+      "score": "",
+      "note": "con respuesta · pasada paró en 6 avisos",
+      "ts": "2026-12-20T10:03:25",
+      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
+     },
      {
       "row": 11244,
       "company": "Ernst & Young AG",
@@ -394,17 +416,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1OzTi4HYFYqyioKAvxwXXUCOxBfSZz0YS/view?usp=drivesdk"
      },
      {
-      "row": 11292,
-      "company": "QNB Group",
-      "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
-      "url": "https://www.linkedin.com/jobs/view/4496116897",
-      "score": "",
-      "note": "enviada · pasada paró en candidatura previa",
-      "ts": "2026-12-18T21:05:15",
-      "cv_pdf": "https://drive.google.com/file/d/1oJAPhz6eZrFS7yy4gvlmkoGnqoPR-yvT/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1nw1F662wAxd1Aw1CmxZBtAfK_c-SkpBJ/view?usp=drivesdk"
-     },
-     {
       "row": 11102,
       "company": "Vyntra Switzerland SA",
       "title": "Fraud Intelligence Analyst Full-Time",
@@ -414,17 +425,6 @@
       "ts": "2026-12-18T21:01:04",
       "cv_pdf": "https://drive.google.com/file/d/1aqpjFcAxCaVyD9KakZ7YzNIKzrFZeUmC/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1B5Y5j4ucKIB41brjW-fzNu0vh7iPdA20/view?usp=drivesdk"
-     },
-     {
-      "row": 10805,
-      "company": "SpeciTec SA",
-      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
-      "score": "",
-      "note": "con respuesta · pasada paró en 5 avisos",
-      "ts": "2026-12-18T18:36:12",
-      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
      },
      {
       "row": 10452,
@@ -1632,6 +1632,15 @@
     "count": 84,
     "cards": [
      {
+      "row": 10864,
+      "company": "",
+      "title": "Business Analyst - Secteur Luxe",
+      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-12-20T10:03:02"
+     },
+     {
       "row": 9575,
       "company": "Richemont",
       "title": "Business Performance & Data Analytics Project Manager",
@@ -1672,15 +1681,6 @@
       "ts": "2026-12-19T12:15:47",
       "cv_pdf": "https://drive.google.com/file/d/1OIBZ5bSiVv1DErb9DTAA3h-V_2l8UBWv/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1R4EC_6RUweu6VhKojvjA6J9seJnVEXXS/view?usp=drivesdk"
-     },
-     {
-      "row": 10864,
-      "company": "",
-      "title": "Business Analyst - Secteur Luxe",
-      "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
-      "score": "",
-      "note": "no disponible",
-      "ts": "2026-12-18T18:31:05"
      },
      {
       "row": 11142,
@@ -2458,12 +2458,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 183,
-   "runs_today": 0,
+   "runs_today": 3,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-19T20:36:10",
+    "row": 11292,
+    "company": "QNB Group",
+    "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+    "started": "2026-12-20T10:05:29",
     "applied": false
    },
    "limit": {
@@ -2592,6 +2592,87 @@
   ]
  },
  "runs": [
+  {
+   "row": 11292,
+   "folder": "11292_qnb-group-financial-analyst-regulatory-r",
+   "company": "QNB Group",
+   "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
+   "url": "https://www.linkedin.com/jobs/view/4496116897",
+   "lang": "en",
+   "started": "2026-12-20T10:05:29",
+   "finished": "2026-12-20T10:06:58",
+   "dur_min": 1.5,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "APPLIED",
+   "engine": "claude",
+   "blocked": "candidatura previa",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "linkedin_easy_apply",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
+   "row": 10805,
+   "folder": "10805_specitec-sa-senior-credit-risk-analyst-p",
+   "company": "SpeciTec SA",
+   "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+   "lang": "en",
+   "started": "2026-12-20T10:03:25",
+   "finished": "2026-12-20T10:06:58",
+   "dur_min": 3.5,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "REPLY",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": true,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
+  {
+   "row": 10864,
+   "folder": "10864_business-analyst-secteur-luxe",
+   "company": "",
+   "title": "Business Analyst - Secteur Luxe",
+   "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
+   "lang": "fr",
+   "started": "2026-12-20T10:03:02",
+   "finished": "2026-12-20T10:05:09",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 0,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
@@ -3079,33 +3160,6 @@
    "verify_ok": true
   },
   {
-   "row": 11292,
-   "folder": "11292_qnb-group-financial-analyst-regulatory-r",
-   "company": "QNB Group",
-   "title": "Financial Analyst - Regulatory Reporting - TEMP 3 months",
-   "url": "https://www.linkedin.com/jobs/view/4496116897",
-   "lang": "en",
-   "started": "2026-12-18T21:05:15",
-   "finished": "2026-12-18T21:06:33",
-   "dur_min": 1.3,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "APPLIED",
-   "engine": "claude",
-   "blocked": "candidatura previa",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "linkedin_easy_apply",
-   "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 3,
-   "verify_ok": false
-  },
-  {
    "row": 11102,
    "folder": "11102_vyntra-switzerland-sa-fraud-intelligence",
    "company": "Vyntra Switzerland SA",
@@ -3133,33 +3187,6 @@
    "verify_ok": false
   },
   {
-   "row": 10805,
-   "folder": "10805_specitec-sa-senior-credit-risk-analyst-p",
-   "company": "SpeciTec SA",
-   "title": "Senior Credit Risk Analyst - Permanent position - 100%",
-   "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
-   "lang": "en",
-   "started": "2026-12-18T18:36:12",
-   "finished": "2026-12-18T18:40:51",
-   "dur_min": 4.7,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "agregador",
-   "files_verified": 1,
-   "files_total": 2,
-   "required_missing": 0,
-   "needs_approval": 1,
-   "avisos": 5,
-   "verify_ok": false
-  },
-  {
    "row": 10452,
    "folder": "10452_ey-suisse-assistant-e-asset-management-a",
    "company": "EY Suisse",
@@ -3184,33 +3211,6 @@
    "required_missing": 1,
    "needs_approval": 0,
    "avisos": 4,
-   "verify_ok": false
-  },
-  {
-   "row": 10864,
-   "folder": "10864_business-analyst-secteur-luxe",
-   "company": "",
-   "title": "Business Analyst - Secteur Luxe",
-   "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
-   "lang": "fr",
-   "started": "2026-12-18T18:31:05",
-   "finished": "2026-12-18T18:33:08",
-   "dur_min": 2.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "UNAVAILABLE",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 1,
-   "needs_approval": 0,
-   "avisos": 5,
    "verify_ok": false
   },
   {
