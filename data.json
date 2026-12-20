@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:44:15",
+ "generated": "2026-12-20T20:50:15",
  "kpis": {
   "runs": 219,
   "done": 209,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-20T21:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 189,
+   "n_pairs": 190,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.51,
+   "mean_h5": 3.49,
    "tokens_per_cand_m": 0.58
   }
  },
@@ -190,8 +190,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10777,
+      "company": "SpeciTec SA",
+      "title": "IT Consultant - Data Integration and Regulatory Reporting",
+      "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-20T20:50:15"
+     }
+    ],
     "more": 0
    },
    {
@@ -1672,7 +1682,7 @@
       "url": "https://efinancialcareers.lu/en/jobs-Switzerland-Geneva-Global_Regulatory_Reporting_Specialist.id24783215",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-20T20:05:33",
+      "ts": "2026-12-20T20:45:27",
       "cv_pdf": "https://drive.google.com/file/d/1LvvjkXYrVytrH6hpMy3CtYerzfUjiiVN/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/190zsAWSqx_edEAbNFM-pHVMOnHsKdfjk/view?usp=drivesdk"
      },
@@ -2513,7 +2523,7 @@
     "row": 10775,
     "company": "EFG International",
     "title": "Global Regulatory Reporting Specialist",
-    "started": "2026-12-20T20:05:33",
+    "started": "2026-12-20T20:45:27",
     "applied": false
    },
    "limit": {
@@ -2564,7 +2574,20 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 10777,
+   "company": "SpeciTec SA",
+   "title": "IT Consultant - Data Integration and Regulatory Reporting",
+   "score": 6,
+   "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+   "domain": "jobsswitzerland.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-20T20:45:11+01:00",
+   "pid": 38152,
+   "lane": 1
+  },
   "pending": 1,
   "counters": {
    "pending": 1,
@@ -2573,8 +2596,7 @@
    "blocked": 1,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0,
-   "timeout": 1
+   "login_blocked": 0
   },
   "config": {
    "max": 2,
@@ -2594,6 +2616,17 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-20T20:47:56+01:00",
+    "row": 10775,
+    "company": "EFG International",
+    "title": "Global Regulatory Reporting Specialist",
+    "score": 7,
+    "domain": "efinancialcareers.lu",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 165
+   },
    {
     "ts": "2026-12-20T20:10:18+01:00",
     "row": 10777,
@@ -2637,17 +2670,6 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 129
-   },
-   {
-    "ts": "2026-12-20T18:41:01+01:00",
-    "row": 11218,
-    "company": "Michael Page Switzerland",
-    "title": "Compliance & administrative officer",
-    "score": 2026,
-    "domain": "jobup.ch",
-    "state": "timeout",
-    "note": "sin cerrar en 600s",
-    "dur_s": null
    }
   ]
  },
@@ -2659,9 +2681,9 @@
    "title": "Global Regulatory Reporting Specialist",
    "url": "https://efinancialcareers.lu/en/jobs-Switzerland-Geneva-Global_Regulatory_Reporting_Specialist.id24783215",
    "lang": "en",
-   "started": "2026-12-20T20:05:33",
-   "finished": "2026-12-20T20:08:16",
-   "dur_min": 2.7,
+   "started": "2026-12-20T20:45:27",
+   "finished": "2026-12-20T20:47:55",
+   "dur_min": 2.5,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
@@ -2676,7 +2698,7 @@
    "files_total": 2,
    "required_missing": 2,
    "needs_approval": 2,
-   "avisos": 6,
+   "avisos": 7,
    "verify_ok": false
   },
   {
