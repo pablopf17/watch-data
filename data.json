@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:26:14",
+ "generated": "2026-12-20T19:32:13",
  "kpis": {
   "runs": 218,
   "done": 208,
@@ -160,8 +160,42 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 0,
-    "cards": [],
+    "count": 3,
+    "cards": [
+     {
+      "row": 11218,
+      "company": "Michael Page Switzerland",
+      "title": "Compliance & administrative officer",
+      "url": "https://www.jobup.ch/fr/emplois/detail/ccd8f6e4-7cb1-460a-bd20-453690b34242",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-17",
+      "cv_pdf": "https://drive.google.com/file/d/1q4iei2HfwRMvHA-9D1MV-gl3MLAjOqiV/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1QH9w97qHT_qA_jS9XvqMlp_J5WHo2K7U/view?usp=drivesdk"
+     },
+     {
+      "row": 10777,
+      "company": "SpeciTec SA",
+      "title": "IT Consultant - Data Integration and Regulatory Reporting",
+      "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-03",
+      "cv_pdf": "https://drive.google.com/file/d/16-oniXIftMx_C_LU9lZuGWFynoWMXcPO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1vLKJBy2dT78oGVxTio2GRE5SWA8FwYsA/view?usp=drivesdk"
+     },
+     {
+      "row": 10775,
+      "company": "EFG International",
+      "title": "Global Regulatory Reporting Specialist",
+      "url": "https://efinancialcareers.lu/en/jobs-Switzerland-Geneva-Global_Regulatory_Reporting_Specialist.id24783215",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-03",
+      "cv_pdf": "https://drive.google.com/file/d/1LvvjkXYrVytrH6hpMy3CtYerzfUjiiVN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/190zsAWSqx_edEAbNFM-pHVMOnHsKdfjk/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -174,7 +208,7 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 15,
+    "count": 7,
     "cards": [
      {
       "row": 10451,
@@ -188,17 +222,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
      },
      {
-      "row": 10805,
-      "company": "SpeciTec SA",
-      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
-      "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-20T10:03:25",
-      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
-     },
-     {
       "row": 8142,
       "company": "Tudor Watch",
       "title": "Data analyst",
@@ -208,17 +231,6 @@
       "ts": "2026-12-19T18:04:41",
       "cv_pdf": "https://drive.google.com/file/d/1W30pLg54O1GlQ6BfNttYKQPzTEkuZ1LO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1CnluebTZv8uCHxWps0rwzdWqMaZUJ2A7/view?usp=drivesdk"
-     },
-     {
-      "row": 10596,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Forward-Deployed Engineer",
-      "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
-      "score": "",
-      "note": "login",
-      "ts": "2026-12-17T18:59:01",
-      "cv_pdf": "https://drive.google.com/file/d/1JNUO-xdK78Ci515WkY99mXIIwu7G1k5a/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1BrYGew2IM_xDkA_Guckh8dPYhy9IWRO3/view?usp=drivesdk"
      },
      {
       "row": 11179,
@@ -274,72 +286,6 @@
       "ts": "2026-11-17T14:05:19",
       "cv_pdf": "https://drive.google.com/file/d/1yOYPWtBmohpEGM5wM2Zrc0Qj4wLhf_xL/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/124RM072hDo-b5w-SWHqduHapHDiIj0uj/view?usp=drivesdk"
-     },
-     {
-      "row": 9298,
-      "company": "Kraken",
-      "title": "Lead, Business Operations - Payward Services",
-      "url": "https://www.linkedin.com/jobs/view/4486529707/",
-      "score": "",
-      "note": "5 avisos",
-      "ts": "2026-11-05T19:54:39",
-      "cv_pdf": "https://drive.google.com/file/d/1YUm_UaTRGivJKRNX0d5CenBuArTTs6FN/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1PFQMeJWK-RXsLdz_dXF1SoY5it3Q2eW2/view?usp=drivesdk"
-     },
-     {
-      "row": 4103,
-      "company": "Deloitte",
-      "title": "Senior Consultant – Risk and Controls Transformations",
-      "url": "https://www.linkedin.com/jobs/view/4463344148/",
-      "score": "",
-      "note": "7 avisos",
-      "ts": "2026-10-31T12:22:17",
-      "cv_pdf": "https://drive.google.com/file/d/1VOESVjtMccnK9Ef-3KHjvbz_yZICVwjk/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1p89Zd_CcBKV4328JHCCXJp0sSBZo2E6t/view?usp=drivesdk"
-     },
-     {
-      "row": 5921,
-      "company": "HSBC PB Services (Suisse) SA",
-      "title": "Client Lifecycle Management Analyst Periodic Reviews and Event-Driven Reviews #64282#",
-      "url": "https://career2.successfactors.eu/careers?company=hsbcholdin&career_ns=job_application&src=Eightfold&career_job_req_id=64282&lang=en_GB",
-      "score": "",
-      "note": "login",
-      "ts": "2026-10-29T10:44:02",
-      "cv_pdf": "https://drive.google.com/file/d/17DGVnloHAd5Yv244YUpBYEkFJgFzH9wD/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1H9euIgQUjiwLBmvlprdamqwDdsXUAAza/view?usp=drivesdk"
-     },
-     {
-      "row": 5876,
-      "company": "lastminute.com",
-      "title": "Business Analyst - Payments and Fintech",
-      "url": "https://www.linkedin.com/jobs/view/4481870317/",
-      "score": "",
-      "note": "easy_apply",
-      "ts": "2026-10-27T18:10:32",
-      "cv_pdf": "https://drive.google.com/file/d/1lvpGjxdUYvkrBX8B8oBZBU-58gkMYGXZ/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1OnI8R4cF9r5jncMDysyAxYimz71T7sdD/view?usp=drivesdk"
-     },
-     {
-      "row": 5728,
-      "company": "Michael Page",
-      "title": "Analytics and Business Intelligence Analyst - 12 month contract",
-      "url": "https://www.jobagent.ch/job/analytics-and-business-intelligence-analyst-12-month-contract/3254677556",
-      "score": "",
-      "note": "5 avisos",
-      "ts": "2026-10-27T16:14:26",
-      "cv_pdf": "https://drive.google.com/file/d/1AcKTk6zU32eFm-zimSFQxnViXJ1L0-mf/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1gQXWJAZKi6R137Ie1CI3hiuE3EcoDOcv/view?usp=drivesdk"
-     },
-     {
-      "row": 5854,
-      "company": "Pictet Group",
-      "title": "Compliance All round (contrat de 18 mois)",
-      "url": "https://www.linkedin.com/jobs/view/4483616894/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-10-27T16:11:56",
-      "cv_pdf": "https://drive.google.com/file/d/1VUe4aOdHccBYh4VThl5NfkfPVb6xWc79/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/122pc79F6w0HMEOz1MCvREDA66E42wWM4/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -347,7 +293,7 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 115,
+    "count": 125,
     "cards": [
      {
       "row": 11050,
@@ -356,7 +302,9 @@
       "url": "https://www.jobup.ch/fr/emplois/detail/c145bd9c-54aa-4745-bf4a-0070a704419b",
       "score": "",
       "note": "enviada · pasada paró en 7 avisos",
-      "ts": "2026-12-20T19:15:46"
+      "ts": "2026-12-20T19:15:46",
+      "cv_pdf": "https://drive.google.com/file/d/1_2TwahvyIpQKF_QREq-IkKoDCR8pBu8N/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1N7sQ06jswigK8R4XEPGTpSAU6cCsx5Ki/view?usp=drivesdk"
      },
      {
       "row": 11292,
@@ -368,6 +316,15 @@
       "ts": "2026-12-20T10:05:29",
       "cv_pdf": "https://drive.google.com/file/d/1oJAPhz6eZrFS7yy4gvlmkoGnqoPR-yvT/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1nw1F662wAxd1Aw1CmxZBtAfK_c-SkpBJ/view?usp=drivesdk"
+     },
+     {
+      "row": 10805,
+      "company": "SpeciTec SA",
+      "title": "Senior Credit Risk Analyst - Permanent position - 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
+      "score": "",
+      "note": "acuse · pasada paró en 6 avisos",
+      "ts": "2026-12-20T10:03:25"
      },
      {
       "row": 11244,
@@ -386,10 +343,8 @@
       "title": "Senior Consultant / Manager Banking Solutions, Technology & Transformation",
       "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
       "score": "",
-      "note": "enviada · pasada paró en sesion_navegador",
-      "ts": "2026-12-19T20:04:40",
-      "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
+      "note": "acuse · pasada paró en sesion_navegador",
+      "ts": "2026-12-19T20:04:40"
      },
      {
       "row": 11223,
@@ -452,10 +407,8 @@
       "title": "Regulatory Tax Compliance Officer - CDI à 100%",
       "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
       "score": "",
-      "note": "enviada · pasada paró en verificacion_email",
-      "ts": "2026-12-19T08:22:37",
-      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
+      "note": "acuse · pasada paró en verificacion_email",
+      "ts": "2026-12-19T08:22:37"
      },
      {
       "row": 11246,
@@ -474,10 +427,8 @@
       "title": "Credit Reporting Officer",
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
       "score": "",
-      "note": "enviada · pasada paró en 9 avisos",
-      "ts": "2026-12-19T07:39:48",
-      "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 9 avisos",
+      "ts": "2026-12-19T07:39:48"
      },
      {
       "row": 10403,
@@ -485,10 +436,8 @@
       "title": "Internal Audit Manager",
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
       "score": "",
-      "note": "enviada · pasada paró en 7 avisos",
-      "ts": "2026-12-19T07:01:24",
-      "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 7 avisos",
+      "ts": "2026-12-19T07:01:24"
      },
      {
       "row": 10967,
@@ -579,6 +528,15 @@
       "cl_pdf": "https://drive.google.com/file/d/181jozrGTxltzYTBdalMk-ddqGnSwn7pS/view?usp=drivesdk"
      },
      {
+      "row": 10596,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Forward-Deployed Engineer",
+      "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
+      "score": "",
+      "note": "acuse · pasada paró en login",
+      "ts": "2026-12-17T18:59:01"
+     },
+     {
       "row": 10450,
       "company": "EY Suisse",
       "title": "Senior Asset Management Audit",
@@ -595,10 +553,8 @@
       "title": "Strategy & Portfolio Analyst",
       "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
       "score": "",
-      "note": "enviada · pasada paró en 7 avisos",
-      "ts": "2026-12-17T16:58:37",
-      "cv_pdf": "https://drive.google.com/file/d/1mhRyqWe4PNyh0j4x-t8cIJekeGWgsN9g/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1KrCt0vTHXW0na6dqB8eaXVVvJVLumHwA/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 7 avisos",
+      "ts": "2026-12-17T16:58:37"
      },
      {
       "row": 11052,
@@ -606,10 +562,8 @@
       "title": "Business Analyst Finance & Achats",
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
-      "note": "enviada · pasada paró en 6 avisos",
-      "ts": "2026-12-17T10:42:54",
-      "cv_pdf": "https://drive.google.com/file/d/1t0baCwf6-vEZp4R7RxUoLy0bRVK2vSkv/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1dF77YHy2Qs7QE1rBFuJXIvFWXHeTrtO_/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 6 avisos",
+      "ts": "2026-12-17T10:42:54"
      },
      {
       "row": 10543,
@@ -810,6 +764,15 @@
       "cl_pdf": "https://drive.google.com/file/d/1OM5lWOJxqui3J0BT5SMkiTaLQhXjS3sV/view?usp=drivesdk"
      },
      {
+      "row": 5945,
+      "company": "Beyond Potentials",
+      "title": "Senior Compliance Officer - Onboarding - Fluent in FR/EN",
+      "url": "https://beyondpotentials.zohorecruit.com/jobs/Careers/495205000026656001/Senior-Compliance-Officer---Onboarding---Fluent-in-FR-EN?source=CareerSite",
+      "score": "",
+      "note": "acuse · pasada paró en sin_formulario",
+      "ts": "2026-11-06T20:30:50"
+     },
+     {
       "row": 6901,
       "company": "albedis",
       "title": "Lead Internal Auditor with focus on Front Office",
@@ -958,10 +921,8 @@
       "title": "Onboarding and Compliance specialist - Asset Mgt - Perm Role",
       "url": "https://www.job-room.ch/job-search/49bf7b14-a3be-4af3-89f9-a857af4991d3",
       "score": "",
-      "note": "enviada · pasada paró en 5 avisos",
-      "ts": "2026-11-06T05:18:44",
-      "cv_pdf": "https://drive.google.com/file/d/1C1p1KpRs3YGBiCxeQNSyygEW_-VwdncS/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1zmKV8GFT7nXlr-jzSUTPPT6mIq_M1Its/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 5 avisos",
+      "ts": "2026-11-06T05:18:44"
      },
      {
       "row": 8111,
@@ -980,10 +941,8 @@
       "title": "Transaction Monitoring Compliance Officer",
       "url": "https://www.linkedin.com/jobs/view/4485393562/",
       "score": "",
-      "note": "enviada · pasada paró en 4 avisos",
-      "ts": "2026-11-05T20:18:47",
-      "cv_pdf": "https://drive.google.com/file/d/1eB7LvmJK-1-ZhMcs26mLyH7u95u1vgrJ/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1NkWNJ4Fya26KN3-9l2nIAuadCH_796wU/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 4 avisos",
+      "ts": "2026-11-05T20:18:47"
      },
      {
       "row": 8587,
@@ -1008,6 +967,15 @@
       "cl_pdf": "https://drive.google.com/file/d/1picwvGjPqc4cVPi5-_AiKiAD6LeHcbfY/view?usp=drivesdk"
      },
      {
+      "row": 9298,
+      "company": "Kraken",
+      "title": "Lead, Business Operations - Payward Services",
+      "url": "https://www.linkedin.com/jobs/view/4486529707/",
+      "score": "",
+      "note": "acuse · pasada paró en 5 avisos",
+      "ts": "2026-11-05T19:54:39"
+     },
+     {
       "row": 8461,
       "company": "Bank for International Settlements – BIS",
       "title": "Senior Business Analyst",
@@ -1024,10 +992,8 @@
       "title": "Senior Project Manager, AI Solutions, CH",
       "url": "https://www.linkedin.com/jobs/view/4476196188/",
       "score": "",
-      "note": "enviada · pasada paró en 4 avisos",
-      "ts": "2026-11-05T15:19:02",
-      "cv_pdf": "https://drive.google.com/file/d/1S97pr24377h9MUrjqjmcOvqFxb3tKhbl/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1kqiuWrc-Ws_26Jt7WsT0B1kwYjKOve-1/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 4 avisos",
+      "ts": "2026-11-05T15:19:02"
      },
      {
       "row": 8505,
@@ -1090,10 +1056,8 @@
       "title": "Group MLRO Financial Crime Framework",
       "url": "https://ch.linkedin.com/jobs/view/group-mlro-financial-crime-framework-at-mirabaud-group-4485395770",
       "score": "",
-      "note": "enviada · pasada paró en 3 avisos",
-      "ts": "2026-11-05T10:09:42",
-      "cv_pdf": "https://drive.google.com/file/d/1RRwLwu7edr73qv3eGKG9QGdqjLCrlXiH/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/14oPF9ggvMHZBbkgoroleLvXT32POJ1zH/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 3 avisos",
+      "ts": "2026-11-05T10:09:42"
      },
      {
       "row": 8689,
@@ -1299,10 +1263,8 @@
       "title": "Assistant 2/Senior - Assurance – Controls Assurance",
       "url": "https://www.linkedin.com/jobs/view/4336751672/",
       "score": "",
-      "note": "enviada · pasada paró en 4 avisos",
-      "ts": "2026-11-03T16:48:06",
-      "cv_pdf": "https://drive.google.com/file/d/1b9qkQEQntrUvxiHgKUQuGe1ScrIvIIf-/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1xF3Htkvh6SUbP5Io20CrUctMiJj8OJSd/view?usp=drivesdk"
+      "note": "acuse · pasada paró en 4 avisos",
+      "ts": "2026-11-03T16:48:06"
      },
      {
       "row": 7626,
@@ -1420,10 +1382,8 @@
       "title": "Consultant / Senior Consultant Banking – Geneva",
       "url": "https://www.linkedin.com/jobs/view/4426326495/",
       "score": "",
-      "note": "enviada",
-      "ts": "2026-11-01T08:39:07",
-      "cv_pdf": "https://drive.google.com/file/d/10SWDOuUkbS9tM3ClWKHL49jXaP2P80X5/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1t0QnslMkuKCd_zx443RyUCtbAqYGzzrK/view?usp=drivesdk"
+      "note": "acuse",
+      "ts": "2026-11-01T08:39:07"
      },
      {
       "row": 6333,
@@ -1486,10 +1446,8 @@
       "title": "Sr. Financial Analyst",
       "url": "https://www.linkedin.com/jobs/view/4425237979/",
       "score": "",
-      "note": "enviada",
-      "ts": "2026-11-01T05:40:21",
-      "cv_pdf": "https://drive.google.com/file/d/1BWmVRvCGhZy1n6tXYqKzOu7ZeLOUgMnc/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1F2E5do_aMbptqUqejfiMHip3VNeUWmmD/view?usp=drivesdk"
+      "note": "acuse",
+      "ts": "2026-11-01T05:40:21"
      },
      {
       "row": 6313,
@@ -1532,6 +1490,15 @@
       "ts": "2026-10-31T16:00:51",
       "cv_pdf": "https://drive.google.com/file/d/17-9sce912VT6P96R-zr6s67AJDdCgI_g/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1uBt8R0XYr18zOrU4gmVMUMtk4uthyPfu/view?usp=drivesdk"
+     },
+     {
+      "row": 4103,
+      "company": "Deloitte",
+      "title": "Senior Consultant – Risk and Controls Transformations",
+      "url": "https://www.linkedin.com/jobs/view/4463344148/",
+      "score": "",
+      "note": "acuse · pasada paró en 7 avisos",
+      "ts": "2026-10-31T12:22:17"
      },
      {
       "row": 5986,
@@ -1578,6 +1545,15 @@
       "cl_pdf": "https://drive.google.com/file/d/11wfbHcgWOTUFN655gSf-_GSO-RVW-nQv/view?usp=drivesdk"
      },
      {
+      "row": 5921,
+      "company": "HSBC PB Services (Suisse) SA",
+      "title": "Client Lifecycle Management Analyst Periodic Reviews and Event-Driven Reviews #64282#",
+      "url": "https://career2.successfactors.eu/careers?company=hsbcholdin&career_ns=job_application&src=Eightfold&career_job_req_id=64282&lang=en_GB",
+      "score": "",
+      "note": "acuse · pasada paró en login",
+      "ts": "2026-10-29T10:44:02"
+     },
+     {
       "row": 5917,
       "company": "Banque Cantonale de Genève",
       "title": "Data engineer",
@@ -1589,6 +1565,24 @@
       "cl_pdf": "https://drive.google.com/file/d/1ES7oHEfi1Jbv9ZAmnEBWwIQbJ64bE7eO/view?usp=drivesdk"
      },
      {
+      "row": 4754,
+      "company": "coni+partner AG",
+      "title": "Analyst Operational Risk",
+      "url": "https://www.linkedin.com/jobs/view/4473418450/",
+      "score": "",
+      "note": "acuse · pasada paró en sin_formulario",
+      "ts": "2026-10-28T08:50:23"
+     },
+     {
+      "row": 5876,
+      "company": "lastminute.com",
+      "title": "Business Analyst - Payments and Fintech",
+      "url": "https://www.linkedin.com/jobs/view/4481870317/",
+      "score": "",
+      "note": "acuse · pasada paró en easy_apply",
+      "ts": "2026-10-27T18:10:32"
+     },
+     {
       "row": 5790,
       "company": "SpeciTec SA",
       "title": "Mission de 2 mois - Analyste KYC / AML - Revues périodiques High Risk & Medium Risk 80-100%",
@@ -1598,6 +1592,24 @@
       "ts": "2026-10-27T18:01:37",
       "cv_pdf": "https://drive.google.com/file/d/1ZLgSrs-mX3RnNcKTQdvylCQ13NWuGs9N/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1LUUPNXPLffyE5lks5E2Jg07SdBI5DTFn/view?usp=drivesdk"
+     },
+     {
+      "row": 5728,
+      "company": "Michael Page",
+      "title": "Analytics and Business Intelligence Analyst - 12 month contract",
+      "url": "https://www.jobagent.ch/job/analytics-and-business-intelligence-analyst-12-month-contract/3254677556",
+      "score": "",
+      "note": "acuse · pasada paró en 5 avisos",
+      "ts": "2026-10-27T16:14:26"
+     },
+     {
+      "row": 5854,
+      "company": "Pictet Group",
+      "title": "Compliance All round (contrat de 18 mois)",
+      "url": "https://www.linkedin.com/jobs/view/4483616894/",
+      "score": "",
+      "note": "acuse · pasada paró en login",
+      "ts": "2026-10-27T16:11:56"
      },
      {
       "row": 5034,
@@ -1616,7 +1628,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 87,
+    "count": 85,
     "cards": [
      {
       "row": 9987,
@@ -1625,7 +1637,9 @@
       "url": "https://www.job-room.ch/job-search/e7bc5953-751e-43f5-9d7e-f2fc2f40c36b",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-20T19:15:43"
+      "ts": "2026-12-20T19:15:43",
+      "cv_pdf": "https://drive.google.com/file/d/12EmkEMxCeO5P2pBXaV6jfXYYnGsFenNQ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1JJAAH4Li-0zJ1sp5n0sy3RIZ6_SnFZsk/view?usp=drivesdk"
      },
      {
       "row": 10369,
@@ -1634,9 +1648,7 @@
       "url": "https://www.jobagent.ch/mail/job/3257435965/34465947",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-20T10:09:08",
-      "cv_pdf": "https://drive.google.com/file/d/1T7uA1rOqg4JU9OGp48K3uwq261Wwho6m/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1A1HXiaAI7v5evhwhVC896lCXhc926894/view?usp=drivesdk"
+      "ts": "2026-12-20T10:09:08"
      },
      {
       "row": 10776,
@@ -1645,9 +1657,7 @@
       "url": "https://syzgroup.com/en/careers/regulatory-reporting-specialist",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-20T10:07:39",
-      "cv_pdf": "https://drive.google.com/file/d/1OIBZ5bSiVv1DErb9DTAA3h-V_2l8UBWv/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1R4EC_6RUweu6VhKojvjA6J9seJnVEXXS/view?usp=drivesdk"
+      "ts": "2026-12-20T10:07:39"
      },
      {
       "row": 11243,
@@ -1674,9 +1684,7 @@
       "url": "https://www.linkedin.com/jobs/view/4479362300/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-19T20:34:44",
-      "cv_pdf": "https://drive.google.com/file/d/18JQvhxdcF5yqgCY5NJmpRjdTJCFrJSMR/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/166GrHiWQgZjv7FswMQOzIS2j1Fa_Yrso/view?usp=drivesdk"
+      "ts": "2026-12-19T20:34:44"
      },
      {
       "row": 11142,
@@ -1952,17 +1960,6 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-11-06T20:33:45"
-     },
-     {
-      "row": 5945,
-      "company": "Beyond Potentials",
-      "title": "Senior Compliance Officer - Onboarding - Fluent in FR/EN",
-      "url": "https://beyondpotentials.zohorecruit.com/jobs/Careers/495205000026656001/Senior-Compliance-Officer---Onboarding---Fluent-in-FR-EN?source=CareerSite",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-11-06T20:30:50",
-      "cv_pdf": "https://drive.google.com/file/d/17AJuNcZgCmsdzkt6HOH_aDfagKZ3v4zj/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1jS7aQL0Zfbm3Rk_ObFc0Ri6bCyAFhCV-/view?usp=drivesdk"
      },
      {
       "row": 6642,
@@ -2393,17 +2390,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1eJ7i-kHJQr6MqOVrPjjJy4O03jxqaRb-/view?usp=drivesdk"
      },
      {
-      "row": 4754,
-      "company": "coni+partner AG",
-      "title": "Analyst Operational Risk",
-      "url": "https://www.linkedin.com/jobs/view/4473418450/",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-10-28T08:50:23",
-      "cv_pdf": "https://drive.google.com/file/d/12nft7e8mZ7kdEj_o15Ch4OCvLFx_biI-/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1PBpCJVf2-_GMhurktoY_YKSfKiGVWRws/view?usp=drivesdk"
-     },
-     {
       "row": 4553,
       "company": "EY",
       "title": "Data Delivery Consultant - Financial Services (Geneva or Zurich)",
@@ -2467,7 +2453,7 @@
     "more": 0
    }
   ],
-  "total": 217
+  "total": 220
  },
  "engines": [
   {
