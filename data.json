@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:50:27",
+ "generated": "2026-12-20T10:56:33",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -167,24 +167,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 8749,
-      "company": "AfterQuery",
-      "title": "Compliance Officer Expert",
-      "url": "https://www.linkedin.com/jobs/view/4483928712/",
-      "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-11-04T14:15:53"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 20,
+    "count": 7,
     "cards": [
      {
       "row": 10451,
@@ -220,24 +210,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1tTB98p-pZrmF15j9b0bpNj58jGeLDBJv/view?usp=drivesdk"
      },
      {
-      "row": 8206,
-      "company": "FYUL",
-      "title": "Data Analytics Team Lead",
-      "url": "https://www.linkedin.com/jobs/view/4484954296/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-23T12:55:12"
-     },
-     {
-      "row": 8895,
-      "company": "Prolific",
-      "title": "Spanish - Fluent Speakers - AI Training",
-      "url": "https://www.linkedin.com/jobs/view/4481853698/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-23T12:51:52"
-     },
-     {
       "row": 8985,
       "company": "Valion AG",
       "title": "IT-Consultant als Business Analyst:in Prozessautomation (60-100%)",
@@ -271,24 +243,6 @@
       "cl_pdf": "https://drive.google.com/file/d/14-wsEwVV7fNAVPRIfZ8-RPRbpLwN0V8r/view?usp=drivesdk"
      },
      {
-      "row": 9586,
-      "company": "TotalEnergies",
-      "title": "Business Analyst, Energy Data Management, Gas & Power Trading IT",
-      "url": "https://www.linkedin.com/jobs/view/4488199436/",
-      "score": "",
-      "note": "2 avisos",
-      "ts": "2026-11-19T10:31:11"
-     },
-     {
-      "row": 9697,
-      "company": "SCOR Services Switzerland AG",
-      "title": "Senior P&C Performance & Planning Analyst",
-      "url": "https://www.jobagent.ch/job/senior-p-c-performance-planning-analyst/32566e466a",
-      "score": "",
-      "note": "4 avisos",
-      "ts": "2026-11-17T20:46:03"
-     },
-     {
       "row": 9671,
       "company": "",
       "title": "Business Analyst IA - Claude - Try&Hire à 100%",
@@ -298,87 +252,6 @@
       "ts": "2026-11-17T14:05:19",
       "cv_pdf": "https://drive.google.com/file/d/1yOYPWtBmohpEGM5wM2Zrc0Qj4wLhf_xL/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/124RM072hDo-b5w-SWHqduHapHDiIj0uj/view?usp=drivesdk"
-     },
-     {
-      "row": 9773,
-      "company": "Basler Kantonalbank",
-      "title": "Projekt- und Portfoliomanagerin Unternehmensentwicklung (w/m) 80-100%",
-      "url": "https://www.jobagent.ch/job/projekt-und-portfoliomanagerin-unternehmensentwicklung-w-m-80-100/32566f7070",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-17T10:53:57"
-     },
-     {
-      "row": 9839,
-      "company": "Recruitment Room - Global",
-      "title": "Independent Consultant / Entrepreneur, Finance, Data & Engineering (Domain Expert)",
-      "url": "https://www.linkedin.com/jobs/view/4489965974/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-17T10:16:12"
-     },
-     {
-      "row": 8131,
-      "company": "World Intellectual Property Organization – WIPO",
-      "title": "Program Consultant (Temporary Parental Leave Cover)",
-      "url": "https://www.linkedin.com/jobs/view/4483440231/",
-      "score": "",
-      "note": "login",
-      "ts": "2026-11-11T18:35:26"
-     },
-     {
-      "row": 3905,
-      "company": "CLEEVEN",
-      "title": "Consultant fonctionnel/Consultante fonctionnel",
-      "url": "https://www.linkedin.com/jobs/view/4434701724/",
-      "score": "",
-      "note": "3 avisos",
-      "ts": "2026-11-11T09:58:51"
-     },
-     {
-      "row": 7822,
-      "company": "KPMG Switzerland",
-      "title": "Consultant - Digital Transformation",
-      "url": "https://www.linkedin.com/jobs/view/4482791655/",
-      "score": "",
-      "note": "oferta_equivocada",
-      "ts": "2026-11-06T05:57:52"
-     },
-     {
-      "row": 7898,
-      "company": "Julius Baer",
-      "title": "Transformation Manager 100% (Fixed-term until 30 April 2027) (f/m/d)",
-      "url": "https://www.linkedin.com/jobs/view/4484202855/",
-      "score": "",
-      "note": "oferta_distinta",
-      "ts": "2026-11-03T17:29:04"
-     },
-     {
-      "row": 6814,
-      "company": "Deloitte",
-      "title": "Senior Consultant - Artificial Intelligence & Data - (AI & Insights focus)",
-      "url": "https://www.linkedin.com/jobs/view/4362850082/",
-      "score": "",
-      "note": "3 avisos",
-      "ts": "2026-11-01T11:28:58"
-     },
-     {
-      "row": 6018,
-      "company": "Academic Work",
-      "title": "Business Analyst en Finance pour une société internationale !",
-      "url": "https://www.job-room.ch/job-search/dc5102c9-9524-485c-90aa-d5c0ec044fc0",
-      "score": "",
-      "note": "5 avisos",
-      "ts": "2026-10-31T08:03:09"
-     },
-     {
-      "row": 5828,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Financial Controlling Analyst - - 12-month contract",
-      "url": "https://www.jobagent.ch/job/financial-controlling-analyst-12-month-contract/32557a7755",
-      "score": "",
-      "note": "3 avisos",
-      "ts": "2026-10-27T18:22:02"
      }
     ],
     "more": 0
@@ -405,7 +278,7 @@
       "title": "Senior Credit Risk Analyst - Permanent position - 100%",
       "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
       "score": "",
-      "note": "enviada · pasada paró en 6 avisos",
+      "note": "con respuesta · pasada paró en 6 avisos",
       "ts": "2026-12-20T10:03:25",
       "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
@@ -460,7 +333,7 @@
       "title": "Mitarbeiter Geldwäschereibekämpfung und Compliance",
       "url": "https://www.jobagent.ch/job/mitarbeiter-geldwa%CC%88schereibeka%CC%88mpfung-und-compliance/32576c4444",
       "score": "",
-      "note": "enviada · pasada paró en 9 avisos",
+      "note": "con respuesta · pasada paró en 9 avisos",
       "ts": "2026-12-19T12:17:38",
       "cv_pdf": "https://drive.google.com/file/d/1o7aU8pMjZH4cVfMsxDo-VfxYdL8uFOew/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1CX777lA3ksaTLCJAzj1tAo6hn-RSyZFj/view?usp=drivesdk"
@@ -471,7 +344,7 @@
       "title": "Responsable Portfolio Management Office - 80-100%",
       "url": "https://www.jobagent.ch/job/responsable-portfolio-management-office-80-100/3257463546",
       "score": "",
-      "note": "enviada · pasada paró en sin_formulario",
+      "note": "con respuesta · pasada paró en sin_formulario",
       "ts": "2026-12-19T11:01:11",
       "cv_pdf": "https://drive.google.com/file/d/1xxdnKU82Tm2nJlCbpv64EWjZqeVR8QQI/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_iUYx3HD8jtwhpcniC2t_OQTmV2ytoli/view?usp=drivesdk"
@@ -482,7 +355,7 @@
       "title": "Compliance Officer - Sanctions Gland, Switzerland",
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000147471249-compliance-officer-sanctions",
       "score": "",
-      "note": "enviada · pasada paró en 5 avisos",
+      "note": "con respuesta · pasada paró en 5 avisos",
       "ts": "2026-12-19T09:31:11",
       "cv_pdf": "https://drive.google.com/file/d/1K4Zy2fhny1DHW0CLN6dZvq0cYDftcdAN/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1QYPxwkHDY9kiPImCGx57_9Vvrw5dRzHR/view?usp=drivesdk"
@@ -1756,7 +1629,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 70,
+    "count": 84,
     "cards": [
      {
       "row": 10369,
@@ -1786,7 +1659,7 @@
       "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
       "url": "https://www.job-room.ch/job-search/7f3c5c9e-b6f0-4f2b-8481-f9af1e919ed3",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-20T10:07:25"
      },
      {
@@ -1795,7 +1668,7 @@
       "title": "Business Analyst - Secteur Luxe",
       "url": "https://www.job-room.ch/job-search/fd263584-803a-447c-95b5-01427bc66236",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-20T10:03:02"
      },
      {
@@ -1826,7 +1699,7 @@
       "title": "Regulatory Reporting Specialist",
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000160894874-regulatory-reporting-specialist",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-17T16:56:28"
      },
      {
@@ -1857,7 +1730,7 @@
       "title": "Operational Risk Specialist",
       "url": "https://www.job-room.ch/job-search/6949cb0b-3882-4c78-ae17-239b33dd5346",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-02T08:51:10"
      },
      {
@@ -1870,6 +1743,24 @@
       "ts": "2026-12-02T07:53:54",
       "cv_pdf": "https://drive.google.com/file/d/1dCIaBew0asfrrqwjQvhOKgMEhWbKwIiV/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1_4YSGFUBSB-DktKte6ftmCGo0WGivdCM/view?usp=drivesdk"
+     },
+     {
+      "row": 8206,
+      "company": "FYUL",
+      "title": "Data Analytics Team Lead",
+      "url": "https://www.linkedin.com/jobs/view/4484954296/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-23T12:55:12"
+     },
+     {
+      "row": 8895,
+      "company": "Prolific",
+      "title": "Spanish - Fluent Speakers - AI Training",
+      "url": "https://www.linkedin.com/jobs/view/4481853698/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-23T12:51:52"
      },
      {
       "row": 10306,
@@ -1888,8 +1779,17 @@
       "title": "Un·e Responsable de la transformation numérique à 80-100 %",
       "url": "https://www.jobagent.ch/mail/job/3257443867/34465947",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-23T12:32:41"
+     },
+     {
+      "row": 9586,
+      "company": "TotalEnergies",
+      "title": "Business Analyst, Energy Data Management, Gas & Power Trading IT",
+      "url": "https://www.linkedin.com/jobs/view/4488199436/",
+      "score": "",
+      "note": "duplicada",
+      "ts": "2026-11-19T10:31:11"
      },
      {
       "row": 9742,
@@ -1897,8 +1797,17 @@
       "title": "Project Manager PMO (m/w/d)",
       "url": "https://www.linkedin.com/jobs/view/4486953803/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-19T09:55:26"
+     },
+     {
+      "row": 9697,
+      "company": "SCOR Services Switzerland AG",
+      "title": "Senior P&C Performance & Planning Analyst",
+      "url": "https://www.jobagent.ch/job/senior-p-c-performance-planning-analyst/32566e466a",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-17T20:46:03"
      },
      {
       "row": 9748,
@@ -1906,7 +1815,7 @@
       "title": "Compliance Consultant / Group Compliance Specialist",
       "url": "https://www.linkedin.com/jobs/view/4487490608/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-17T14:24:28"
      },
      {
@@ -1915,8 +1824,17 @@
       "title": "Market Risk Analyst - Commodity Trading House",
       "url": "https://www.jobup.ch/fr/emplois/detail/14c827e3-41f6-40f9-8d7b-21d3b5208266",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-17T11:15:21"
+     },
+     {
+      "row": 9773,
+      "company": "Basler Kantonalbank",
+      "title": "Projekt- und Portfoliomanagerin Unternehmensentwicklung (w/m) 80-100%",
+      "url": "https://www.jobagent.ch/job/projekt-und-portfoliomanagerin-unternehmensentwicklung-w-m-80-100/32566f7070",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-17T10:53:57"
      },
      {
       "row": 9849,
@@ -1924,8 +1842,26 @@
       "title": "Compliance Data & Automation Engineer Gland, Switzerland",
       "url": "https://jobs.smartrecruiters.com/Swissquote/744000160550821-compliance-data-automation-engineer",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-17T10:44:04"
+     },
+     {
+      "row": 9839,
+      "company": "Recruitment Room - Global",
+      "title": "Independent Consultant / Entrepreneur, Finance, Data & Engineering (Domain Expert)",
+      "url": "https://www.linkedin.com/jobs/view/4489965974/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-17T10:16:12"
+     },
+     {
+      "row": 8131,
+      "company": "World Intellectual Property Organization – WIPO",
+      "title": "Program Consultant (Temporary Parental Leave Cover)",
+      "url": "https://www.linkedin.com/jobs/view/4483440231/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-11T18:35:26"
      },
      {
       "row": 9571,
@@ -1933,7 +1869,7 @@
       "title": "Banking Process Analyst | Operational Risk & Framework",
       "url": "https://www.linkedin.com/jobs/view/4486619599/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "nogo",
       "ts": "2026-11-11T18:30:27"
      },
      {
@@ -1942,7 +1878,7 @@
       "title": "Data Analyst (a) 80 - 100%",
       "url": "https://www.linkedin.com/jobs/view/4483884165/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "nogo",
       "ts": "2026-11-11T18:22:52"
      },
      {
@@ -1957,12 +1893,21 @@
       "cl_pdf": "https://drive.google.com/file/d/1J_udXoBYRh98HmsA0KOHIbGadfuUVSCD/view?usp=drivesdk"
      },
      {
+      "row": 3905,
+      "company": "CLEEVEN",
+      "title": "Consultant fonctionnel/Consultante fonctionnel",
+      "url": "https://www.linkedin.com/jobs/view/4434701724/",
+      "score": "",
+      "note": "duplicada",
+      "ts": "2026-11-11T09:58:51"
+     },
+     {
       "row": 1396,
       "company": "Pictet Group",
       "title": "Front Desk & Cotation Specialist",
       "url": "https://www.linkedin.com/jobs/view/4424546318/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-11T09:56:47"
      },
      {
@@ -1982,7 +1927,7 @@
       "title": "Consultant - FS Consulting - Financial Risk Management",
       "url": "https://www.jobagent.ch/job/consultant-fs-consulting-financial-risk-management/32564c576a",
       "score": "",
-      "note": "sin formulario",
+      "note": "no disponible",
       "ts": "2026-11-09T14:29:35"
      },
      {
@@ -1991,7 +1936,7 @@
       "title": "Senior Investment Strategy & Controlling 100% (m/w/d)",
       "url": "https://www.linkedin.com/jobs/view/4458277129/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T20:37:34"
      },
      {
@@ -2000,7 +1945,7 @@
       "title": "Referente specialista Compliance dei dati",
       "url": "https://www.linkedin.com/jobs/view/4460956930/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T20:35:50"
      },
      {
@@ -2009,7 +1954,7 @@
       "title": "Manager Group Internal Auditor Bank",
       "url": "https://www.linkedin.com/jobs/view/4451291525/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T20:33:45"
      },
      {
@@ -2029,7 +1974,7 @@
       "title": "Product Owner/Business Analyst – Enterprise Data & Solutions",
       "url": "https://www.linkedin.com/jobs/view/4484712002/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T16:39:07"
      },
      {
@@ -2049,7 +1994,7 @@
       "title": "Senior Business Analyst Data Warehouse (m/w/d)",
       "url": "https://www.linkedin.com/jobs/view/4479824642/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T11:32:27"
      },
      {
@@ -2058,7 +2003,7 @@
       "title": "Project Enabler & Business Analyst (80-100%)",
       "url": "https://www.linkedin.com/jobs/view/4460675452/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T11:22:27"
      },
      {
@@ -2073,12 +2018,21 @@
       "cl_pdf": "https://drive.google.com/file/d/11v48EV_K33z-W6ydvFwdTLxFUC-PS7Rh/view?usp=drivesdk"
      },
      {
+      "row": 7822,
+      "company": "KPMG Switzerland",
+      "title": "Consultant - Digital Transformation",
+      "url": "https://www.linkedin.com/jobs/view/4482791655/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-06T05:57:52"
+     },
+     {
       "row": 7979,
       "company": "Zurich Insurance",
       "title": "AI and Data Science Manager - Group Audit 80-100%, temporary for 12 months",
       "url": "https://www.linkedin.com/jobs/view/4481159463/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T05:54:35"
      },
      {
@@ -2087,7 +2041,7 @@
       "title": "Tech Management Consultant",
       "url": "https://www.linkedin.com/jobs/view/4478999846/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T05:39:01"
      },
      {
@@ -2096,7 +2050,7 @@
       "title": "Product Owner | Anti-Financial Crime Software | Zurich",
       "url": "https://www.linkedin.com/jobs/view/4475579401/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-06T05:27:51"
      },
      {
@@ -2105,7 +2059,7 @@
       "title": "Compliance Officer",
       "url": "https://www.linkedin.com/jobs/view/4479426090/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-05T21:31:26"
      },
      {
@@ -2114,7 +2068,7 @@
       "title": "Auditeur ou Auditrice interne - 100%",
       "url": "https://www.linkedin.com/jobs/view/4485324661/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-05T20:31:36"
      },
      {
@@ -2123,7 +2077,7 @@
       "title": "Digital Data Analyst EAP Region Consultancy, Private FR & Partnership (PFP), Rome, Italy, Remote, 12 months, International",
       "url": "https://www.linkedin.com/jobs/view/4483720352/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-05T20:28:26"
      },
      {
@@ -2132,7 +2086,7 @@
       "title": "Business Risk Manager 100% (f/m/d) - (Fixed Term Contract - Maternity Cover - 12 months)",
       "url": "https://www.linkedin.com/jobs/view/4478702740/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-05T16:21:47"
      },
      {
@@ -2141,7 +2095,7 @@
       "title": "Finance & Business Analyst (m/w/d)",
       "url": "https://www.linkedin.com/jobs/view/4483453374/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-05T15:26:03"
      },
      {
@@ -2150,7 +2104,7 @@
       "title": "Crypto Project Manager",
       "url": "https://www.linkedin.com/jobs/view/4483869132/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "nogo",
       "ts": "2026-11-05T14:37:14"
      },
      {
@@ -2181,7 +2135,7 @@
       "title": "Gestionnaire administratif compliance",
       "url": "https://www.job-room.ch/job-search/1fb45f96-ed68-4cb9-9261-dd96e136af3e",
       "score": "",
-      "note": "sin formulario",
+      "note": "no disponible",
       "ts": "2026-11-05T07:07:53"
      },
      {
@@ -2212,8 +2166,17 @@
       "title": "Senior Auditor",
       "url": "https://www.linkedin.com/jobs/view/4479411555/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "duplicada",
       "ts": "2026-11-04T14:19:06"
+     },
+     {
+      "row": 8749,
+      "company": "AfterQuery",
+      "title": "Compliance Officer Expert",
+      "url": "https://www.linkedin.com/jobs/view/4483928712/",
+      "score": "",
+      "note": "nogo",
+      "ts": "2026-11-04T14:15:53"
      },
      {
       "row": 5671,
@@ -2232,7 +2195,7 @@
       "title": "Financial Controlling Analyst - - 12-month contract",
       "url": "https://www.linkedin.com/jobs/view/4481322390/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "duplicada",
       "ts": "2026-11-04T07:28:31"
      },
      {
@@ -2241,8 +2204,17 @@
       "title": "Associate Manager, Investigations, Diligence and Compliance",
       "url": "https://www.linkedin.com/jobs/view/4477344961/",
       "score": "",
-      "note": "sin formulario",
+      "note": "no disponible",
       "ts": "2026-11-03T17:45:56"
+     },
+     {
+      "row": 7898,
+      "company": "Julius Baer",
+      "title": "Transformation Manager 100% (Fixed-term until 30 April 2027) (f/m/d)",
+      "url": "https://www.linkedin.com/jobs/view/4484202855/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-11-03T17:29:04"
      },
      {
       "row": 7689,
@@ -2250,7 +2222,7 @@
       "title": "Internal Auditor Kontrollsysteme",
       "url": "https://www.linkedin.com/jobs/view/4481016934/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-03T16:46:35"
      },
      {
@@ -2309,12 +2281,21 @@
       "cl_pdf": "https://drive.google.com/file/d/1nZ3VLJGy_AMdM0EE8SgAX5_VEb1KmS9G/view?usp=drivesdk"
      },
      {
+      "row": 6814,
+      "company": "Deloitte",
+      "title": "Senior Consultant - Artificial Intelligence & Data - (AI & Insights focus)",
+      "url": "https://www.linkedin.com/jobs/view/4362850082/",
+      "score": "",
+      "note": "duplicada",
+      "ts": "2026-11-01T11:28:58"
+     },
+     {
       "row": 4215,
       "company": "UBS",
       "title": "UBS Card Center AG - Business Analyst mit Projektmanagement-Skills 80-",
       "url": "https://www.linkedin.com/jobs/view/4470001178/",
       "score": "",
-      "note": "sin_formulario: oferta cerrada en LinkedIn ('Not currently accepting applications'), sin boton de candidatura",
+      "note": "no disponible",
       "ts": "2026-11-01T08:33:29"
      },
      {
@@ -2334,7 +2315,7 @@
       "title": "Risk Specialist - Banking & Asset Management",
       "url": "https://www.linkedin.com/jobs/view/4468940662/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-11-01T07:10:43"
      },
      {
@@ -2349,12 +2330,21 @@
       "cl_pdf": "https://drive.google.com/file/d/1yUd9mQmuo5BU0wJ6kYDsghpBPVWXcVN0/view?usp=drivesdk"
      },
      {
+      "row": 6018,
+      "company": "Academic Work",
+      "title": "Business Analyst en Finance pour une société internationale !",
+      "url": "https://www.job-room.ch/job-search/dc5102c9-9524-485c-90aa-d5c0ec044fc0",
+      "score": "",
+      "note": "duplicada",
+      "ts": "2026-10-31T08:03:09"
+     },
+     {
       "row": 1000,
       "company": "BBVA",
       "title": "Internal Audit Specialist",
       "url": "https://www.linkedin.com/jobs/view/4433382255/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-10-31T07:58:53"
      },
      {
@@ -2363,7 +2353,7 @@
       "title": "Legal Entity Controller - Associate",
       "url": "https://www.linkedin.com/jobs/view/4411251892/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-10-31T07:58:08"
      },
      {
@@ -2372,7 +2362,7 @@
       "title": "KYC Analyst – Private Wealth Management",
       "url": "https://www.linkedin.com/jobs/view/4427518105/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-10-31T07:54:10"
      },
      {
@@ -2381,7 +2371,7 @@
       "title": "Solutions Consultant, Digital Assets",
       "url": "https://www.linkedin.com/jobs/view/4476555993/",
       "score": "",
-      "note": "sin_formulario: LinkedIn muestra literalmente 'No longer accepting applications' y no hay control de candidatura",
+      "note": "nogo",
       "ts": "2026-10-28T09:12:07"
      },
      {
@@ -2401,7 +2391,7 @@
       "title": "Data Delivery Consultant - Financial Services (Geneva or Zurich)",
       "url": "https://www.linkedin.com/jobs/view/4474619102/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-10-28T08:14:49"
      },
      {
@@ -2416,12 +2406,21 @@
       "cl_pdf": "https://drive.google.com/file/d/1YoGcd-dCCD8YB6nKppD7Wx9fSMbyPRP_/view?usp=drivesdk"
      },
      {
+      "row": 5828,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Financial Controlling Analyst - - 12-month contract",
+      "url": "https://www.jobagent.ch/job/financial-controlling-analyst-12-month-contract/32557a7755",
+      "score": "",
+      "note": "duplicada",
+      "ts": "2026-10-27T18:22:02"
+     },
+     {
       "row": 4613,
       "company": "Deloitte",
       "title": "Senior Consultant - Artificial Intelligence & Data - (AI & Insights focus)",
       "url": "https://www.linkedin.com/jobs/view/4362753143/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "duplicada",
       "ts": "2026-10-27T17:37:10"
      },
      {
@@ -2542,8 +2541,8 @@
     "title": "Credit Risk Officer",
     "score": 6,
     "domain": "iaadtu.fa.ocs.oraclecloud.eu",
-    "state": "blocked",
-    "note": "login",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 126
    },
    {
