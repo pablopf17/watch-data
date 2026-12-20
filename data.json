@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T20:56:16",
+ "generated": "2026-12-20T21:32:14",
  "kpis": {
   "runs": 219,
-  "done": 209,
+  "done": 208,
   "ok": 92,
-  "ok_pct": 44.0,
+  "ok_pct": 44.2,
   "applied": 66,
-  "blocked": 95,
+  "blocked": 94,
   "manual": 29,
   "manual_pct": 13.9,
   "median_min": 4.4,
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 56
+   "n": 55
   },
   {
    "reason": "login / cuenta",
@@ -190,8 +190,29 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 2,
+    "cards": [
+     {
+      "row": 10777,
+      "company": "SpeciTec SA",
+      "title": "IT Consultant - Data Integration and Regulatory Reporting",
+      "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-20T21:32:14"
+     },
+     {
+      "row": 10775,
+      "company": "EFG International",
+      "title": "Global Regulatory Reporting Specialist",
+      "url": "https://efinancialcareers.lu/en/jobs-Switzerland-Geneva-Global_Regulatory_Reporting_Specialist.id24783215",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-20T21:30:33",
+      "cv_pdf": "https://drive.google.com/file/d/1LvvjkXYrVytrH6hpMy3CtYerzfUjiiVN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/190zsAWSqx_edEAbNFM-pHVMOnHsKdfjk/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -1663,19 +1684,8 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 86,
+    "count": 85,
     "cards": [
-     {
-      "row": 10775,
-      "company": "EFG International",
-      "title": "Global Regulatory Reporting Specialist",
-      "url": "https://efinancialcareers.lu/en/jobs-Switzerland-Geneva-Global_Regulatory_Reporting_Specialist.id24783215",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-20T20:45:27",
-      "cv_pdf": "https://drive.google.com/file/d/1LvvjkXYrVytrH6hpMy3CtYerzfUjiiVN/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/190zsAWSqx_edEAbNFM-pHVMOnHsKdfjk/view?usp=drivesdk"
-     },
      {
       "row": 9987,
       "company": "Multi Personnel (Lausanne), succursale de Pemsa SA",
@@ -2513,7 +2523,7 @@
     "row": 10775,
     "company": "EFG International",
     "title": "Global Regulatory Reporting Specialist",
-    "started": "2026-12-20T20:45:27",
+    "started": "2026-12-20T21:30:33",
     "applied": false
    },
    "limit": {
@@ -2564,17 +2574,29 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 10777,
+   "company": "SpeciTec SA",
+   "title": "IT Consultant - Data Integration and Regulatory Reporting",
+   "score": 6,
+   "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+   "domain": "jobsswitzerland.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-20T21:30:12+01:00",
+   "pid": 38316,
+   "lane": 1
+  },
   "pending": 1,
   "counters": {
    "pending": 1,
    "sent": 0,
    "review": 0,
-   "blocked": 1,
+   "blocked": 0,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0,
-   "timeout": 1
+   "login_blocked": 0
   },
   "config": {
    "max": 2,
@@ -2659,11 +2681,11 @@
    "title": "Global Regulatory Reporting Specialist",
    "url": "https://efinancialcareers.lu/en/jobs-Switzerland-Geneva-Global_Regulatory_Reporting_Specialist.id24783215",
    "lang": "en",
-   "started": "2026-12-20T20:45:27",
-   "finished": "2026-12-20T20:47:55",
-   "dur_min": 2.5,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "started": "2026-12-20T21:30:33",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "sin_formulario",
