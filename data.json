@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:08:12",
+ "generated": "2026-12-20T18:32:14",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -167,8 +167,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11050,
+      "company": "SpeciTec SA",
+      "title": "Compliance Officer - GRC & Cybersécurité - CDI à 100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/c145bd9c-54aa-4745-bf4a-0070a704419b",
+      "score": 2026,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-20T18:32:14"
+     }
+    ],
     "more": 0
    },
    {
@@ -2514,7 +2524,20 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11050,
+   "company": "SpeciTec SA",
+   "title": "Compliance Officer - GRC & Cybersécurité - CDI à 100%",
+   "score": 2026,
+   "url": "https://www.jobup.ch/fr/emplois/detail/c145bd9c-54aa-4745-bf4a-0070a704419b",
+   "domain": "jobup.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-20T18:30:59+01:00",
+   "pid": 25256,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2526,7 +2549,7 @@
    "login_blocked": 0
   },
   "config": {
-   "max": 3,
+   "max": 2,
    "min_score": 0,
    "engine": "claude",
    "timeout": 600,
