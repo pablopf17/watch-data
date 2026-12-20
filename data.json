@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:38:19",
+ "generated": "2026-12-20T18:44:13",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -167,18 +167,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 11050,
-      "company": "SpeciTec SA",
-      "title": "Compliance Officer - GRC & Cybersécurité - CDI à 100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/c145bd9c-54aa-4745-bf4a-0070a704419b",
-      "score": 2026,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-20T18:38:19"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -2524,20 +2514,7 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11050,
-   "company": "SpeciTec SA",
-   "title": "Compliance Officer - GRC & Cybersécurité - CDI à 100%",
-   "score": 2026,
-   "url": "https://www.jobup.ch/fr/emplois/detail/c145bd9c-54aa-4745-bf4a-0070a704419b",
-   "domain": "jobup.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-20T18:30:59+01:00",
-   "pid": 25256,
-   "lane": 0
-  },
+  "running": null,
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2546,7 +2523,8 @@
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 0,
+   "timeout": 2
   },
   "config": {
    "max": 2,
@@ -2557,6 +2535,28 @@
   },
   "next": [],
   "last": [
+   {
+    "ts": "2026-12-20T18:41:01+01:00",
+    "row": 11218,
+    "company": "Michael Page Switzerland",
+    "title": "Compliance & administrative officer",
+    "score": 2026,
+    "domain": "jobup.ch",
+    "state": "timeout",
+    "note": "sin cerrar en 600s",
+    "dur_s": null
+   },
+   {
+    "ts": "2026-12-20T18:41:01+01:00",
+    "row": 11050,
+    "company": "SpeciTec SA",
+    "title": "Compliance Officer - GRC & Cybersécurité - CDI à 100%",
+    "score": 2026,
+    "domain": "jobup.ch",
+    "state": "timeout",
+    "note": "sin cerrar en 600s",
+    "dur_s": null
+   },
    {
     "ts": "2026-12-19T14:17:48+01:00",
     "row": 11242,
@@ -2589,28 +2589,6 @@
     "state": "sent",
     "note": "enviada",
     "dur_s": 243
-   },
-   {
-    "ts": "2026-12-19T12:17:25+01:00",
-    "row": 10776,
-    "company": "Bank Syz",
-    "title": "Regulatory Reporting Specialist",
-    "score": 6,
-    "domain": "syzgroup.com",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 114
-   },
-   {
-    "ts": "2026-12-19T12:17:01+01:00",
-    "row": 11243,
-    "company": "",
-    "title": "Chef de projet / Business Analyst - Implémentation d-un logiciel bancaire",
-    "score": 7,
-    "domain": "job-room.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 90
    }
   ]
  },
