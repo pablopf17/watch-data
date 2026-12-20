@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T19:44:12",
+ "generated": "2026-12-20T19:50:15",
  "kpis": {
   "runs": 218,
-  "done": 207,
-  "ok": 91,
-  "ok_pct": 44.0,
+  "done": 208,
+  "ok": 92,
+  "ok_pct": 44.2,
   "applied": 66,
   "blocked": 94,
   "manual": 29,
-  "manual_pct": 14.0,
+  "manual_pct": 13.9,
   "median_min": 4.4,
-  "median_min_ok": 5.8,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.3,
   "p90_min": 19.2,
   "per_hour": 5.08,
@@ -19,17 +19,17 @@
   "retries": 1,
   "queue_pending": 3,
   "claude_usage": {
-   "h5": 18.0,
+   "h5": 19.0,
    "d7": 23.0,
    "h5_reset": "2026-12-20T21:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 186,
+   "n_pairs": 187,
    "cross": 0,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.55,
+   "mean_h5": 3.54,
    "tokens_per_cand_m": 0.59
   }
  },
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-20",
    "runs": 9,
-   "ok": 2,
+   "ok": 3,
    "applied": 1,
    "blocked": 6
   }
@@ -201,7 +201,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 7,
     "cards": [
      {
       "row": 10451,
@@ -209,19 +216,11 @@
       "title": "Manager Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "9 avisos",
       "ts": "2026-12-20T19:40:41",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 6,
-    "cards": [
+     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -325,7 +324,9 @@
       "url": "https://www.jobup.ch/fr/emplois/detail/18d9eff6-a998-465c-894a-3d74698d9a32",
       "score": "",
       "note": "acuse · pasada paró en 6 avisos",
-      "ts": "2026-12-20T10:03:25"
+      "ts": "2026-12-20T10:03:25",
+      "cv_pdf": "https://drive.google.com/file/d/1oxdcGdSNzSE0e4__Qohi5rBI1deJGG8O/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1X8BvXnmc-V3KNI_mSpY3C-PwRLtQ-ra4/view?usp=drivesdk"
      },
      {
       "row": 11244,
@@ -345,7 +346,9 @@
       "url": "https://www.jobagent.ch/job/senior-consultant-manager-banking-solutions-technology-transformation/3256694c38",
       "score": "",
       "note": "acuse · pasada paró en sesion_navegador",
-      "ts": "2026-12-19T20:04:40"
+      "ts": "2026-12-19T20:04:40",
+      "cv_pdf": "https://drive.google.com/file/d/1Fyqz9fYZTpoRZkjYx6-8_TdNibKdE-LU/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1lFIZ7tHFnFLs68REWrgdgZakUz-5WIN7/view?usp=drivesdk"
      },
      {
       "row": 11223,
@@ -409,7 +412,9 @@
       "url": "https://www.jobup.ch/fr/emplois/detail/d7e9204e-d035-40b1-8430-944474283b8b",
       "score": "",
       "note": "acuse · pasada paró en verificacion_email",
-      "ts": "2026-12-19T08:22:37"
+      "ts": "2026-12-19T08:22:37",
+      "cv_pdf": "https://drive.google.com/file/d/1oLC0k7kN1c0hMGP-zzqDpfY7vpF92BW0/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1qAf8RnekoDAs6H6Arzdhoe4sxX_71GOa/view?usp=drivesdk"
      },
      {
       "row": 11246,
@@ -429,7 +434,9 @@
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1922",
       "score": "",
       "note": "acuse · pasada paró en 9 avisos",
-      "ts": "2026-12-19T07:39:48"
+      "ts": "2026-12-19T07:39:48",
+      "cv_pdf": "https://drive.google.com/file/d/1_1nL4MKSRMRya_FnOiKI3hyqgFY5_e5g/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1_IWSYQizB-6jb_JCcO3J3Sj28m1cEvH2/view?usp=drivesdk"
      },
      {
       "row": 10403,
@@ -438,7 +445,9 @@
       "url": "https://iaadtu.fa.ocs.oraclecloud.eu/hcmUI/CandidateExperience/en/sites/CX_1/job/1599",
       "score": "",
       "note": "acuse · pasada paró en 7 avisos",
-      "ts": "2026-12-19T07:01:24"
+      "ts": "2026-12-19T07:01:24",
+      "cv_pdf": "https://drive.google.com/file/d/1lviwBZxOu-zNFwSo2s-XraemX8Ed9RTc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1W_HhCE3eL5jfKa4Pcy-T9_ZIKBAJwtpe/view?usp=drivesdk"
      },
      {
       "row": 10967,
@@ -535,7 +544,9 @@
       "url": "https://www.job-room.ch/job-search/a0302528-e304-4dc1-96a5-b76755cb953a",
       "score": "",
       "note": "acuse · pasada paró en login",
-      "ts": "2026-12-17T18:59:01"
+      "ts": "2026-12-17T18:59:01",
+      "cv_pdf": "https://drive.google.com/file/d/1JNUO-xdK78Ci515WkY99mXIIwu7G1k5a/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1BrYGew2IM_xDkA_Guckh8dPYhy9IWRO3/view?usp=drivesdk"
      },
      {
       "row": 10450,
@@ -555,7 +566,9 @@
       "url": "https://www.jobagent.ch/job/strategy-portfolio-analyst/3257776a4a",
       "score": "",
       "note": "acuse · pasada paró en 7 avisos",
-      "ts": "2026-12-17T16:58:37"
+      "ts": "2026-12-17T16:58:37",
+      "cv_pdf": "https://drive.google.com/file/d/1mhRyqWe4PNyh0j4x-t8cIJekeGWgsN9g/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1KrCt0vTHXW0na6dqB8eaXVVvJVLumHwA/view?usp=drivesdk"
      },
      {
       "row": 11052,
@@ -564,7 +577,9 @@
       "url": "https://career5.successfactors.eu/sfcareer/jobreqcareerpvt?jobId=3628&company=transpor01&st=320AF5D88E48741664DCE5B9B1662BC72B87A798",
       "score": "",
       "note": "acuse · pasada paró en 6 avisos",
-      "ts": "2026-12-17T10:42:54"
+      "ts": "2026-12-17T10:42:54",
+      "cv_pdf": "https://drive.google.com/file/d/1t0baCwf6-vEZp4R7RxUoLy0bRVK2vSkv/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1dF77YHy2Qs7QE1rBFuJXIvFWXHeTrtO_/view?usp=drivesdk"
      },
      {
       "row": 10543,
@@ -771,7 +786,9 @@
       "url": "https://beyondpotentials.zohorecruit.com/jobs/Careers/495205000026656001/Senior-Compliance-Officer---Onboarding---Fluent-in-FR-EN?source=CareerSite",
       "score": "",
       "note": "acuse · pasada paró en sin_formulario",
-      "ts": "2026-11-06T20:30:50"
+      "ts": "2026-11-06T20:30:50",
+      "cv_pdf": "https://drive.google.com/file/d/17AJuNcZgCmsdzkt6HOH_aDfagKZ3v4zj/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1jS7aQL0Zfbm3Rk_ObFc0Ri6bCyAFhCV-/view?usp=drivesdk"
      },
      {
       "row": 6901,
@@ -923,7 +940,9 @@
       "url": "https://www.job-room.ch/job-search/49bf7b14-a3be-4af3-89f9-a857af4991d3",
       "score": "",
       "note": "acuse · pasada paró en 5 avisos",
-      "ts": "2026-11-06T05:18:44"
+      "ts": "2026-11-06T05:18:44",
+      "cv_pdf": "https://drive.google.com/file/d/1C1p1KpRs3YGBiCxeQNSyygEW_-VwdncS/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1zmKV8GFT7nXlr-jzSUTPPT6mIq_M1Its/view?usp=drivesdk"
      },
      {
       "row": 8111,
@@ -943,7 +962,9 @@
       "url": "https://www.linkedin.com/jobs/view/4485393562/",
       "score": "",
       "note": "acuse · pasada paró en 4 avisos",
-      "ts": "2026-11-05T20:18:47"
+      "ts": "2026-11-05T20:18:47",
+      "cv_pdf": "https://drive.google.com/file/d/1eB7LvmJK-1-ZhMcs26mLyH7u95u1vgrJ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1NkWNJ4Fya26KN3-9l2nIAuadCH_796wU/view?usp=drivesdk"
      },
      {
       "row": 8587,
@@ -974,7 +995,9 @@
       "url": "https://www.linkedin.com/jobs/view/4486529707/",
       "score": "",
       "note": "acuse · pasada paró en 5 avisos",
-      "ts": "2026-11-05T19:54:39"
+      "ts": "2026-11-05T19:54:39",
+      "cv_pdf": "https://drive.google.com/file/d/1YUm_UaTRGivJKRNX0d5CenBuArTTs6FN/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1PFQMeJWK-RXsLdz_dXF1SoY5it3Q2eW2/view?usp=drivesdk"
      },
      {
       "row": 8461,
@@ -994,7 +1017,9 @@
       "url": "https://www.linkedin.com/jobs/view/4476196188/",
       "score": "",
       "note": "acuse · pasada paró en 4 avisos",
-      "ts": "2026-11-05T15:19:02"
+      "ts": "2026-11-05T15:19:02",
+      "cv_pdf": "https://drive.google.com/file/d/1S97pr24377h9MUrjqjmcOvqFxb3tKhbl/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1kqiuWrc-Ws_26Jt7WsT0B1kwYjKOve-1/view?usp=drivesdk"
      },
      {
       "row": 8505,
@@ -1058,7 +1083,9 @@
       "url": "https://ch.linkedin.com/jobs/view/group-mlro-financial-crime-framework-at-mirabaud-group-4485395770",
       "score": "",
       "note": "acuse · pasada paró en 3 avisos",
-      "ts": "2026-11-05T10:09:42"
+      "ts": "2026-11-05T10:09:42",
+      "cv_pdf": "https://drive.google.com/file/d/1RRwLwu7edr73qv3eGKG9QGdqjLCrlXiH/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/14oPF9ggvMHZBbkgoroleLvXT32POJ1zH/view?usp=drivesdk"
      },
      {
       "row": 8689,
@@ -1265,7 +1292,9 @@
       "url": "https://www.linkedin.com/jobs/view/4336751672/",
       "score": "",
       "note": "acuse · pasada paró en 4 avisos",
-      "ts": "2026-11-03T16:48:06"
+      "ts": "2026-11-03T16:48:06",
+      "cv_pdf": "https://drive.google.com/file/d/1b9qkQEQntrUvxiHgKUQuGe1ScrIvIIf-/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1xF3Htkvh6SUbP5Io20CrUctMiJj8OJSd/view?usp=drivesdk"
      },
      {
       "row": 7626,
@@ -1384,7 +1413,9 @@
       "url": "https://www.linkedin.com/jobs/view/4426326495/",
       "score": "",
       "note": "acuse",
-      "ts": "2026-11-01T08:39:07"
+      "ts": "2026-11-01T08:39:07",
+      "cv_pdf": "https://drive.google.com/file/d/10SWDOuUkbS9tM3ClWKHL49jXaP2P80X5/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1t0QnslMkuKCd_zx443RyUCtbAqYGzzrK/view?usp=drivesdk"
      },
      {
       "row": 6333,
@@ -1448,7 +1479,9 @@
       "url": "https://www.linkedin.com/jobs/view/4425237979/",
       "score": "",
       "note": "acuse",
-      "ts": "2026-11-01T05:40:21"
+      "ts": "2026-11-01T05:40:21",
+      "cv_pdf": "https://drive.google.com/file/d/1BWmVRvCGhZy1n6tXYqKzOu7ZeLOUgMnc/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1F2E5do_aMbptqUqejfiMHip3VNeUWmmD/view?usp=drivesdk"
      },
      {
       "row": 6313,
@@ -1499,7 +1532,9 @@
       "url": "https://www.linkedin.com/jobs/view/4463344148/",
       "score": "",
       "note": "acuse · pasada paró en 7 avisos",
-      "ts": "2026-10-31T12:22:17"
+      "ts": "2026-10-31T12:22:17",
+      "cv_pdf": "https://drive.google.com/file/d/1VOESVjtMccnK9Ef-3KHjvbz_yZICVwjk/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1p89Zd_CcBKV4328JHCCXJp0sSBZo2E6t/view?usp=drivesdk"
      },
      {
       "row": 5986,
@@ -1552,7 +1587,9 @@
       "url": "https://career2.successfactors.eu/careers?company=hsbcholdin&career_ns=job_application&src=Eightfold&career_job_req_id=64282&lang=en_GB",
       "score": "",
       "note": "acuse · pasada paró en login",
-      "ts": "2026-10-29T10:44:02"
+      "ts": "2026-10-29T10:44:02",
+      "cv_pdf": "https://drive.google.com/file/d/17DGVnloHAd5Yv244YUpBYEkFJgFzH9wD/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1H9euIgQUjiwLBmvlprdamqwDdsXUAAza/view?usp=drivesdk"
      },
      {
       "row": 5917,
@@ -1572,7 +1609,9 @@
       "url": "https://www.linkedin.com/jobs/view/4473418450/",
       "score": "",
       "note": "acuse · pasada paró en sin_formulario",
-      "ts": "2026-10-28T08:50:23"
+      "ts": "2026-10-28T08:50:23",
+      "cv_pdf": "https://drive.google.com/file/d/12nft7e8mZ7kdEj_o15Ch4OCvLFx_biI-/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1PBpCJVf2-_GMhurktoY_YKSfKiGVWRws/view?usp=drivesdk"
      },
      {
       "row": 5876,
@@ -1581,7 +1620,9 @@
       "url": "https://www.linkedin.com/jobs/view/4481870317/",
       "score": "",
       "note": "acuse · pasada paró en easy_apply",
-      "ts": "2026-10-27T18:10:32"
+      "ts": "2026-10-27T18:10:32",
+      "cv_pdf": "https://drive.google.com/file/d/1lvpGjxdUYvkrBX8B8oBZBU-58gkMYGXZ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1OnI8R4cF9r5jncMDysyAxYimz71T7sdD/view?usp=drivesdk"
      },
      {
       "row": 5790,
@@ -1601,7 +1642,9 @@
       "url": "https://www.jobagent.ch/job/analytics-and-business-intelligence-analyst-12-month-contract/3254677556",
       "score": "",
       "note": "acuse · pasada paró en 5 avisos",
-      "ts": "2026-10-27T16:14:26"
+      "ts": "2026-10-27T16:14:26",
+      "cv_pdf": "https://drive.google.com/file/d/1AcKTk6zU32eFm-zimSFQxnViXJ1L0-mf/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1gQXWJAZKi6R137Ie1CI3hiuE3EcoDOcv/view?usp=drivesdk"
      },
      {
       "row": 5854,
@@ -1610,7 +1653,9 @@
       "url": "https://www.linkedin.com/jobs/view/4483616894/",
       "score": "",
       "note": "acuse · pasada paró en login",
-      "ts": "2026-10-27T16:11:56"
+      "ts": "2026-10-27T16:11:56",
+      "cv_pdf": "https://drive.google.com/file/d/1VUe4aOdHccBYh4VThl5NfkfPVb6xWc79/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/122pc79F6w0HMEOz1MCvREDA66E42wWM4/view?usp=drivesdk"
      },
      {
       "row": 5034,
@@ -2630,15 +2675,15 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
    "lang": "en",
    "started": "2026-12-20T19:40:41",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-20T19:47:42",
+   "dur_min": 7.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
