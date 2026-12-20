@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:42:53",
+ "generated": "2026-12-20T07:49:40",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -15,7 +15,7 @@
   "p90_min": 19.3,
   "per_hour": 5.17,
   "median_gap_min": 11.6,
-  "last_24h": 16,
+  "last_24h": 15,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -251,7 +251,7 @@
       "note": "login",
       "ts": "2026-11-17T14:05:19",
       "cv_pdf": "https://drive.google.com/file/d/1yOYPWtBmohpEGM5wM2Zrc0Qj4wLhf_xL/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1j9UyLb5b710WGTgiacumLN6e1bYw5js7/view?usp=drivesdk"
+      "cl_pdf": "https://drive.google.com/file/d/124RM072hDo-b5w-SWHqduHapHDiIj0uj/view?usp=drivesdk"
      }
     ],
     "more": 0
