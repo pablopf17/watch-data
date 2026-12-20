@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-20T19:32:13",
+ "generated": "2026-12-20T19:44:12",
  "kpis": {
   "runs": 218,
-  "done": 208,
-  "ok": 92,
-  "ok_pct": 44.2,
+  "done": 207,
+  "ok": 91,
+  "ok_pct": 44.0,
   "applied": 66,
   "blocked": 94,
   "manual": 29,
-  "manual_pct": 13.9,
+  "manual_pct": 14.0,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
+  "median_min_ok": 5.8,
   "median_min_applied": 7.3,
   "p90_min": 19.2,
   "per_hour": 5.08,
@@ -19,7 +19,7 @@
   "retries": 1,
   "queue_pending": 3,
   "claude_usage": {
-   "h5": 17.0,
+   "h5": 18.0,
    "d7": 23.0,
    "h5_reset": "2026-12-20T21:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-20",
    "runs": 9,
-   "ok": 3,
+   "ok": 2,
    "applied": 1,
    "blocked": 6
   }
@@ -201,14 +201,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 7,
+    "count": 1,
     "cards": [
      {
       "row": 10451,
@@ -216,11 +209,19 @@
       "title": "Manager Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "9 avisos",
-      "ts": "2026-12-20T10:11:13",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-20T19:40:41",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 6,
+    "cards": [
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2464,11 +2465,11 @@
    "runs": 185,
    "runs_today": 9,
    "last": {
-    "row": 11050,
-    "company": "SpeciTec SA",
-    "title": "Compliance Officer - GRC & Cybersécurité - CDI à 100%",
-    "started": "2026-12-20T19:15:46",
-    "applied": true
+    "row": 10451,
+    "company": "EY Suisse",
+    "title": "Manager Asset Management Audit",
+    "started": "2026-12-20T19:40:41",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2622,6 +2623,33 @@
  },
  "runs": [
   {
+   "row": 10451,
+   "folder": "10451_ey-suisse-manager-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Manager Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+   "lang": "en",
+   "started": "2026-12-20T19:40:41",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "directo",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 2,
+   "avisos": 9,
+   "verify_ok": false
+  },
+  {
    "row": 11050,
    "folder": "11050_specitec-sa-compliance-officer-grc-cyber",
    "company": "SpeciTec SA",
@@ -2673,33 +2701,6 @@
    "required_missing": 3,
    "needs_approval": 1,
    "avisos": 5,
-   "verify_ok": false
-  },
-  {
-   "row": 10451,
-   "folder": "10451_ey-suisse-manager-asset-management-audit",
-   "company": "EY Suisse",
-   "title": "Manager Asset Management Audit",
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-   "lang": "en",
-   "started": "2026-12-20T10:11:13",
-   "finished": "2026-12-20T10:18:00",
-   "dur_min": 6.8,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "directo",
-   "files_verified": 1,
-   "files_total": 2,
-   "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 9,
    "verify_ok": false
   },
   {
