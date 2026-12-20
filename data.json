@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T22:51:21",
+ "generated": "2026-12-20T07:42:53",
  "kpis": {
   "runs": 216,
   "done": 206,
@@ -15,7 +15,7 @@
   "p90_min": 19.3,
   "per_hour": 5.17,
   "median_gap_min": 11.6,
-  "last_24h": 18,
+  "last_24h": 16,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -23,7 +23,7 @@
    "d7": 20.0,
    "h5_reset": null,
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 177,
    "cross": 0,
    "median_h5": 2.0,
@@ -2458,7 +2458,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 183,
-   "runs_today": 17,
+   "runs_today": 0,
    "last": {
     "row": 10451,
     "company": "EY Suisse",
@@ -2481,7 +2481,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Local\\hermes\\hermes-agent\\.hermes\\bin\\hermes.EXE",
    "runs": 17,
-   "runs_today": 1,
+   "runs_today": 0,
    "last": {
     "row": 11223,
     "company": "Grant Thornton Advisory AG",
