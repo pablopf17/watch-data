@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T15:19:16",
+ "generated": "2026-12-21T16:01:21",
  "kpis": {
   "runs": 221,
   "done": 211,
@@ -179,8 +179,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10777,
+      "company": "SpeciTec SA",
+      "title": "IT Consultant - Data Integration and Regulatory Reporting",
+      "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+      "score": 6,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-21T16:01:21"
+     }
+    ],
     "more": 0
    },
    {
@@ -2575,7 +2585,20 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 10777,
+   "company": "SpeciTec SA",
+   "title": "IT Consultant - Data Integration and Regulatory Reporting",
+   "score": 6,
+   "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
+   "domain": "jobsswitzerland.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-21T16:00:17+01:00",
+   "pid": 32100,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2584,8 +2607,7 @@
    "blocked": 0,
    "errors": 0,
    "skipped": 1,
-   "login_blocked": 0,
-   "timeout": 1
+   "login_blocked": 0
   },
   "config": {
    "max": 2,
