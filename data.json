@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T12:30:20",
+ "generated": "2026-12-21T12:36:18",
  "kpis": {
-  "runs": 220,
+  "runs": 221,
   "done": 210,
   "ok": 92,
   "ok_pct": 43.8,
@@ -15,15 +15,15 @@
   "p90_min": 19.1,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
-  "last_24h": 5,
+  "last_24h": 6,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 4.0,
+   "h5": 6.0,
    "d7": 25.0,
    "h5_reset": "2026-12-21T15:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 193,
    "cross": 0,
    "median_h5": 2.0,
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-21",
-   "runs": 2,
+   "runs": 3,
    "ok": 1,
    "applied": 0,
    "blocked": 1
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 2,
+    "count": 1,
     "cards": [
-     {
-      "row": 11329,
-      "company": "World Economic Forum Geneva",
-      "title": "Senior Associate, Preparedness, Security Affairs",
-      "url": "https://www.job-room.ch/job-search/78033c5f-e555-469f-80ff-f5b87806b5ff",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-12-21",
-      "cv_pdf": "https://drive.google.com/file/d/1hI_DtDoW3nhL-hFljEtfgkpt7-eHuj0s/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1LUhN9FbL4yZ0npCROFHOml5ti6o-sPNj/view?usp=drivesdk"
-     },
      {
       "row": 10777,
       "company": "SpeciTec SA",
@@ -190,7 +179,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 2,
     "cards": [
      {
       "row": 11329,
@@ -199,7 +188,18 @@
       "url": "https://www.job-room.ch/job-search/78033c5f-e555-469f-80ff-f5b87806b5ff",
       "score": 7,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-21T12:30:20"
+      "ts": "2026-12-21T12:36:18"
+     },
+     {
+      "row": 11329,
+      "company": "World Economic Forum Geneva",
+      "title": "Senior Associate, Preparedness, Security Affairs",
+      "url": "https://www.job-room.ch/job-search/78033c5f-e555-469f-80ff-f5b87806b5ff",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T12:30:33",
+      "cv_pdf": "https://drive.google.com/file/d/1hI_DtDoW3nhL-hFljEtfgkpt7-eHuj0s/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1LUhN9FbL4yZ0npCROFHOml5ti6o-sPNj/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -2528,13 +2528,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 187,
-   "runs_today": 2,
+   "runs": 188,
+   "runs_today": 3,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-21T12:21:30",
+    "row": 11329,
+    "company": "World Economic Forum Geneva",
+    "title": "Senior Associate, Preparedness, Security Affairs",
+    "started": "2026-12-21T12:30:33",
     "applied": false
    },
    "limit": {
@@ -2676,6 +2676,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11329,
+   "folder": "11329_world-economic-forum-geneva-senior-assoc",
+   "company": "World Economic Forum Geneva",
+   "title": "Senior Associate, Preparedness, Security Affairs",
+   "url": "https://www.job-room.ch/job-search/78033c5f-e555-469f-80ff-f5b87806b5ff",
+   "lang": "en",
+   "started": "2026-12-21T12:30:33",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
