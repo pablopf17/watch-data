@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T16:19:17",
+ "generated": "2026-12-21T16:37:18",
  "kpis": {
-  "runs": 221,
+  "runs": 222,
   "done": 211,
   "ok": 92,
   "ok_pct": 43.6,
@@ -13,17 +13,17 @@
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
   "p90_min": 19.4,
-  "per_hour": 5.08,
-  "median_gap_min": 11.8,
-  "last_24h": 6,
+  "per_hour": 5.04,
+  "median_gap_min": 11.9,
+  "last_24h": 7,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 9.0,
-   "d7": 25.0,
-   "h5_reset": "2026-12-21T15:30:00+00:00",
+   "h5": 2.0,
+   "d7": 26.0,
+   "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 196,
    "cross": 0,
    "median_h5": 2.0,
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-21",
-   "runs": 4,
+   "runs": 5,
    "ok": 1,
    "applied": 1,
    "blocked": 3
@@ -179,8 +179,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11339,
+      "company": "RemoExperts",
+      "title": "AI Generalist",
+      "url": "https://www.linkedin.com/jobs/view/4470690631/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T16:31:41"
+     }
+    ],
     "more": 0
    },
    {
@@ -2510,7 +2520,7 @@
     "more": 0
    }
   ],
-  "total": 221
+  "total": 222
  },
  "engines": [
   {
@@ -2518,13 +2528,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 188,
-   "runs_today": 4,
+   "runs": 189,
+   "runs_today": 5,
    "last": {
-    "row": 10775,
-    "company": "EFG International",
-    "title": "Global Regulatory Reporting Specialist",
-    "started": "2026-12-21T13:41:34",
+    "row": 11339,
+    "company": "RemoExperts",
+    "title": "AI Generalist",
+    "started": "2026-12-21T16:31:41",
     "applied": false
    },
    "limit": {
@@ -2654,6 +2664,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11339,
+   "folder": "11339_remoexperts-ai-generalist",
+   "company": "RemoExperts",
+   "title": "AI Generalist",
+   "url": "https://www.linkedin.com/jobs/view/4470690631/",
+   "lang": "EN",
+   "started": "2026-12-21T16:31:41",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10775,
    "folder": "10775_efg-international-global-regulatory-repo",
