@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-21T12:05:52",
+ "generated": "2026-12-21T12:24:20",
  "kpis": {
   "runs": 220,
-  "done": 210,
-  "ok": 92,
-  "ok_pct": 43.8,
+  "done": 209,
+  "ok": 91,
+  "ok_pct": 43.5,
   "applied": 66,
   "blocked": 96,
   "manual": 30,
-  "manual_pct": 14.3,
+  "manual_pct": 14.4,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
+  "median_min_ok": 5.8,
   "median_min_applied": 7.3,
-  "p90_min": 19.1,
+  "p90_min": 19.2,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
   "last_24h": 5,
@@ -120,14 +120,14 @@
   },
   {
    "d": "2026-12-20",
-   "runs": 10,
-   "ok": 3,
+   "runs": 9,
+   "ok": 2,
    "applied": 1,
    "blocked": 7
   },
   {
    "d": "2026-12-21",
-   "runs": 1,
+   "runs": 2,
    "ok": 0,
    "applied": 0,
    "blocked": 1
@@ -190,14 +190,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 10451,
+      "company": "EY Suisse",
+      "title": "Manager Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T12:21:30",
+      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 7,
     "cards": [
      {
       "row": 11218,
@@ -209,17 +221,6 @@
       "ts": "2026-12-21T07:00:21",
       "cv_pdf": "https://drive.google.com/file/d/1q4iei2HfwRMvHA-9D1MV-gl3MLAjOqiV/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1QH9w97qHT_qA_jS9XvqMlp_J5WHo2K7U/view?usp=drivesdk"
-     },
-     {
-      "row": 10451,
-      "company": "EY Suisse",
-      "title": "Manager Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-      "score": "",
-      "note": "9 avisos",
-      "ts": "2026-12-20T19:40:41",
-      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
      },
      {
       "row": 8142,
@@ -2519,12 +2520,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 187,
-   "runs_today": 1,
+   "runs_today": 2,
    "last": {
-    "row": 11218,
-    "company": "Michael Page Switzerland",
-    "title": "Compliance & administrative officer",
-    "started": "2026-12-21T07:00:21",
+    "row": 10451,
+    "company": "EY Suisse",
+    "title": "Manager Asset Management Audit",
+    "started": "2026-12-21T12:21:30",
     "applied": false
    },
    "limit": {
@@ -2655,6 +2656,33 @@
  },
  "runs": [
   {
+   "row": 10451,
+   "folder": "10451_ey-suisse-manager-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Manager Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+   "lang": "en",
+   "started": "2026-12-21T12:21:30",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "directo",
+   "files_verified": 1,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 2,
+   "avisos": 9,
+   "verify_ok": false
+  },
+  {
    "row": 11218,
    "folder": "11218_michael-page-switzerland-compliance-admi",
    "company": "Michael Page Switzerland",
@@ -2706,33 +2734,6 @@
    "required_missing": 2,
    "needs_approval": 2,
    "avisos": 6,
-   "verify_ok": false
-  },
-  {
-   "row": 10451,
-   "folder": "10451_ey-suisse-manager-asset-management-audit",
-   "company": "EY Suisse",
-   "title": "Manager Asset Management Audit",
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-   "lang": "en",
-   "started": "2026-12-20T19:40:41",
-   "finished": "2026-12-20T19:47:42",
-   "dur_min": 7.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "directo",
-   "files_verified": 1,
-   "files_total": 2,
-   "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 9,
    "verify_ok": false
   },
   {
