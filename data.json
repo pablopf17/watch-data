@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:41:16",
+ "generated": "2026-12-21T12:05:52",
  "kpis": {
   "runs": 220,
   "done": 210,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 1,
+    "count": 2,
     "cards": [
+     {
+      "row": 11329,
+      "company": "World Economic Forum Geneva",
+      "title": "Senior Associate, Preparedness, Security Affairs",
+      "url": "https://www.job-room.ch/job-search/78033c5f-e555-469f-80ff-f5b87806b5ff",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-21",
+      "cv_pdf": "https://drive.google.com/file/d/1hI_DtDoW3nhL-hFljEtfgkpt7-eHuj0s/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1LUhN9FbL4yZ0npCROFHOml5ti6o-sPNj/view?usp=drivesdk"
+     },
      {
       "row": 10777,
       "company": "SpeciTec SA",
@@ -171,7 +182,7 @@
       "note": "listo para lanzar",
       "ts": "2026-12-03",
       "cv_pdf": "https://drive.google.com/file/d/16-oniXIftMx_C_LU9lZuGWFynoWMXcPO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1vLKJBy2dT78oGVxTio2GRE5SWA8FwYsA/view?usp=drivesdk"
+      "cl_pdf": "https://drive.google.com/file/d/1XvwdsXKNqCDVKnXmmgP4dWp2pvTfrAf9/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -252,7 +263,7 @@
       "note": "declaracion",
       "ts": "2026-11-23T12:46:51",
       "cv_pdf": "https://drive.google.com/file/d/1-NMomvsFQRXTCoe85kXTTA1JrFTDePX3/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1Ukybz5xIK1y_Lj0lGs9bE03IwhVQoFQM/view?usp=drivesdk"
+      "cl_pdf": "https://drive.google.com/file/d/1zDEArq7D5FiLhHFG7kF_s4FZhc427irh/view?usp=drivesdk"
      },
      {
       "row": 9212,
@@ -2499,7 +2510,7 @@
     "more": 0
    }
   ],
-  "total": 220
+  "total": 221
  },
  "engines": [
   {
