@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T19:39:17",
+ "generated": "2026-12-21T19:45:21",
  "kpis": {
   "runs": 226,
-  "done": 216,
+  "done": 215,
   "ok": 94,
-  "ok_pct": 43.5,
+  "ok_pct": 43.7,
   "applied": 71,
-  "blocked": 100,
+  "blocked": 99,
   "manual": 30,
-  "manual_pct": 13.9,
+  "manual_pct": 14.0,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.3,
@@ -19,7 +19,7 @@
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 11.0,
+   "h5": 12.0,
    "d7": 27.0,
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 16
+   "n": 15
   },
   {
    "reason": "captcha",
@@ -167,26 +167,36 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 2,
     "cards": [
      {
       "row": 11342,
       "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
       "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
       "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-21T19:45:21"
+     },
+     {
+      "row": 11342,
+      "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+      "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+      "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
       "score": "",
-      "note": "bloqueo_herramienta",
-      "ts": "2026-12-21T19:34:32",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T19:41:13",
       "cv_pdf": "https://drive.google.com/file/d/1uhZ6b56usnEreisdYoEfGUDJuIEkPCfM/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1HS6gbuK_4-PbP6-1GcyjxwhZiJzbnHnS/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 7,
+    "cards": [
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2554,7 +2564,7 @@
     "row": 11342,
     "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
     "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
-    "started": "2026-12-21T19:34:32",
+    "started": "2026-12-21T19:41:13",
     "applied": false
    },
    "limit": {
@@ -2605,13 +2615,26 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11342,
+   "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+   "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+   "score": 10,
+   "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-21T19:41:00+01:00",
+   "pid": 14148,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
    "sent": 0,
    "review": 0,
-   "blocked": 1,
+   "blocked": 0,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2690,11 +2713,11 @@
    "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
    "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
    "lang": "de",
-   "started": "2026-12-21T19:34:32",
-   "finished": "2026-12-21T19:38:07",
-   "dur_min": 3.6,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "started": "2026-12-21T19:41:13",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "bloqueo_herramienta",
