@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T18:03:17",
+ "generated": "2026-12-21T18:09:20",
  "kpis": {
   "runs": 225,
-  "done": 213,
-  "ok": 93,
+  "done": 215,
+  "ok": 94,
   "ok_pct": 43.7,
   "applied": 68,
-  "blocked": 98,
+  "blocked": 99,
   "manual": 30,
-  "manual_pct": 14.1,
+  "manual_pct": 14.0,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.3,
@@ -19,17 +19,17 @@
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 5.0,
+   "h5": 7.0,
    "d7": 26.0,
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 201,
+   "n_pairs": 203,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.34,
+   "mean_h5": 3.33,
    "tokens_per_cand_m": 0.55
   }
  },
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-21",
    "runs": 8,
-   "ok": 2,
+   "ok": 3,
    "applied": 2,
    "blocked": 5
   }
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 56
+   "n": 57
   },
   {
    "reason": "login / cuenta",
@@ -163,15 +163,15 @@
     "count": 1,
     "cards": [
      {
-      "row": 10777,
-      "company": "SpeciTec SA",
-      "title": "IT Consultant - Data Integration and Regulatory Reporting",
-      "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
-      "score": "6",
+      "row": 11342,
+      "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+      "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+      "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
+      "score": "10",
       "note": "listo para lanzar",
-      "ts": "2026-12-03",
-      "cv_pdf": "https://drive.google.com/file/d/16-oniXIftMx_C_LU9lZuGWFynoWMXcPO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1XvwdsXKNqCDVKnXmmgP4dWp2pvTfrAf9/view?usp=drivesdk"
+      "ts": "2026-12-21",
+      "cv_pdf": "https://drive.google.com/file/d/1uhZ6b56usnEreisdYoEfGUDJuIEkPCfM/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1HS6gbuK_4-PbP6-1GcyjxwhZiJzbnHnS/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -179,7 +179,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 1,
     "cards": [
      {
       "row": 10777,
@@ -188,25 +188,7 @@
       "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-21T18:03:17"
-     },
-     {
-      "row": 11341,
-      "company": "Swissquote",
-      "title": "Business Control & Risk Manager - Global Trading",
-      "url": "https://www.linkedin.com/jobs/view/4498561982/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-21T18:00:57"
-     },
-     {
-      "row": 11339,
-      "company": "RemoExperts",
-      "title": "AI Generalist",
-      "url": "https://www.linkedin.com/jobs/view/4470690631/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-21T18:00:50"
+      "ts": "2026-12-21T18:09:20"
      }
     ],
     "more": 0
@@ -218,12 +200,14 @@
     "cards": [
      {
       "row": 11341,
-      "company": "RemoExperts",
-      "title": "AI Generalist",
+      "company": "Swissquote",
+      "title": "Business Control & Risk Manager - Global Trading",
       "url": "https://www.linkedin.com/jobs/view/4498561982/",
       "score": "",
-      "note": "oferta_no_coincide",
-      "ts": "2026-12-21T17:31:34"
+      "note": "7 avisos",
+      "ts": "2026-12-21T18:03:35",
+      "cv_pdf": "https://drive.google.com/file/d/1EAVIbHihTHY2DBBsQ34c5Ob3nrFjHsne/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1jpLdlm9j9i-GG6X0_XcoHhuQP-HRu7ck/view?usp=drivesdk"
      },
      {
       "row": 10451,
@@ -317,7 +301,9 @@
       "url": "https://www.linkedin.com/jobs/view/4503477769/",
       "score": "",
       "note": "enviada · pasada paró en 4 avisos",
-      "ts": "2026-12-21T17:27:01"
+      "ts": "2026-12-21T17:27:01",
+      "cv_pdf": "https://drive.google.com/file/d/1KykZ0KBKOBs3638Yo0LHEpNQ-Ewe9FSs/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1WRyiVQT_00fE7IgonvVzzXM_EibFkfzO/view?usp=drivesdk"
      },
      {
       "row": 11329,
@@ -1709,8 +1695,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 87,
+    "count": 88,
     "cards": [
+     {
+      "row": 11339,
+      "company": "RemoExperts",
+      "title": "AI Generalist",
+      "url": "https://www.linkedin.com/jobs/view/4470690631/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-21T18:00:50",
+      "cv_pdf": "https://drive.google.com/file/d/1DYNpIyCU32md-pQH1dkn2eEEcsaNbSx0/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1c6lsW9NG5zsHMB8Wo4M3Rg96Ok0A-D51/view?usp=drivesdk"
+     },
      {
       "row": 10775,
       "company": "EFG International",
@@ -1729,9 +1726,7 @@
       "url": "https://www.jobup.ch/fr/emplois/detail/ccd8f6e4-7cb1-460a-bd20-453690b34242",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-21T07:00:21",
-      "cv_pdf": "https://drive.google.com/file/d/1q4iei2HfwRMvHA-9D1MV-gl3MLAjOqiV/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1QH9w97qHT_qA_jS9XvqMlp_J5WHo2K7U/view?usp=drivesdk"
+      "ts": "2026-12-21T07:00:21"
      },
      {
       "row": 9987,
@@ -2556,7 +2551,7 @@
     "more": 0
    }
   ],
-  "total": 225
+  "total": 224
  },
  "engines": [
   {
@@ -2570,7 +2565,7 @@
     "row": 11341,
     "company": "Swissquote",
     "title": "Business Control & Risk Manager - Global Trading",
-    "started": "2026-12-21T18:00:57",
+    "started": "2026-12-21T18:03:35",
     "applied": false
    },
    "limit": {
@@ -2719,24 +2714,24 @@
    "title": "Business Control & Risk Manager - Global Trading",
    "url": "https://www.linkedin.com/jobs/view/4498561982/",
    "lang": "en",
-   "started": "2026-12-21T18:00:57",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
-   "status_at_start": "PENDING APPROVAL",
+   "started": "2026-12-21T18:03:35",
+   "finished": "2026-12-21T18:07:56",
+   "dur_min": 4.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "IN PROGRESS",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "linkedin_external",
    "files_verified": 0,
-   "files_total": 4,
+   "files_total": 2,
    "required_missing": 1,
-   "needs_approval": 1,
-   "avisos": 9,
+   "needs_approval": 2,
+   "avisos": 7,
    "verify_ok": false
   },
   {
@@ -2747,10 +2742,10 @@
    "url": "https://www.linkedin.com/jobs/view/4470690631/",
    "lang": "EN",
    "started": "2026-12-21T18:00:50",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-21T18:03:18",
+   "dur_min": 2.5,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "sin_formulario",
