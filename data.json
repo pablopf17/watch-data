@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-21T16:43:17",
+ "generated": "2026-12-21T16:49:19",
  "kpis": {
   "runs": 222,
-  "done": 211,
+  "done": 212,
   "ok": 92,
-  "ok_pct": 43.6,
+  "ok_pct": 43.4,
   "applied": 67,
-  "blocked": 97,
+  "blocked": 98,
   "manual": 30,
   "manual_pct": 14.2,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
-  "p90_min": 19.4,
+  "p90_min": 19.3,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
   "last_24h": 7,
@@ -24,13 +24,13 @@
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 196,
+   "n_pairs": 197,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.41,
-   "tokens_per_cand_m": 0.57
+   "mean_h5": 3.4,
+   "tokens_per_cand_m": 0.56
   }
  },
  "per_day": [
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 56
+   "n": 57
   },
   {
    "reason": "login / cuenta",
@@ -179,18 +179,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 11339,
-      "company": "RemoExperts",
-      "title": "AI Generalist",
-      "url": "https://www.linkedin.com/jobs/view/4470690631/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-21T16:41:25"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -1684,8 +1674,17 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 86,
+    "count": 87,
     "cards": [
+     {
+      "row": 11339,
+      "company": "RemoExperts",
+      "title": "AI Generalist",
+      "url": "https://www.linkedin.com/jobs/view/4470690631/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-21T16:41:25"
+     },
      {
       "row": 10775,
       "company": "EFG International",
@@ -2672,23 +2671,23 @@
    "url": "https://www.linkedin.com/jobs/view/4470690631/",
    "lang": "EN",
    "started": "2026-12-21T16:41:25",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-21T16:43:50",
+   "dur_min": 2.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "sin_formulario: 'I'M INTERESTED' lleva a la lista general de oportunidades; no aparece un formulario de candidatura para AI Generalist Lausanne. Ademas el portal exige verificacion de identidad (Persona), un formulario fiscal y una extension de cumplimiento.",
+   "blocked": "sin_formulario",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
    "apply_path": "directo",
-   "files_verified": 2,
-   "files_total": 4,
-   "required_missing": 4,
-   "needs_approval": 5,
-   "avisos": 11,
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 3,
+   "avisos": 5,
    "verify_ok": false
   },
   {
