@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:09:20",
+ "generated": "2026-12-21T18:15:17",
  "kpis": {
   "runs": 225,
   "done": 215,
@@ -10,7 +10,7 @@
   "manual": 30,
   "manual_pct": 14.0,
   "median_min": 4.4,
-  "median_min_ok": 5.8,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.3,
   "p90_min": 19.3,
   "per_hour": 5.08,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 203,
+   "n_pairs": 204,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.33,
+   "mean_h5": 3.32,
    "tokens_per_cand_m": 0.55
   }
  },
@@ -188,7 +188,7 @@
       "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-21T18:09:20"
+      "ts": "2026-12-21T18:15:17"
      }
     ],
     "more": 0
@@ -204,7 +204,7 @@
       "title": "Business Control & Risk Manager - Global Trading",
       "url": "https://www.linkedin.com/jobs/view/4498561982/",
       "score": "",
-      "note": "7 avisos",
+      "note": "5 avisos",
       "ts": "2026-12-21T18:03:35",
       "cv_pdf": "https://drive.google.com/file/d/1EAVIbHihTHY2DBBsQ34c5Ob3nrFjHsne/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1jpLdlm9j9i-GG6X0_XcoHhuQP-HRu7ck/view?usp=drivesdk"
@@ -2715,8 +2715,8 @@
    "url": "https://www.linkedin.com/jobs/view/4498561982/",
    "lang": "en",
    "started": "2026-12-21T18:03:35",
-   "finished": "2026-12-21T18:07:56",
-   "dur_min": 4.3,
+   "finished": "2026-12-21T18:09:44",
+   "dur_min": 6.2,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "IN PROGRESS",
@@ -2730,8 +2730,8 @@
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 7,
+   "needs_approval": 1,
+   "avisos": 5,
    "verify_ok": false
   },
   {
