@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T17:33:19",
+ "generated": "2026-12-21T17:39:16",
  "kpis": {
   "runs": 224,
-  "done": 213,
+  "done": 214,
   "ok": 93,
-  "ok_pct": 43.7,
+  "ok_pct": 43.5,
   "applied": 68,
-  "blocked": 98,
+  "blocked": 99,
   "manual": 30,
-  "manual_pct": 14.1,
+  "manual_pct": 14.0,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.3,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 199,
+   "n_pairs": 200,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.37,
+   "mean_h5": 3.35,
    "tokens_per_cand_m": 0.56
   }
  },
@@ -130,7 +130,7 @@
    "runs": 7,
    "ok": 2,
    "applied": 2,
-   "blocked": 4
+   "blocked": 5
   }
  ],
  "blockers": [
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 14
+   "n": 15
   },
   {
    "reason": "captcha",
@@ -179,18 +179,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 11341,
-      "company": "RemoExperts",
-      "title": "AI Generalist",
-      "url": "https://www.linkedin.com/jobs/view/4498561982/",
-      "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-21T17:31:34"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -198,6 +188,15 @@
     "label": "🟠 Revisión · necesitan a Pablo",
     "count": 8,
     "cards": [
+     {
+      "row": 11341,
+      "company": "RemoExperts",
+      "title": "AI Generalist",
+      "url": "https://www.linkedin.com/jobs/view/4498561982/",
+      "score": "",
+      "note": "oferta_no_coincide",
+      "ts": "2026-12-21T17:31:34"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -208,17 +207,6 @@
       "ts": "2026-12-21T12:21:30",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     },
-     {
-      "row": 11218,
-      "company": "Michael Page Switzerland",
-      "title": "Compliance & administrative officer",
-      "url": "https://www.jobup.ch/fr/emplois/detail/ccd8f6e4-7cb1-460a-bd20-453690b34242",
-      "score": "",
-      "note": "login",
-      "ts": "2026-12-21T07:00:21",
-      "cv_pdf": "https://drive.google.com/file/d/1q4iei2HfwRMvHA-9D1MV-gl3MLAjOqiV/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1QH9w97qHT_qA_jS9XvqMlp_J5WHo2K7U/view?usp=drivesdk"
      },
      {
       "row": 8142,
@@ -1693,7 +1681,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 87,
+    "count": 88,
     "cards": [
      {
       "row": 11339,
@@ -1714,6 +1702,17 @@
       "ts": "2026-12-21T13:41:34",
       "cv_pdf": "https://drive.google.com/file/d/1LvvjkXYrVytrH6hpMy3CtYerzfUjiiVN/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/190zsAWSqx_edEAbNFM-pHVMOnHsKdfjk/view?usp=drivesdk"
+     },
+     {
+      "row": 11218,
+      "company": "Michael Page Switzerland",
+      "title": "Compliance & administrative officer",
+      "url": "https://www.jobup.ch/fr/emplois/detail/ccd8f6e4-7cb1-460a-bd20-453690b34242",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-12-21T07:00:21",
+      "cv_pdf": "https://drive.google.com/file/d/1q4iei2HfwRMvHA-9D1MV-gl3MLAjOqiV/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1QH9w97qHT_qA_jS9XvqMlp_J5WHo2K7U/view?usp=drivesdk"
      },
      {
       "row": 9987,
@@ -2690,24 +2689,24 @@
    "url": "https://www.linkedin.com/jobs/view/4498561982/",
    "lang": "EN",
    "started": "2026-12-21T17:31:34",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-21T17:34:35",
+   "dur_min": 3.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "oferta_no_coincide",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "linkedin_external",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
   },
   {
    "row": 11340,
