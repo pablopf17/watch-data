@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:37:18",
+ "generated": "2026-12-21T16:43:17",
  "kpis": {
   "runs": 222,
   "done": 211,
@@ -25,7 +25,7 @@
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
    "n_pairs": 196,
-   "cross": 0,
+   "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
@@ -130,7 +130,7 @@
    "runs": 5,
    "ok": 1,
    "applied": 1,
-   "blocked": 3
+   "blocked": 4
   }
  ],
  "blockers": [
@@ -188,7 +188,7 @@
       "url": "https://www.linkedin.com/jobs/view/4470690631/",
       "score": "",
       "note": "running · sin cerrar",
-      "ts": "2026-12-21T16:31:41"
+      "ts": "2026-12-21T16:41:25"
      }
     ],
     "more": 0
@@ -2534,7 +2534,7 @@
     "row": 11339,
     "company": "RemoExperts",
     "title": "AI Generalist",
-    "started": "2026-12-21T16:31:41",
+    "started": "2026-12-21T16:41:25",
     "applied": false
    },
    "limit": {
@@ -2671,25 +2671,25 @@
    "title": "AI Generalist",
    "url": "https://www.linkedin.com/jobs/view/4470690631/",
    "lang": "EN",
-   "started": "2026-12-21T16:31:41",
+   "started": "2026-12-21T16:41:25",
    "finished": null,
    "dur_min": null,
    "phase": "running",
    "status": "",
-   "status_at_start": "TAILORED",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "",
+   "blocked": "sin_formulario: 'I'M INTERESTED' lleva a la lista general de oportunidades; no aparece un formulario de candidatura para AI Generalist Lausanne. Ademas el portal exige verificacion de identidad (Persona), un formulario fiscal y una extension de cumplimiento.",
    "manual": false,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "apply_path": "directo",
+   "files_verified": 2,
+   "files_total": 4,
+   "required_missing": 4,
+   "needs_approval": 5,
+   "avisos": 11,
+   "verify_ok": false
   },
   {
    "row": 10775,
