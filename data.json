@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:32:14",
+ "generated": "2026-12-21T05:58:57",
  "kpis": {
   "runs": 219,
   "done": 209,
@@ -2508,7 +2508,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 186,
-   "runs_today": 10,
+   "runs_today": 0,
    "last": {
     "row": 10775,
     "company": "EFG International",
