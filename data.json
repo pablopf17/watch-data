@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-21T17:27:16",
+ "generated": "2026-12-21T17:33:19",
  "kpis": {
-  "runs": 223,
-  "done": 212,
-  "ok": 92,
-  "ok_pct": 43.4,
-  "applied": 67,
+  "runs": 224,
+  "done": 213,
+  "ok": 93,
+  "ok_pct": 43.7,
+  "applied": 68,
   "blocked": 98,
   "manual": 30,
-  "manual_pct": 14.2,
+  "manual_pct": 14.1,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
-  "median_min_applied": 7.6,
+  "median_min_ok": 5.8,
+  "median_min_applied": 7.3,
   "p90_min": 19.3,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
-  "last_24h": 8,
+  "last_24h": 9,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 3.0,
    "d7": 26.0,
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 198,
+   "stale": false,
+   "n_pairs": 199,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.38,
+   "mean_h5": 3.37,
    "tokens_per_cand_m": 0.56
   }
  },
@@ -127,9 +127,9 @@
   },
   {
    "d": "2026-12-21",
-   "runs": 6,
-   "ok": 1,
-   "applied": 1,
+   "runs": 7,
+   "ok": 2,
+   "applied": 2,
    "blocked": 4
   }
  ],
@@ -182,13 +182,13 @@
     "count": 1,
     "cards": [
      {
-      "row": 11340,
-      "company": "Nicoll Curtin",
-      "title": "Risk Manager",
-      "url": "https://www.linkedin.com/jobs/view/4503477769/",
+      "row": 11341,
+      "company": "RemoExperts",
+      "title": "AI Generalist",
+      "url": "https://www.linkedin.com/jobs/view/4498561982/",
       "score": "",
       "note": "starting · sin cerrar",
-      "ts": "2026-12-21T17:27:01"
+      "ts": "2026-12-21T17:31:34"
      }
     ],
     "more": 0
@@ -292,8 +292,17 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 126,
+    "count": 127,
     "cards": [
+     {
+      "row": 11340,
+      "company": "Nicoll Curtin",
+      "title": "Risk Manager",
+      "url": "https://www.linkedin.com/jobs/view/4503477769/",
+      "score": "",
+      "note": "enviada · pasada paró en 4 avisos",
+      "ts": "2026-12-21T17:27:01"
+     },
      {
       "row": 11329,
       "company": "World Economic Forum Geneva",
@@ -2529,7 +2538,7 @@
     "more": 0
    }
   ],
-  "total": 223
+  "total": 224
  },
  "engines": [
   {
@@ -2537,13 +2546,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 190,
-   "runs_today": 6,
+   "runs": 191,
+   "runs_today": 7,
    "last": {
-    "row": 11340,
-    "company": "Nicoll Curtin",
-    "title": "Risk Manager",
-    "started": "2026-12-21T17:27:01",
+    "row": 11341,
+    "company": "RemoExperts",
+    "title": "AI Generalist",
+    "started": "2026-12-21T17:31:34",
     "applied": false
    },
    "limit": {
@@ -2674,13 +2683,13 @@
  },
  "runs": [
   {
-   "row": 11340,
-   "folder": "11340_nicoll-curtin-risk-manager",
-   "company": "Nicoll Curtin",
-   "title": "Risk Manager",
-   "url": "https://www.linkedin.com/jobs/view/4503477769/",
+   "row": 11341,
+   "folder": "11341_remoexperts-ai-generalist",
+   "company": "RemoExperts",
+   "title": "AI Generalist",
+   "url": "https://www.linkedin.com/jobs/view/4498561982/",
    "lang": "EN",
-   "started": "2026-12-21T17:27:01",
+   "started": "2026-12-21T17:31:34",
    "finished": null,
    "dur_min": null,
    "phase": "starting",
@@ -2691,13 +2700,40 @@
    "manual": false,
    "ok": false,
    "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11340,
+   "folder": "11340_nicoll-curtin-risk-manager",
+   "company": "Nicoll Curtin",
+   "title": "Risk Manager",
+   "url": "https://www.linkedin.com/jobs/view/4503477769/",
+   "lang": "EN",
+   "started": "2026-12-21T17:27:01",
+   "finished": "2026-12-21T17:32:02",
+   "dur_min": 5.0,
+   "phase": "done",
+   "status": "APPLIED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": true,
+   "applied": true,
    "form_reached": true,
    "apply_path": "linkedin_easy_apply",
    "files_verified": 0,
-   "files_total": 4,
-   "required_missing": 3,
+   "files_total": 2,
+   "required_missing": 1,
    "needs_approval": 1,
-   "avisos": 6,
+   "avisos": 4,
    "verify_ok": false
   },
   {
