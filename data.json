@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-21T20:09:18",
+ "generated": "2026-12-21T20:15:17",
  "kpis": {
   "runs": 226,
-  "done": 215,
-  "ok": 94,
-  "ok_pct": 43.7,
+  "done": 216,
+  "ok": 95,
+  "ok_pct": 44.0,
   "applied": 72,
   "blocked": 99,
   "manual": 30,
-  "manual_pct": 14.0,
+  "manual_pct": 13.9,
   "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 7.0,
@@ -24,10 +24,10 @@
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 210,
+   "n_pairs": 211,
    "cross": 1,
    "median_h5": 2.0,
-   "p90_h5": 10.0,
+   "p90_h5": 9.0,
    "max_h5": 29.0,
    "mean_h5": 3.24,
    "tokens_per_cand_m": 0.54
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-21",
    "runs": 9,
-   "ok": 3,
+   "ok": 4,
    "applied": 6,
    "blocked": 5
   }
@@ -167,7 +167,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 7,
     "cards": [
      {
       "row": 10451,
@@ -175,19 +182,11 @@
       "title": "Manager Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "12 avisos",
       "ts": "2026-12-21T20:00:55",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 6,
-    "cards": [
+     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2692,24 +2691,24 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
    "lang": "en",
    "started": "2026-12-21T20:00:55",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-21T20:10:16",
+   "dur_min": 9.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
-   "apply_path": "intermedio",
-   "files_verified": 0,
+   "apply_path": "directo",
+   "files_verified": 2,
    "files_total": 2,
-   "required_missing": 2,
+   "required_missing": 1,
    "needs_approval": 1,
-   "avisos": 8,
-   "verify_ok": false
+   "avisos": 12,
+   "verify_ok": true
   },
   {
    "row": 11342,
