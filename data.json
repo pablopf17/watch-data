@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:33:19",
+ "generated": "2026-12-21T19:39:17",
  "kpis": {
   "runs": 226,
   "done": 216,
@@ -19,17 +19,17 @@
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 10.0,
+   "h5": 11.0,
    "d7": 27.0,
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 208,
+   "n_pairs": 209,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.26,
+   "mean_h5": 3.25,
    "tokens_per_cand_m": 0.54
   }
  },
@@ -182,8 +182,8 @@
       "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
       "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
       "score": "",
-      "note": "declaracion",
-      "ts": "2026-12-21T19:23:35",
+      "note": "bloqueo_herramienta",
+      "ts": "2026-12-21T19:34:32",
       "cv_pdf": "https://drive.google.com/file/d/1uhZ6b56usnEreisdYoEfGUDJuIEkPCfM/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1HS6gbuK_4-PbP6-1GcyjxwhZiJzbnHnS/view?usp=drivesdk"
      },
@@ -2554,7 +2554,7 @@
     "row": 11342,
     "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
     "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
-    "started": "2026-12-21T19:23:35",
+    "started": "2026-12-21T19:34:32",
     "applied": false
    },
    "limit": {
@@ -2626,6 +2626,17 @@
   "next": [],
   "last": [
    {
+    "ts": "2026-12-21T19:38:08+01:00",
+    "row": 11342,
+    "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+    "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+    "score": 10,
+    "domain": "jobagent.ch",
+    "state": "blocked",
+    "note": "bloqueo_herramienta",
+    "dur_s": 230
+   },
+   {
     "ts": "2026-12-21T19:25:51+01:00",
     "row": 11342,
     "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
@@ -2668,17 +2679,6 @@
     "state": "timeout",
     "note": "sin cerrar en 900s",
     "dur_s": null
-   },
-   {
-    "ts": "2026-12-21T17:15:20+01:00",
-    "row": 10777,
-    "company": "SpeciTec SA",
-    "title": "IT Consultant - Data Integration and Regulatory Reporting",
-    "score": 6,
-    "domain": "jobsswitzerland.ch",
-    "state": "timeout",
-    "note": "sin cerrar en 900s",
-    "dur_s": null
    }
   ]
  },
@@ -2690,14 +2690,14 @@
    "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
    "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
    "lang": "de",
-   "started": "2026-12-21T19:23:35",
-   "finished": "2026-12-21T19:27:21",
-   "dur_min": 3.8,
+   "started": "2026-12-21T19:34:32",
+   "finished": "2026-12-21T19:38:07",
+   "dur_min": 3.6,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "IN PROGRESS",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "declaracion",
+   "blocked": "bloqueo_herramienta",
    "manual": false,
    "ok": false,
    "applied": false,
@@ -2706,7 +2706,7 @@
    "files_verified": 2,
    "files_total": 4,
    "required_missing": 4,
-   "needs_approval": 4,
+   "needs_approval": 3,
    "avisos": 10,
    "verify_ok": false
   },
