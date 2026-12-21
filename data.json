@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-21T17:01:16",
+ "generated": "2026-12-21T17:07:45",
  "kpis": {
-  "runs": 222,
-  "done": 212,
-  "ok": 92,
-  "ok_pct": 43.4,
+  "runs": 223,
+  "done": 213,
+  "ok": 93,
+  "ok_pct": 43.7,
   "applied": 67,
   "blocked": 98,
   "manual": 30,
-  "manual_pct": 14.2,
+  "manual_pct": 14.1,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
+  "median_min_ok": 5.8,
   "median_min_applied": 7.6,
   "p90_min": 19.3,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
-  "last_24h": 7,
+  "last_24h": 8,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 197,
+   "n_pairs": 198,
    "cross": 1,
    "median_h5": 2.0,
    "p90_h5": 10.0,
    "max_h5": 29.0,
-   "mean_h5": 3.4,
+   "mean_h5": 3.38,
    "tokens_per_cand_m": 0.56
   }
  },
@@ -127,8 +127,8 @@
   },
   {
    "d": "2026-12-21",
-   "runs": 5,
-   "ok": 1,
+   "runs": 6,
+   "ok": 2,
    "applied": 1,
    "blocked": 4
   }
@@ -188,7 +188,7 @@
       "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-21T17:01:16"
+      "ts": "2026-12-21T17:07:45"
      }
     ],
     "more": 0
@@ -196,8 +196,17 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 9,
     "cards": [
+     {
+      "row": 11340,
+      "company": "Nicoll Curtin",
+      "title": "Risk Manager",
+      "url": "https://www.linkedin.com/jobs/view/4503477769/",
+      "score": "",
+      "note": "6 avisos",
+      "ts": "2026-12-21T17:02:14"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2529,7 +2538,7 @@
     "more": 0
    }
   ],
-  "total": 222
+  "total": 223
  },
  "engines": [
   {
@@ -2537,13 +2546,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 189,
-   "runs_today": 5,
+   "runs": 190,
+   "runs_today": 6,
    "last": {
-    "row": 11339,
-    "company": "RemoExperts",
-    "title": "AI Generalist",
-    "started": "2026-12-21T16:41:25",
+    "row": 11340,
+    "company": "Nicoll Curtin",
+    "title": "Risk Manager",
+    "started": "2026-12-21T17:02:14",
     "applied": false
    },
    "limit": {
@@ -2685,6 +2694,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11340,
+   "folder": "11340_nicoll-curtin-risk-manager",
+   "company": "Nicoll Curtin",
+   "title": "Risk Manager",
+   "url": "https://www.linkedin.com/jobs/view/4503477769/",
+   "lang": "EN",
+   "started": "2026-12-21T17:02:14",
+   "finished": "2026-12-21T17:04:13",
+   "dur_min": 2.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": true,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "linkedin_easy_apply",
+   "files_verified": 0,
+   "files_total": 4,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
+  },
   {
    "row": 11339,
    "folder": "11339_remoexperts-ai-generalist",
