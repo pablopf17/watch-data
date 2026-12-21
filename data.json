@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:00:12",
+ "generated": "2026-12-21T10:06:08",
  "kpis": {
   "runs": 220,
   "done": 210,
@@ -15,7 +15,7 @@
   "p90_min": 19.1,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
-  "last_24h": 11,
+  "last_24h": 10,
   "retries": 1,
   "queue_pending": 0,
   "claude_usage": {
@@ -23,7 +23,7 @@
    "d7": 24.0,
    "h5_reset": "2026-12-21T10:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 192,
    "cross": 0,
    "median_h5": 2.0,
@@ -188,7 +188,7 @@
       "url": "https://jobsswitzerland.ch/en/jobs/285b20ea-29d3-48bf-abf0-565fc75a2e75",
       "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-21T10:00:12"
+      "ts": "2026-12-21T10:06:08"
      }
     ],
     "more": 0
