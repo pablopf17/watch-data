@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-21T18:21:18",
+ "generated": "2026-12-21T18:33:17",
  "kpis": {
   "runs": 225,
   "done": 215,
   "ok": 94,
   "ok_pct": 43.7,
-  "applied": 68,
+  "applied": 69,
   "blocked": 99,
   "manual": 30,
   "manual_pct": 14.0,
   "median_min": 4.4,
   "median_min_ok": 5.9,
-  "median_min_applied": 7.3,
-  "p90_min": 19.3,
+  "median_min_applied": 7.6,
+  "p90_min": 19.5,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
   "last_24h": 10,
@@ -129,7 +129,7 @@
    "d": "2026-12-21",
    "runs": 8,
    "ok": 3,
-   "applied": 2,
+   "applied": 3,
    "blocked": 5
   }
  ],
@@ -186,19 +186,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 7,
     "cards": [
-     {
-      "row": 11341,
-      "company": "Swissquote",
-      "title": "Business Control & Risk Manager - Global Trading",
-      "url": "https://www.linkedin.com/jobs/view/4498561982/",
-      "score": "",
-      "note": "5 avisos",
-      "ts": "2026-12-21T18:03:35",
-      "cv_pdf": "https://drive.google.com/file/d/1EAVIbHihTHY2DBBsQ34c5Ob3nrFjHsne/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1jpLdlm9j9i-GG6X0_XcoHhuQP-HRu7ck/view?usp=drivesdk"
-     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -282,8 +271,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 127,
+    "count": 128,
     "cards": [
+     {
+      "row": 11341,
+      "company": "Swissquote",
+      "title": "Business Control & Risk Manager - Global Trading",
+      "url": "https://www.linkedin.com/jobs/view/4498561982/",
+      "score": "",
+      "note": "con respuesta · pasada paró en 5 avisos",
+      "ts": "2026-12-21T18:03:35",
+      "cv_pdf": "https://drive.google.com/file/d/1EAVIbHihTHY2DBBsQ34c5Ob3nrFjHsne/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1jpLdlm9j9i-GG6X0_XcoHhuQP-HRu7ck/view?usp=drivesdk"
+     },
      {
       "row": 11340,
       "company": "Nicoll Curtin",
@@ -2747,16 +2747,16 @@
    "url": "https://www.linkedin.com/jobs/view/4498561982/",
    "lang": "EN",
    "started": "2026-12-21T17:31:34",
-   "finished": "2026-12-21T17:34:35",
-   "dur_min": 3.0,
+   "finished": "2026-12-21T18:28:21",
+   "dur_min": 56.8,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "oferta_no_coincide",
    "manual": false,
    "ok": false,
-   "applied": false,
+   "applied": true,
    "form_reached": false,
    "apply_path": "linkedin_external",
    "files_verified": 0,
