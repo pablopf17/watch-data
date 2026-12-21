@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-21T17:39:16",
+ "generated": "2026-12-21T17:51:15",
  "kpis": {
-  "runs": 224,
+  "runs": 225,
   "done": 214,
   "ok": 93,
   "ok_pct": 43.5,
@@ -15,11 +15,11 @@
   "p90_min": 19.3,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
-  "last_24h": 9,
-  "retries": 1,
+  "last_24h": 10,
+  "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 3.0,
+   "h5": 4.0,
    "d7": 26.0,
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-21",
-   "runs": 7,
+   "runs": 8,
    "ok": 2,
    "applied": 2,
    "blocked": 5
@@ -179,8 +179,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11341,
+      "company": "Swissquote",
+      "title": "Business Control & Risk Manager - Global Trading",
+      "url": "https://www.linkedin.com/jobs/view/4498561982/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T17:45:38"
+     }
+    ],
     "more": 0
    },
    {
@@ -2537,7 +2547,7 @@
     "more": 0
    }
   ],
-  "total": 224
+  "total": 225
  },
  "engines": [
   {
@@ -2545,13 +2555,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 191,
-   "runs_today": 7,
+   "runs": 192,
+   "runs_today": 8,
    "last": {
     "row": 11341,
-    "company": "RemoExperts",
-    "title": "AI Generalist",
-    "started": "2026-12-21T17:31:34",
+    "company": "Swissquote",
+    "title": "Business Control & Risk Manager - Global Trading",
+    "started": "2026-12-21T17:45:38",
     "applied": false
    },
    "limit": {
@@ -2681,6 +2691,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11341,
+   "folder": "11341_swissquote-business-control-risk-manager",
+   "company": "Swissquote",
+   "title": "Business Control & Risk Manager - Global Trading",
+   "url": "https://www.linkedin.com/jobs/view/4498561982/",
+   "lang": "en",
+   "started": "2026-12-21T17:45:38",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 11341,
    "folder": "11341_remoexperts-ai-generalist",
