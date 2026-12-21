@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-21T18:33:17",
+ "generated": "2026-12-21T19:03:19",
  "kpis": {
-  "runs": 225,
-  "done": 215,
-  "ok": 94,
-  "ok_pct": 43.7,
+  "runs": 226,
+  "done": 214,
+  "ok": 93,
+  "ok_pct": 43.5,
   "applied": 69,
   "blocked": 99,
   "manual": 30,
   "manual_pct": 14.0,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
+  "median_min_ok": 5.8,
   "median_min_applied": 7.6,
   "p90_min": 19.5,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
-  "last_24h": 10,
+  "last_24h": 11,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 7.0,
+   "h5": 8.0,
    "d7": 26.0,
    "h5_reset": "2026-12-21T20:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
@@ -127,10 +127,10 @@
   },
   {
    "d": "2026-12-21",
-   "runs": 8,
-   "ok": 3,
+   "runs": 9,
+   "ok": 2,
    "applied": 3,
-   "blocked": 5
+   "blocked": 6
   }
  ],
  "blockers": [
@@ -160,16 +160,43 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "running",
+    "label": "🛠️ En curso / sin cerrar",
+    "count": 3,
     "cards": [
      {
       "row": 11342,
       "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
       "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
       "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-21",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-21T19:03:19"
+     },
+     {
+      "row": 10451,
+      "company": "EY Suisse",
+      "title": "Manager Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T19:01:02",
+      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
+     },
+     {
+      "row": 11342,
+      "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+      "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+      "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-21T19:00:48",
       "cv_pdf": "https://drive.google.com/file/d/1uhZ6b56usnEreisdYoEfGUDJuIEkPCfM/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1HS6gbuK_4-PbP6-1GcyjxwhZiJzbnHnS/view?usp=drivesdk"
      }
@@ -177,28 +204,10 @@
     "more": 0
    },
    {
-    "key": "running",
-    "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 7,
+    "count": 6,
     "cards": [
-     {
-      "row": 10451,
-      "company": "EY Suisse",
-      "title": "Manager Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-      "score": "",
-      "note": "11 avisos",
-      "ts": "2026-12-21T12:21:30",
-      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2549,13 +2558,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 192,
-   "runs_today": 8,
+   "runs": 193,
+   "runs_today": 9,
    "last": {
-    "row": 11341,
-    "company": "Swissquote",
-    "title": "Business Control & Risk Manager - Global Trading",
-    "started": "2026-12-21T18:03:35",
+    "row": 10451,
+    "company": "EY Suisse",
+    "title": "Manager Asset Management Audit",
+    "started": "2026-12-21T19:01:02",
     "applied": false
    },
    "limit": {
@@ -2606,7 +2615,20 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11342,
+   "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+   "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+   "score": 10,
+   "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-21T19:00:23+01:00",
+   "pid": 22496,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2615,8 +2637,7 @@
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0,
-   "timeout": 1
+   "login_blocked": 0
   },
   "config": {
    "max": 2,
@@ -2685,6 +2706,60 @@
   ]
  },
  "runs": [
+  {
+   "row": 10451,
+   "folder": "10451_ey-suisse-manager-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Manager Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+   "lang": "en",
+   "started": "2026-12-21T19:01:02",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 2,
+   "needs_approval": 1,
+   "avisos": 11,
+   "verify_ok": false
+  },
+  {
+   "row": 11342,
+   "folder": "11342_allianz-suisse-versicherungs-gesellschaf",
+   "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
+   "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
+   "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
+   "lang": "de",
+   "started": "2026-12-21T19:00:48",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 2,
+   "avisos": 6,
+   "verify_ok": null
+  },
   {
    "row": 11341,
    "folder": "11341_swissquote-business-control-risk-manager",
@@ -2846,33 +2921,6 @@
    "needs_approval": 2,
    "avisos": 9,
    "verify_ok": true
-  },
-  {
-   "row": 10451,
-   "folder": "10451_ey-suisse-manager-asset-management-audit",
-   "company": "EY Suisse",
-   "title": "Manager Asset Management Audit",
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-   "lang": "en",
-   "started": "2026-12-21T12:21:30",
-   "finished": "2026-12-21T12:27:49",
-   "dur_min": 6.3,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": true,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "intermedio",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 2,
-   "needs_approval": 1,
-   "avisos": 11,
-   "verify_ok": false
   },
   {
    "row": 11218,
