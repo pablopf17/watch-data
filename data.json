@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-22T15:34:25",
+ "generated": "2026-12-22T15:40:27",
  "kpis": {
   "runs": 229,
-  "done": 218,
+  "done": 219,
   "ok": 96,
-  "ok_pct": 44.0,
+  "ok_pct": 43.8,
   "applied": 73,
-  "blocked": 100,
+  "blocked": 101,
   "manual": 30,
-  "manual_pct": 13.8,
+  "manual_pct": 13.7,
   "median_min": 4.5,
   "median_min_ok": 5.9,
   "median_min_applied": 7.3,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-22T16:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 222,
+   "n_pairs": 223,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 3.1,
+   "mean_h5": 3.09,
    "tokens_per_cand_m": 0.51
   }
  },
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 58
+   "n": 59
   },
   {
    "reason": "login / cuenta",
@@ -300,29 +300,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
-    "cards": [
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": 9,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-22T15:34:25"
-     },
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-22T15:31:30",
-      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -1860,8 +1839,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 88,
+    "count": 89,
     "cards": [
+     {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-22T15:31:30",
+      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
+     },
      {
       "row": 11407,
       "company": "Deloitte AG",
@@ -2781,26 +2771,13 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11395,
-   "company": "Banque Pictet & Cie SA",
-   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-   "score": 9,
-   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-   "domain": "jobscout24.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-22T15:30:24+01:00",
-   "pid": 34176,
-   "lane": 0
-  },
+  "running": null,
   "pending": 12,
   "counters": {
    "pending": 12,
    "sent": 0,
    "review": 0,
-   "blocked": 0,
+   "blocked": 1,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2856,6 +2833,17 @@
   ],
   "last": [
    {
+    "ts": "2026-12-22T15:34:48+01:00",
+    "row": 11395,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+    "score": 9,
+    "domain": "jobscout24.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 264
+   },
+   {
     "ts": "2026-12-22T14:47:53+01:00",
     "row": 11395,
     "company": "Banque Pictet & Cie SA",
@@ -2898,17 +2886,6 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 177
-   },
-   {
-    "ts": "2026-12-22T11:48:27+01:00",
-    "row": 11407,
-    "company": "Deloitte AG",
-    "title": "Senior Consultant – Risk and Controls Transformations",
-    "score": 10,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 192
    }
   ]
  },
@@ -2921,10 +2898,10 @@
    "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
    "lang": "en",
    "started": "2026-12-22T15:31:30",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-22T15:34:46",
+   "dur_min": 3.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "sin_formulario",
@@ -2937,7 +2914,7 @@
    "files_total": 2,
    "required_missing": 3,
    "needs_approval": 0,
-   "avisos": 1,
+   "avisos": 2,
    "verify_ok": false
   },
   {
