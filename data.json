@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:16:21",
+ "generated": "2026-12-22T10:58:21",
  "kpis": {
   "runs": 227,
   "done": 217,
@@ -160,8 +160,119 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 0,
-    "cards": [],
+    "count": 10,
+    "cards": [
+     {
+      "row": 11408,
+      "company": "Kantonale Verwaltung Zürich",
+      "title": "Business Analyst/in Fachgebiet Steuern",
+      "url": "https://www.jobs.ch/en/vacancies/detail/098f9167-a119-4a4e-aa36-7d0820dc0f40/",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/128L5sun5nbUHTfct6_RjPBQDQ0sMoTdD/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1Oh1Pj2Zrtnh3CMxEyq-J3Qii357OpypF/view?usp=drivesdk"
+     },
+     {
+      "row": 11407,
+      "company": "Deloitte AG",
+      "title": "Senior Consultant – Risk and Controls Transformations",
+      "url": "https://www.jobs.ch/en/vacancies/detail/b599930f-2349-4fec-a642-1bb36de84983/",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1OxnHTIzPj4lyRhsAayhFWZcvRFMqhavG/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1rkgrCjt-pW7jANePlQwgmspXyBG4qvza/view?usp=drivesdk"
+     },
+     {
+      "row": 11405,
+      "company": "Raiffeisenbank Züri-Unterland",
+      "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1tCJe02MrUoSxdSm_6hLvi9zU7mYQkr9s/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1RxaTHUE_CbK9VJ76ZhTYUaBXZ8lHO7_g/view?usp=drivesdk"
+     },
+     {
+      "row": 11402,
+      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1Qw3jj3oYofLjX-71XZkN0hKNK95zjaeq/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1v4IXEhFbv7_fHsISLSpMoSnoqv-AWaQg/view?usp=drivesdk"
+     },
+     {
+      "row": 11401,
+      "company": "SpeciTec SA",
+      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
+     },
+     {
+      "row": 11400,
+      "company": "Accès Personnel SA",
+      "title": "Data Analyst (H/F)",
+      "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1abnO3HCI0KYYBt0YhqyBDvFeZhgopE_8/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1ZVbKJ_GJlDZRRzKVj2cc9sB2OVuNlsfo/view?usp=drivesdk"
+     },
+     {
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+      "score": "9",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
+     },
+     {
+      "row": 11396,
+      "company": "UBS",
+      "title": "Business Aligned Specialist",
+      "url": "https://ch.linkedin.com/jobs/view/business-aligned-specialist-at-ubs-4498731274",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1D_QhZonSfh3Ng9xINCqtTaEQCWcBYmlL/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/17dzwYwvDIADw7mkILmTNuYPGku9tl3L0/view?usp=drivesdk"
+     },
+     {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "9",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
+     },
+     {
+      "row": 11394,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Compliance All-round (18-month contract)",
+      "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/14QuxvI68P739Ru_Fxggj6tLfaf1JXL7l/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/13n0TO_RWzwxf3dOuXTP2Wg3pDGs7u0mX/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2551,7 +2662,7 @@
     "more": 0
    }
   ],
-  "total": 225
+  "total": 235
  },
  "engines": [
   {
