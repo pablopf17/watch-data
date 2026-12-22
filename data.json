@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-22T13:22:22",
+ "generated": "2026-12-22T13:28:21",
  "kpis": {
   "runs": 229,
-  "done": 217,
+  "done": 218,
   "ok": 95,
-  "ok_pct": 43.8,
+  "ok_pct": 43.6,
   "applied": 73,
-  "blocked": 100,
+  "blocked": 101,
   "manual": 30,
   "manual_pct": 13.8,
-  "median_min": 4.5,
+  "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.3,
-  "p90_min": 19.5,
+  "p90_min": 19.4,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
   "last_24h": 11,
   "retries": 2,
   "queue_pending": 12,
   "claude_usage": {
-   "h5": 0.0,
-   "d7": 27.0,
+   "h5": 2.0,
+   "d7": 28.0,
    "h5_reset": "2026-12-22T16:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 218,
+   "n_pairs": 219,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 9.0,
    "max_h5": 29.0,
-   "mean_h5": 3.14,
+   "mean_h5": 3.13,
    "tokens_per_cand_m": 0.52
   }
  },
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 58
+   "n": 59
   },
   {
    "reason": "login / cuenta",
@@ -300,26 +300,15 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 1,
     "cards": [
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-22T13:21:01",
-      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
-     },
      {
       "row": 10451,
       "company": "EY Suisse",
       "title": "Manager Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "starting · sin cerrar",
+      "note": "running · sin cerrar",
       "ts": "2026-12-22T13:20:55",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
@@ -1851,8 +1840,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 88,
+    "count": 89,
     "cards": [
+     {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-22T13:21:01",
+      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
+     },
      {
       "row": 11407,
       "company": "Deloitte AG",
@@ -2899,10 +2899,10 @@
    "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
    "lang": "en",
    "started": "2026-12-22T13:21:01",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-22T13:24:04",
+   "dur_min": 3.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "sin_formulario",
@@ -2910,12 +2910,12 @@
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "agregador",
+   "apply_path": "directo",
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 5,
+   "needs_approval": 0,
+   "avisos": 3,
    "verify_ok": false
   },
   {
@@ -2928,7 +2928,7 @@
    "started": "2026-12-22T13:20:55",
    "finished": null,
    "dur_min": null,
-   "phase": "starting",
+   "phase": "running",
    "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
