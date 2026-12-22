@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-22T07:09:23",
+ "generated": "2026-12-22T07:21:21",
  "kpis": {
   "runs": 227,
-  "done": 217,
-  "ok": 96,
-  "ok_pct": 44.2,
+  "done": 216,
+  "ok": 95,
+  "ok_pct": 44.0,
   "applied": 72,
   "blocked": 99,
   "manual": 30,
-  "manual_pct": 13.8,
+  "manual_pct": 13.9,
   "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 7.0,
@@ -23,7 +23,7 @@
    "d7": 27.0,
    "h5_reset": "2026-12-22T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 212,
    "cross": 1,
    "median_h5": 2.0,
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-22",
    "runs": 1,
-   "ok": 1,
+   "ok": 0,
    "applied": 0,
    "blocked": 0
   }
@@ -167,14 +167,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 1,
     "cards": [
      {
       "row": 11359,
@@ -182,11 +175,19 @@
       "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
       "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
       "score": "",
-      "note": "5 avisos",
-      "ts": "2026-12-22T07:00:43",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-22T07:21:01",
       "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 7,
+    "cards": [
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2565,7 +2566,7 @@
     "row": 11359,
     "company": "Hospice général, institution genevoise d'action sociale",
     "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
-    "started": "2026-12-22T07:00:43",
+    "started": "2026-12-22T07:21:01",
     "applied": false
    },
    "limit": {
@@ -2701,16 +2702,16 @@
    "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
    "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
    "lang": "fr",
-   "started": "2026-12-22T07:00:43",
-   "finished": "2026-12-22T07:05:44",
-   "dur_min": 5.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
+   "started": "2026-12-22T07:21:01",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": true,
+   "ok": false,
    "applied": false,
    "form_reached": true,
    "apply_path": "agregador",
