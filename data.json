@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:46:21",
+ "generated": "2026-12-22T14:04:19",
  "kpis": {
   "runs": 229,
   "done": 219,
@@ -13,8 +13,8 @@
   "median_min_ok": 5.9,
   "median_min_applied": 7.3,
   "p90_min": 19.4,
-  "per_hour": 5.04,
-  "median_gap_min": 11.9,
+  "per_hour": 5.0,
+  "median_gap_min": 12.0,
   "last_24h": 10,
   "retries": 2,
   "queue_pending": 12,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-22T16:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 220,
+   "n_pairs": 221,
    "cross": 1,
    "median_h5": 1.0,
-   "p90_h5": 9.0,
+   "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 3.13,
+   "mean_h5": 3.11,
    "tokens_per_cand_m": 0.52
   }
  },
@@ -1848,7 +1848,7 @@
       "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-22T13:21:01",
+      "ts": "2026-12-22T14:00:40",
       "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
      },
@@ -2720,7 +2720,7 @@
     "row": 11395,
     "company": "Banque Pictet & Cie SA",
     "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-    "started": "2026-12-22T13:21:01",
+    "started": "2026-12-22T14:00:40",
     "applied": false
    },
    "limit": {
@@ -2833,6 +2833,17 @@
   ],
   "last": [
    {
+    "ts": "2026-12-22T14:03:11+01:00",
+    "row": 11395,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+    "score": 9,
+    "domain": "jobscout24.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 168
+   },
+   {
     "ts": "2026-12-22T13:17:52+01:00",
     "row": 11395,
     "company": "Banque Pictet & Cie SA",
@@ -2875,17 +2886,6 @@
     "state": "review",
     "note": "3 avisos",
     "dur_s": 258
-   },
-   {
-    "ts": "2026-12-22T07:50:43+01:00",
-    "row": 11359,
-    "company": "Hospice général, institution genevoise d'action sociale",
-    "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
-    "score": 10,
-    "domain": "jobagent.ch",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": 324
    }
   ]
  },
@@ -2897,9 +2897,9 @@
    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
    "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
    "lang": "en",
-   "started": "2026-12-22T13:21:01",
-   "finished": "2026-12-22T13:24:04",
-   "dur_min": 3.0,
+   "started": "2026-12-22T14:00:40",
+   "finished": "2026-12-22T14:03:10",
+   "dur_min": 2.5,
    "phase": "done",
    "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
@@ -2914,7 +2914,7 @@
    "files_total": 2,
    "required_missing": 3,
    "needs_approval": 0,
-   "avisos": 3,
+   "avisos": 1,
    "verify_ok": false
   },
   {
