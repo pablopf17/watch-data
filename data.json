@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-22T06:45:21",
+ "generated": "2026-12-22T07:03:34",
  "kpis": {
-  "runs": 226,
+  "runs": 227,
   "done": 216,
   "ok": 95,
   "ok_pct": 44.0,
@@ -15,13 +15,13 @@
   "p90_min": 19.5,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
-  "last_24h": 9,
+  "last_24h": 10,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
    "h5": 0.0,
    "d7": 27.0,
-   "h5_reset": null,
+   "h5_reset": "2026-12-22T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
    "n_pairs": 211,
@@ -34,13 +34,6 @@
   }
  },
  "per_day": [
-  {
-   "d": "2026-11-09",
-   "runs": 1,
-   "ok": 0,
-   "applied": 0,
-   "blocked": 0
-  },
   {
    "d": "2026-11-10",
    "runs": 5,
@@ -131,6 +124,13 @@
    "ok": 4,
    "applied": 6,
    "blocked": 5
+  },
+  {
+   "d": "2026-12-22",
+   "runs": 1,
+   "ok": 0,
+   "applied": 0,
+   "blocked": 0
   }
  ],
  "blockers": [
@@ -160,27 +160,36 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "running",
+    "label": "🛠️ En curso / sin cerrar",
+    "count": 2,
     "cards": [
      {
       "row": 11359,
       "company": "Hospice général, institution genevoise d'action sociale",
       "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
       "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-21",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-22T07:03:34"
+     },
+     {
+      "row": 11359,
+      "company": "Hospice général, institution genevoise d'action sociale",
+      "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+      "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-22T07:00:43",
       "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
      }
     ],
-    "more": 0
-   },
-   {
-    "key": "running",
-    "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
     "more": 0
    },
    {
@@ -2560,13 +2569,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 193,
-   "runs_today": 0,
+   "runs": 194,
+   "runs_today": 1,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-21T20:00:55",
+    "row": 11359,
+    "company": "Hospice général, institution genevoise d'action sociale",
+    "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+    "started": "2026-12-22T07:00:43",
     "applied": false
    },
    "limit": {
@@ -2617,15 +2626,28 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11359,
+   "company": "Hospice général, institution genevoise d'action sociale",
+   "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+   "score": 10,
+   "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-22T07:00:26+01:00",
+   "pid": 32772,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
-   "sent": 1,
+   "sent": 0,
    "review": 0,
    "blocked": 0,
    "errors": 0,
-   "skipped": 1,
+   "skipped": 0,
    "login_blocked": 0
   },
   "config": {
@@ -2695,6 +2717,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11359,
+   "folder": "11359_hospice-general-institution-genevoise-d",
+   "company": "Hospice général, institution genevoise d'action sociale",
+   "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+   "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+   "lang": "fr",
+   "started": "2026-12-22T07:00:43",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
