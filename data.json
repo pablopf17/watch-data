@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-22T13:28:21",
+ "generated": "2026-12-22T13:34:20",
  "kpis": {
   "runs": 229,
-  "done": 218,
-  "ok": 95,
-  "ok_pct": 43.6,
+  "done": 219,
+  "ok": 96,
+  "ok_pct": 43.8,
   "applied": 73,
   "blocked": 101,
   "manual": 30,
-  "manual_pct": 13.8,
-  "median_min": 4.4,
-  "median_min_ok": 5.8,
+  "manual_pct": 13.7,
+  "median_min": 4.5,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.3,
   "p90_min": 19.4,
   "per_hour": 5.04,
@@ -19,12 +19,12 @@
   "retries": 2,
   "queue_pending": 12,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 3.0,
    "d7": 28.0,
    "h5_reset": "2026-12-22T16:30:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 219,
+   "n_pairs": 220,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 9.0,
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-22",
    "runs": 4,
-   "ok": 1,
+   "ok": 2,
    "applied": 1,
    "blocked": 2
   }
@@ -300,7 +300,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 7,
     "cards": [
      {
       "row": 10451,
@@ -308,19 +315,11 @@
       "title": "Manager Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "7 avisos",
       "ts": "2026-12-22T13:20:55",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 6,
-    "cards": [
+     },
      {
       "row": 8142,
       "company": "Tudor Watch",
@@ -2926,15 +2925,15 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
    "lang": "en",
    "started": "2026-12-22T13:20:55",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-22T13:29:59",
+   "dur_min": 9.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
@@ -2942,7 +2941,7 @@
    "files_total": 2,
    "required_missing": 1,
    "needs_approval": 1,
-   "avisos": 12,
+   "avisos": 7,
    "verify_ok": true
   },
   {
