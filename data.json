@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-22T07:21:21",
+ "generated": "2026-12-22T07:27:22",
  "kpis": {
   "runs": 227,
-  "done": 216,
-  "ok": 95,
-  "ok_pct": 44.0,
+  "done": 217,
+  "ok": 96,
+  "ok_pct": 44.2,
   "applied": 72,
   "blocked": 99,
   "manual": 30,
-  "manual_pct": 13.9,
+  "manual_pct": 13.8,
   "median_min": 4.5,
   "median_min_ok": 5.8,
   "median_min_applied": 7.0,
@@ -19,18 +19,18 @@
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 1.0,
+   "h5": 2.0,
    "d7": 27.0,
    "h5_reset": "2026-12-22T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 212,
+   "stale": false,
+   "n_pairs": 213,
    "cross": 1,
-   "median_h5": 2.0,
+   "median_h5": 1.0,
    "p90_h5": 9.0,
    "max_h5": 29.0,
-   "mean_h5": 3.23,
-   "tokens_per_cand_m": 0.54
+   "mean_h5": 3.22,
+   "tokens_per_cand_m": 0.53
   }
  },
  "per_day": [
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-22",
    "runs": 1,
-   "ok": 0,
+   "ok": 1,
    "applied": 0,
    "blocked": 0
   }
@@ -167,7 +167,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 8,
     "cards": [
      {
       "row": 11359,
@@ -175,19 +182,11 @@
       "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
       "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
       "score": "",
-      "note": "starting · sin cerrar",
+      "note": "7 avisos",
       "ts": "2026-12-22T07:21:01",
       "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 7,
-    "cards": [
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2703,15 +2702,15 @@
    "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
    "lang": "fr",
    "started": "2026-12-22T07:21:01",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-22T07:26:27",
+   "dur_min": 5.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "agregador",
@@ -2719,7 +2718,7 @@
    "files_total": 2,
    "required_missing": 1,
    "needs_approval": 2,
-   "avisos": 5,
+   "avisos": 7,
    "verify_ok": false
   },
   {
