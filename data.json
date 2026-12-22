@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T11:52:23",
+ "generated": "2026-12-22T12:04:19",
  "kpis": {
   "runs": 228,
   "done": 218,
@@ -19,9 +19,9 @@
   "retries": 2,
   "queue_pending": 9,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 0.0,
    "d7": 27.0,
-   "h5_reset": "2026-12-22T11:00:00+00:00",
+   "h5_reset": null,
    "d7_reset": "2026-12-23T17:00:00+00:00",
    "stale": false,
    "n_pairs": 216,
