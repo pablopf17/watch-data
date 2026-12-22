@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-22T11:10:24",
+ "generated": "2026-12-22T11:46:22",
  "kpis": {
   "runs": 228,
-  "done": 218,
+  "done": 217,
   "ok": 96,
-  "ok_pct": 44.0,
+  "ok_pct": 44.2,
   "applied": 73,
   "blocked": 99,
   "manual": 30,
@@ -12,7 +12,7 @@
   "median_min": 4.5,
   "median_min_ok": 5.9,
   "median_min_applied": 7.3,
-  "p90_min": 19.4,
+  "p90_min": 19.5,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
   "last_24h": 10,
@@ -267,26 +267,36 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 2,
     "cards": [
      {
       "row": 11407,
       "company": "Deloitte AG",
       "title": "Senior Consultant – Risk and Controls Transformations",
       "url": "https://www.jobs.ch/en/vacancies/detail/b599930f-2349-4fec-a642-1bb36de84983/",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-22T11:46:22"
+     },
+     {
+      "row": 11407,
+      "company": "Deloitte AG",
+      "title": "Senior Consultant – Risk and Controls Transformations",
+      "url": "https://www.jobs.ch/en/vacancies/detail/b599930f-2349-4fec-a642-1bb36de84983/",
       "score": "",
-      "note": "3 avisos",
-      "ts": "2026-12-22T11:00:43",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-22T11:45:31",
       "cv_pdf": "https://drive.google.com/file/d/1OxnHTIzPj4lyRhsAayhFWZcvRFMqhavG/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1rkgrCjt-pW7jANePlQwgmspXyBG4qvza/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 7,
+    "cards": [
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2676,7 +2686,7 @@
     "row": 11407,
     "company": "Deloitte AG",
     "title": "Senior Consultant – Risk and Controls Transformations",
-    "started": "2026-12-22T11:00:43",
+    "started": "2026-12-22T11:45:31",
     "applied": false
    },
    "limit": {
@@ -2727,12 +2737,25 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11407,
+   "company": "Deloitte AG",
+   "title": "Senior Consultant – Risk and Controls Transformations",
+   "score": 10,
+   "url": "https://www.jobs.ch/en/vacancies/detail/b599930f-2349-4fec-a642-1bb36de84983/",
+   "domain": "jobs.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-22T11:45:15+01:00",
+   "pid": 32980,
+   "lane": 0
+  },
   "pending": 9,
   "counters": {
    "pending": 9,
    "sent": 0,
-   "review": 1,
+   "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2853,12 +2876,12 @@
    "title": "Senior Consultant – Risk and Controls Transformations",
    "url": "https://www.jobs.ch/en/vacancies/detail/b599930f-2349-4fec-a642-1bb36de84983/",
    "lang": "en",
-   "started": "2026-12-22T11:00:43",
-   "finished": "2026-12-22T11:04:40",
-   "dur_min": 4.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
+   "started": "2026-12-22T11:45:31",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
