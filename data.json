@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:27:22",
+ "generated": "2026-12-22T07:45:23",
  "kpis": {
   "runs": 227,
   "done": 217,
@@ -23,7 +23,7 @@
    "d7": 27.0,
    "h5_reset": "2026-12-22T11:00:00+00:00",
    "d7_reset": "2026-12-23T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 213,
    "cross": 1,
    "median_h5": 1.0,
@@ -167,8 +167,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11359,
+      "company": "Hospice général, institution genevoise d'action sociale",
+      "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+      "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-22T07:45:23"
+     }
+    ],
     "more": 0
    },
    {
@@ -2616,12 +2626,25 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11359,
+   "company": "Hospice général, institution genevoise d'action sociale",
+   "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+   "score": 10,
+   "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-22T07:45:19+01:00",
+   "pid": 19224,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
    "sent": 0,
-   "review": 1,
+   "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
