@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T08:03:21",
+ "generated": "2026-12-22T08:33:20",
  "kpis": {
   "runs": 227,
   "done": 217,
@@ -267,7 +267,7 @@
       "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
       "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
       "score": "",
-      "note": "enviada · pasada paró en 7 avisos",
+      "note": "con respuesta · pasada paró en 7 avisos",
       "ts": "2026-12-22T07:45:36",
       "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
@@ -278,7 +278,7 @@
       "title": "Spezialist:in Geldwäschereiprävention & Compliance Einzelleben 80-100%",
       "url": "https://www.jobagent.ch/job/spezialist-in-geldwa%CC%88schereipra%CC%88vention-compliance-einzelleben-80-100/3258383951",
       "score": "",
-      "note": "enviada · pasada paró en 8 avisos",
+      "note": "con respuesta · pasada paró en 8 avisos",
       "ts": "2026-12-21T19:41:13",
       "cv_pdf": "https://drive.google.com/file/d/1uhZ6b56usnEreisdYoEfGUDJuIEkPCfM/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1HS6gbuK_4-PbP6-1GcyjxwhZiJzbnHnS/view?usp=drivesdk"
@@ -2624,7 +2624,7 @@
    "review": 0,
    "blocked": 0,
    "errors": 0,
-   "skipped": 0,
+   "skipped": 1,
    "login_blocked": 0
   },
   "config": {
