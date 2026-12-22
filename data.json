@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-22T07:51:21",
+ "generated": "2026-12-22T08:03:21",
  "kpis": {
   "runs": 227,
   "done": 217,
   "ok": 96,
   "ok_pct": 44.2,
-  "applied": 72,
+  "applied": 73,
   "blocked": 99,
   "manual": 30,
   "manual_pct": 13.8,
   "median_min": 4.5,
-  "median_min_ok": 5.8,
-  "median_min_applied": 7.0,
+  "median_min_ok": 5.9,
+  "median_min_applied": 7.3,
   "p90_min": 19.5,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
@@ -129,7 +129,7 @@
    "d": "2026-12-22",
    "runs": 1,
    "ok": 1,
-   "applied": 0,
+   "applied": 1,
    "blocked": 0
   }
  ],
@@ -174,19 +174,8 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
+    "count": 7,
     "cards": [
-     {
-      "row": 11359,
-      "company": "Hospice général, institution genevoise d'action sociale",
-      "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
-      "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
-      "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-22T07:45:36",
-      "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
-     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -270,8 +259,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 130,
+    "count": 131,
     "cards": [
+     {
+      "row": 11359,
+      "company": "Hospice général, institution genevoise d'action sociale",
+      "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+      "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+      "score": "",
+      "note": "enviada · pasada paró en 7 avisos",
+      "ts": "2026-12-22T07:45:36",
+      "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
+     },
      {
       "row": 11342,
       "company": "Allianz Suisse Versicherungs-Gesellschaft AG",
@@ -2566,7 +2566,7 @@
     "company": "Hospice général, institution genevoise d'action sociale",
     "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
     "started": "2026-12-22T07:45:36",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2620,8 +2620,8 @@
   "pending": 0,
   "counters": {
    "pending": 0,
-   "sent": 0,
-   "review": 1,
+   "sent": 1,
+   "review": 0,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2643,8 +2643,8 @@
     "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
     "score": 10,
     "domain": "jobagent.ch",
-    "state": "review",
-    "note": "6 avisos",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 324
    },
    {
@@ -2654,8 +2654,8 @@
     "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
     "score": 10,
     "domain": "jobagent.ch",
-    "state": "review",
-    "note": "5 avisos",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 318
    },
    {
@@ -2702,23 +2702,23 @@
    "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
    "lang": "fr",
    "started": "2026-12-22T07:45:36",
-   "finished": "2026-12-22T07:50:41",
-   "dur_min": 5.1,
+   "finished": "2026-12-22T07:58:23",
+   "dur_min": 12.8,
    "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
    "ok": true,
-   "applied": false,
+   "applied": true,
    "form_reached": true,
    "apply_path": "agregador",
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 6,
+   "needs_approval": 0,
+   "avisos": 7,
    "verify_ok": false
   },
   {
