@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T12:34:22",
+ "generated": "2026-12-22T12:46:20",
  "kpis": {
   "runs": 228,
   "done": 218,
@@ -160,7 +160,7 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 9,
+    "count": 13,
     "cards": [
      {
       "row": 11408,
@@ -183,6 +183,17 @@
       "ts": "2026-12-22",
       "cv_pdf": "https://drive.google.com/file/d/1tCJe02MrUoSxdSm_6hLvi9zU7mYQkr9s/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1RxaTHUE_CbK9VJ76ZhTYUaBXZ8lHO7_g/view?usp=drivesdk"
+     },
+     {
+      "row": 11403,
+      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a) 80 - 100%",
+      "url": "https://www.jobs.ch/en/vacancies/detail/93c71069-b1a0-4ae3-a284-e60972d987c5/",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/12W6WS-L2BtPQUqVjwYG9b03dzv5UU_Ek/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1VAbRgeqYva3iqdLbLCIc2C7HB8eqKezj/view?usp=drivesdk"
      },
      {
       "row": 11402,
@@ -229,6 +240,17 @@
       "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
      },
      {
+      "row": 11398,
+      "company": "Grant Thornton Advisory AG",
+      "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+      "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1Gv5EID5fYAHUDH7gh6FtIfUSDOxuj3ct/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hfKbiYrmeR_w0ZyVfzeD-U1NGm-uCxYf/view?usp=drivesdk"
+     },
+     {
       "row": 11396,
       "company": "UBS",
       "title": "Business Aligned Specialist",
@@ -260,6 +282,28 @@
       "ts": "2026-12-22",
       "cv_pdf": "https://drive.google.com/file/d/14QuxvI68P739Ru_Fxggj6tLfaf1JXL7l/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/13n0TO_RWzwxf3dOuXTP2Wg3pDGs7u0mX/view?usp=drivesdk"
+     },
+     {
+      "row": 11393,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Compliance Officer",
+      "url": "https://www.jobscout24.ch/en/job/e1ffd9bb-69f9-491d-80f7-2fc116a36620/",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1cHk5sIg8RG4TYCObd7o9NZnoU9rUQy5d/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1KnQYE99dkrIizP_vvU4CkmYKxoOXVAMX/view?usp=drivesdk"
+     },
+     {
+      "row": 11388,
+      "company": "Magnolia Private Office S.A.",
+      "title": "Compliance Officer (Trust/Fiduciary)",
+      "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
+      "score": "6",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1rUUe8OfESjnou8z6UAzqSJnazNHLMoB2/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1v8mhL61wEkVh_rYRourZImfYFR2ArQHD/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -2662,7 +2706,7 @@
     "more": 0
    }
   ],
-  "total": 235
+  "total": 239
  },
  "engines": [
   {
