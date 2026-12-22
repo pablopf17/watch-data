@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T06:39:30",
+ "generated": "2026-12-22T06:45:21",
  "kpis": {
   "runs": 226,
   "done": 216,
@@ -160,8 +160,20 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11359,
+      "company": "Hospice général, institution genevoise d'action sociale",
+      "title": "Collaborateur organisation & analyse H/F, 100%, CDM - Direction générale",
+      "url": "https://www.jobagent.ch/job/collaborateur-organisation-analyse-h-f-100-cdm-direction-ge%CC%81ne%CC%81rale/3258383044",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-21",
+      "cv_pdf": "https://drive.google.com/file/d/1UdXkQSVflyRZufsQYuqkyppouj4Mwaqy/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1MgZkbKZTjIB2K5-G6mzumh9Qv_0T4ZFo/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -2540,7 +2552,7 @@
     "more": 0
    }
   ],
-  "total": 224
+  "total": 225
  },
  "engines": [
   {
