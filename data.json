@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:54:12",
+ "generated": "2026-12-24T13:24:08",
  "kpis": {
   "runs": 232,
   "done": 221,
@@ -160,8 +160,19 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 9,
+    "count": 10,
     "cards": [
+     {
+      "row": 11412,
+      "company": "",
+      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4501918122",
+      "score": "10",
+      "note": "listo para lanzar",
+      "ts": "2026-12-22",
+      "cv_pdf": "https://drive.google.com/file/d/1c0SHx56XwS_wrN6wVEJnQTDp8pKwbIQZ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1zJXtjm0Ge_kCCTUsTpdnu1yoz_l8qaSx/view?usp=drivesdk"
+     },
      {
       "row": 11408,
       "company": "Kantonale Verwaltung Zürich",
@@ -2707,7 +2718,7 @@
     "more": 0
    }
   ],
-  "total": 239
+  "total": 240
  },
  "engines": [
   {
