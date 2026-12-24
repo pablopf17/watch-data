@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-24T19:25:08",
+ "generated": "2026-12-24T20:19:07",
  "kpis": {
-  "runs": 240,
-  "done": 230,
+  "runs": 243,
+  "done": 231,
   "ok": 99,
-  "ok_pct": 43.0,
+  "ok_pct": 42.9,
   "applied": 76,
-  "blocked": 109,
+  "blocked": 110,
   "manual": 33,
   "manual_pct": 14.3,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.0,
-  "p90_min": 19.2,
+  "p90_min": 19.1,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
-  "last_24h": 13,
+  "last_24h": 16,
   "retries": 2,
-  "queue_pending": 2,
+  "queue_pending": 1,
   "claude_usage": {
-   "h5": 3.0,
+   "h5": 4.0,
    "d7": 1.0,
    "h5_reset": "2026-12-24T21:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 262,
+   "n_pairs": 263,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.71,
+   "mean_h5": 2.7,
    "tokens_per_cand_m": 0.45
   }
  },
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-24",
-   "runs": 13,
+   "runs": 16,
    "ok": 4,
    "applied": 3,
-   "blocked": 9
+   "blocked": 10
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 63
+   "n": 64
   },
   {
    "reason": "login / cuenta",
@@ -160,41 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 4,
+    "count": 1,
     "cards": [
-     {
-      "row": 11480,
-      "company": "Citibank (Switzerland) AG",
-      "title": "Wealth Credit Services Senior Analyst",
-      "url": "https://www.jobagent.ch/job/wealth-credit-services-senior-analyst/3258427548",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-24",
-      "cv_pdf": "https://drive.google.com/file/d/1Wbe8Q67-gTuyKB6030gP8656jLxOoJ_m/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1W6qEYGRknVQ4hEYvRs4pyxBS9uZarUvz/view?usp=drivesdk"
-     },
-     {
-      "row": 11444,
-      "company": "Swissquote Bank SA",
-      "title": "Senior ALM Risk Reporting Analyst",
-      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-24",
-      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
-     },
-     {
-      "row": 11433,
-      "company": "",
-      "title": "Compliance Officer (Trust/Fiduciary)",
-      "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
-      "score": "7",
-      "note": "listo para lanzar",
-      "ts": "2026-12-24",
-      "cv_pdf": "https://drive.google.com/file/d/1xdjzA7G6Ht0YBwsMEAe2uFJ7-u1leRkI/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1SnO169lMoKQJFB0gnRbzm9TYu3l7Tp2S/view?usp=drivesdk"
-     },
      {
       "row": 11408,
       "company": "Kantonale Verwaltung Zürich",
@@ -212,8 +179,40 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 3,
+    "cards": [
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": 8,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-24T20:19:07"
+     },
+     {
+      "row": 11433,
+      "company": "",
+      "title": "Compliance Officer (Trust/Fiduciary)",
+      "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-24T20:18:53",
+      "cv_pdf": "https://drive.google.com/file/d/1xdjzA7G6Ht0YBwsMEAe2uFJ7-u1leRkI/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1SnO169lMoKQJFB0gnRbzm9TYu3l7Tp2S/view?usp=drivesdk"
+     },
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-24T20:15:28",
+      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -1828,8 +1827,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 93,
+    "count": 94,
     "cards": [
+     {
+      "row": 11480,
+      "company": "Citibank (Switzerland) AG",
+      "title": "Wealth Credit Services Senior Analyst",
+      "url": "https://www.jobagent.ch/job/wealth-credit-services-senior-analyst/3258427548",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-24T20:15:30",
+      "cv_pdf": "https://drive.google.com/file/d/1Wbe8Q67-gTuyKB6030gP8656jLxOoJ_m/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1W6qEYGRknVQ4hEYvRs4pyxBS9uZarUvz/view?usp=drivesdk"
+     },
      {
       "row": 11401,
       "company": "SpeciTec SA",
@@ -2741,13 +2751,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 207,
-   "runs_today": 13,
+   "runs": 210,
+   "runs_today": 16,
    "last": {
-    "row": 11400,
-    "company": "Accès Personnel SA",
-    "title": "Data Analyst (H/F)",
-    "started": "2026-12-24T19:03:44",
+    "row": 11433,
+    "company": "",
+    "title": "Compliance Officer (Trust/Fiduciary)",
+    "started": "2026-12-24T20:18:53",
     "applied": false
    },
    "limit": {
@@ -2798,16 +2808,29 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 2,
+  "running": {
+   "row": 11444,
+   "company": "Swissquote Bank SA",
+   "title": "Senior ALM Risk Reporting Analyst",
+   "score": 8,
+   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-24T20:15:04+01:00",
+   "pid": 30988,
+   "lane": 0
+  },
+  "pending": 1,
   "counters": {
-   "pending": 2,
-   "sent": 3,
-   "review": 1,
-   "blocked": 4,
+   "pending": 1,
+   "sent": 0,
+   "review": 0,
+   "blocked": 1,
    "errors": 0,
-   "skipped": 2,
-   "login_blocked": 2
+   "skipped": 0,
+   "login_blocked": 0
   },
   "config": {
    "max": 4,
@@ -2818,14 +2841,6 @@
   },
   "next": [
    {
-    "row": 11403,
-    "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-    "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a) 80 - 100%",
-    "score": 6,
-    "url": "https://www.jobs.ch/en/vacancies/detail/93c71069-b1a0-4ae3-a284-e60972d987c5/",
-    "domain": "jobs.ch"
-   },
-   {
     "row": 11408,
     "company": "Kantonale Verwaltung Zürich",
     "title": "Business Analyst/in Fachgebiet Steuern",
@@ -2835,6 +2850,17 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-24T20:18:28+01:00",
+    "row": 11480,
+    "company": "Citibank (Switzerland) AG",
+    "title": "Wealth Credit Services Senior Analyst",
+    "score": 8,
+    "domain": "jobagent.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 204
+   },
    {
     "ts": "2026-12-24T19:08:41+01:00",
     "row": 11388,
@@ -2878,21 +2904,91 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 168
-   },
-   {
-    "ts": "2026-12-24T17:52:11+01:00",
-    "row": 11400,
-    "company": "Accès Personnel SA",
-    "title": "Data Analyst (H/F)",
-    "score": 6,
-    "domain": "jobup.ch",
-    "state": "review",
-    "note": "6 avisos",
-    "dur_s": 279
    }
   ]
  },
  "runs": [
+  {
+   "row": 11433,
+   "folder": "11433_compliance-officer-trust-fiduciary",
+   "company": "",
+   "title": "Compliance Officer (Trust/Fiduciary)",
+   "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
+   "lang": "fr",
+   "started": "2026-12-24T20:18:53",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11480,
+   "folder": "11480_citibank-switzerland-ag-wealth-credit-se",
+   "company": "Citibank (Switzerland) AG",
+   "title": "Wealth Credit Services Senior Analyst",
+   "url": "https://www.jobagent.ch/job/wealth-credit-services-senior-analyst/3258427548",
+   "lang": "en",
+   "started": "2026-12-24T20:15:30",
+   "finished": "2026-12-24T20:18:28",
+   "dur_min": 3.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "intermedio",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
+   "row": 11444,
+   "folder": "11444_swissquote-bank-sa-senior-alm-risk-repor",
+   "company": "Swissquote Bank SA",
+   "title": "Senior ALM Risk Reporting Analyst",
+   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+   "lang": "en",
+   "started": "2026-12-24T20:15:28",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 11400,
    "folder": "11400_acces-personnel-sa-data-analyst-h-f",
