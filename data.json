@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-24T15:12:09",
+ "generated": "2026-12-24T15:18:09",
  "kpis": {
   "runs": 236,
-  "done": 226,
+  "done": 225,
   "ok": 97,
-  "ok_pct": 42.9,
+  "ok_pct": 43.1,
   "applied": 75,
-  "blocked": 107,
+  "blocked": 106,
   "manual": 31,
-  "manual_pct": 13.7,
+  "manual_pct": 13.8,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.3,
@@ -17,19 +17,19 @@
   "median_gap_min": 11.8,
   "last_24h": 9,
   "retries": 2,
-  "queue_pending": 6,
+  "queue_pending": 5,
   "claude_usage": {
    "h5": 7.0,
    "d7": 1.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 248,
+   "stale": false,
+   "n_pairs": 249,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.83,
+   "mean_h5": 2.82,
    "tokens_per_cand_m": 0.47
   }
  },
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 63
+   "n": 62
   },
   {
    "reason": "login / cuenta",
@@ -234,8 +234,29 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 2,
+    "cards": [
+     {
+      "row": 11412,
+      "company": "",
+      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4501918122",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-24T15:18:09"
+     },
+     {
+      "row": 11412,
+      "company": "",
+      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4501918122",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-24T15:15:26",
+      "cv_pdf": "https://drive.google.com/file/d/1c0SHx56XwS_wrN6wVEJnQTDp8pKwbIQZ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1zJXtjm0Ge_kCCTUsTpdnu1yoz_l8qaSx/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -1806,7 +1827,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 93,
+    "count": 92,
     "cards": [
      {
       "row": 11401,
@@ -1815,7 +1836,7 @@
       "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-24T14:24:13",
+      "ts": "2026-12-24T15:15:30",
       "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
      },
@@ -1840,17 +1861,6 @@
       "ts": "2026-12-24T14:21:18",
       "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
-     },
-     {
-      "row": 11412,
-      "company": "",
-      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
-      "url": "https://www.linkedin.com/jobs/view/4501918122",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-24T14:00:38",
-      "cv_pdf": "https://drive.google.com/file/d/1c0SHx56XwS_wrN6wVEJnQTDp8pKwbIQZ/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1zJXtjm0Ge_kCCTUsTpdnu1yoz_l8qaSx/view?usp=drivesdk"
      },
      {
       "row": 11398,
@@ -2728,11 +2738,11 @@
    "runs": 203,
    "runs_today": 9,
    "last": {
-    "row": 11405,
-    "company": "Raiffeisenbank Züri-Unterland",
-    "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
-    "started": "2026-12-24T14:26:26",
-    "applied": true
+    "row": 11401,
+    "company": "SpeciTec SA",
+    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+    "started": "2026-12-24T15:15:30",
+    "applied": false
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2782,15 +2792,28 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 6,
+  "running": {
+   "row": 11412,
+   "company": "",
+   "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+   "score": 10,
+   "url": "https://www.linkedin.com/jobs/view/4501918122",
+   "domain": "linkedin.com",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-24T15:15:04+01:00",
+   "pid": 38960,
+   "lane": 0
+  },
+  "pending": 5,
   "counters": {
-   "pending": 6,
+   "pending": 5,
    "sent": 2,
    "review": 0,
-   "blocked": 2,
+   "blocked": 1,
    "errors": 0,
-   "skipped": 0,
+   "skipped": 2,
    "login_blocked": 0
   },
   "config": {
@@ -2801,14 +2824,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 11394,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Compliance All-round (18-month contract)",
-    "score": 7,
-    "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
-    "domain": "jobscout24.ch"
-   },
    {
     "row": 11388,
     "company": "Magnolia Private Office S.A.",
@@ -2840,9 +2855,28 @@
     "score": 6,
     "url": "https://www.jobs.ch/en/vacancies/detail/93c71069-b1a0-4ae3-a284-e60972d987c5/",
     "domain": "jobs.ch"
+   },
+   {
+    "row": 11408,
+    "company": "Kantonale Verwaltung Zürich",
+    "title": "Business Analyst/in Fachgebiet Steuern",
+    "score": 6,
+    "url": "https://www.jobs.ch/en/vacancies/detail/098f9167-a119-4a4e-aa36-7d0820dc0f40/",
+    "domain": "jobs.ch"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-24T15:17:40+01:00",
+    "row": 11401,
+    "company": "SpeciTec SA",
+    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+    "score": 8,
+    "domain": "jobs.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 156
+   },
    {
     "ts": "2026-12-24T14:13:31+01:00",
     "row": 11405,
@@ -2886,21 +2920,64 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 201
-   },
-   {
-    "ts": "2026-12-24T12:53:18+01:00",
-    "row": 11398,
-    "company": "Grant Thornton Advisory AG",
-    "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-    "score": 8,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 204
    }
   ]
  },
  "runs": [
+  {
+   "row": 11401,
+   "folder": "11401_specitec-sa-project-manager-business-ana",
+   "company": "SpeciTec SA",
+   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+   "lang": "fr",
+   "started": "2026-12-24T15:15:30",
+   "finished": "2026-12-24T15:17:38",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
+   "row": 11412,
+   "folder": "11412_assistant-manager-enterprise-performance",
+   "company": "",
+   "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+   "url": "https://www.linkedin.com/jobs/view/4501918122",
+   "lang": "en",
+   "started": "2026-12-24T15:15:26",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "linkedin_external",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11405,
    "folder": "11405_raiffeisenbank-zuri-unterland-mitarbeite",
@@ -2926,33 +3003,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 6,
-   "verify_ok": false
-  },
-  {
-   "row": 11401,
-   "folder": "11401_specitec-sa-project-manager-business-ana",
-   "company": "SpeciTec SA",
-   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-   "lang": "fr",
-   "started": "2026-12-24T14:24:13",
-   "finished": "2026-12-24T14:26:13",
-   "dur_min": 2.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 4,
    "verify_ok": false
   },
   {
@@ -3061,33 +3111,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 10,
-   "verify_ok": false
-  },
-  {
-   "row": 11412,
-   "folder": "11412_assistant-manager-enterprise-performance",
-   "company": "",
-   "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
-   "url": "https://www.linkedin.com/jobs/view/4501918122",
-   "lang": "en",
-   "started": "2026-12-24T14:00:38",
-   "finished": "2026-12-24T14:04:17",
-   "dur_min": 3.6,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "linkedin_external",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 5,
    "verify_ok": false
   },
   {
