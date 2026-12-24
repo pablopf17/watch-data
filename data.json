@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:43:10",
+ "generated": "2026-12-24T17:43:09",
  "kpis": {
   "runs": 239,
   "done": 229,
@@ -19,9 +19,9 @@
   "retries": 2,
   "queue_pending": 3,
   "claude_usage": {
-   "h5": 9.0,
+   "h5": 0.0,
    "d7": 1.0,
-   "h5_reset": "2026-12-24T16:40:00+00:00",
+   "h5_reset": null,
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
    "n_pairs": 255,
@@ -1814,7 +1814,7 @@
       "title": "Compliance All-round (18-month contract)",
       "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-24T16:30:46",
       "cv_pdf": "https://drive.google.com/file/d/14QuxvI68P739Ru_Fxggj6tLfaf1JXL7l/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/13n0TO_RWzwxf3dOuXTP2Wg3pDGs7u0mX/view?usp=drivesdk"
@@ -1836,7 +1836,7 @@
       "title": "Compliance Officer",
       "url": "https://www.jobscout24.ch/en/job/e1ffd9bb-69f9-491d-80f7-2fc116a36620/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-24T14:24:04",
       "cv_pdf": "https://drive.google.com/file/d/1cHk5sIg8RG4TYCObd7o9NZnoU9rUQy5d/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1KnQYE99dkrIizP_vvU4CkmYKxoOXVAMX/view?usp=drivesdk"
@@ -1847,7 +1847,7 @@
       "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
       "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
       "score": "",
-      "note": "sin_formulario",
+      "note": "no disponible",
       "ts": "2026-12-24T14:21:18",
       "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
