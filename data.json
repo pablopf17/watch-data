@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-24T19:07:10",
+ "generated": "2026-12-24T19:13:10",
  "kpis": {
   "runs": 240,
-  "done": 228,
-  "ok": 97,
-  "ok_pct": 42.5,
-  "applied": 75,
+  "done": 230,
+  "ok": 99,
+  "ok_pct": 43.0,
+  "applied": 76,
   "blocked": 109,
   "manual": 33,
-  "manual_pct": 14.5,
+  "manual_pct": 14.3,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
-  "median_min_applied": 7.3,
+  "median_min_ok": 5.8,
+  "median_min_applied": 7.0,
   "p90_min": 19.2,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-24T21:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 260,
+   "n_pairs": 262,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.72,
+   "mean_h5": 2.71,
    "tokens_per_cand_m": 0.45
   }
  },
@@ -128,8 +128,8 @@
   {
    "d": "2026-12-24",
    "runs": 13,
-   "ok": 2,
-   "applied": 2,
+   "ok": 4,
+   "applied": 3,
    "blocked": 9
   }
  ],
@@ -190,47 +190,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 11,
     "cards": [
-     {
-      "row": 11388,
-      "company": "Magnolia Private Office S.A.",
-      "title": "Compliance Officer (Trust/Fiduciary)",
-      "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
-      "score": 6,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T19:07:10"
-     },
      {
       "row": 11400,
       "company": "Accès Personnel SA",
       "title": "Data Analyst (H/F)",
       "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-24T19:03:44",
       "cv_pdf": "https://drive.google.com/file/d/1abnO3HCI0KYYBt0YhqyBDvFeZhgopE_8/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1ZVbKJ_GJlDZRRzKVj2cc9sB2OVuNlsfo/view?usp=drivesdk"
      },
-     {
-      "row": 11388,
-      "company": "Magnolia Private Office S.A.",
-      "title": "Compliance Officer (Trust/Fiduciary)",
-      "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-24T19:03:37",
-      "cv_pdf": "https://drive.google.com/file/d/1rUUe8OfESjnou8z6UAzqSJnazNHLMoB2/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1v8mhL61wEkVh_rYRourZImfYFR2ArQHD/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 10,
-    "cards": [
      {
       "row": 11396,
       "company": "UBS",
@@ -347,8 +326,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 133,
+    "count": 134,
     "cards": [
+     {
+      "row": 11388,
+      "company": "Magnolia Private Office S.A.",
+      "title": "Compliance Officer (Trust/Fiduciary)",
+      "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
+      "score": "",
+      "note": "enviada · pasada paró en 8 avisos",
+      "ts": "2026-12-24T19:03:37",
+      "cv_pdf": "https://drive.google.com/file/d/1rUUe8OfESjnou8z6UAzqSJnazNHLMoB2/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1v8mhL61wEkVh_rYRourZImfYFR2ArQHD/view?usp=drivesdk"
+     },
      {
       "row": 11405,
       "company": "Raiffeisenbank Züri-Unterland",
@@ -2792,25 +2782,12 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11388,
-   "company": "Magnolia Private Office S.A.",
-   "title": "Compliance Officer (Trust/Fiduciary)",
-   "score": 6,
-   "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
-   "domain": "jobup.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-24T19:02:59+01:00",
-   "pid": 44416,
-   "lane": 0
-  },
+  "running": null,
   "pending": 2,
   "counters": {
    "pending": 2,
-   "sent": 2,
-   "review": 0,
+   "sent": 3,
+   "review": 1,
    "blocked": 4,
    "errors": 0,
    "skipped": 2,
@@ -2843,6 +2820,28 @@
   ],
   "last": [
    {
+    "ts": "2026-12-24T19:08:41+01:00",
+    "row": 11388,
+    "company": "Magnolia Private Office S.A.",
+    "title": "Compliance Officer (Trust/Fiduciary)",
+    "score": 6,
+    "domain": "jobup.ch",
+    "state": "sent",
+    "note": "enviada",
+    "dur_s": 342
+   },
+   {
+    "ts": "2026-12-24T19:07:53+01:00",
+    "row": 11400,
+    "company": "Accès Personnel SA",
+    "title": "Data Analyst (H/F)",
+    "score": 6,
+    "domain": "jobup.ch",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 282
+   },
+   {
     "ts": "2026-12-24T19:03:11+01:00",
     "row": 11401,
     "company": "SpeciTec SA",
@@ -2874,28 +2873,6 @@
     "state": "review",
     "note": "6 avisos",
     "dur_s": 279
-   },
-   {
-    "ts": "2026-12-24T17:50:08+01:00",
-    "row": 11388,
-    "company": "Magnolia Private Office S.A.",
-    "title": "Compliance Officer (Trust/Fiduciary)",
-    "score": 6,
-    "domain": "jobup.ch",
-    "state": "review",
-    "note": "6 avisos",
-    "dur_s": 183
-   },
-   {
-    "ts": "2026-12-24T17:47:31+01:00",
-    "row": 11401,
-    "company": "SpeciTec SA",
-    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-    "score": 8,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 147
    }
   ]
  },
@@ -2908,15 +2885,15 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
    "lang": "fr",
    "started": "2026-12-24T19:03:44",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T19:07:51",
+   "dur_min": 4.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
@@ -2924,7 +2901,7 @@
    "files_total": 4,
    "required_missing": 2,
    "needs_approval": 2,
-   "avisos": 6,
+   "avisos": 5,
    "verify_ok": false
   },
   {
@@ -2935,24 +2912,24 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
    "lang": "en",
    "started": "2026-12-24T19:03:37",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T19:08:39",
+   "dur_min": 5.0,
+   "phase": "done",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
+   "ok": true,
+   "applied": true,
    "form_reached": true,
    "apply_path": "directo",
-   "files_verified": 1,
-   "files_total": 4,
-   "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 6,
-   "verify_ok": false
+   "files_verified": 2,
+   "files_total": 2,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 8,
+   "verify_ok": true
   },
   {
    "row": 11401,
