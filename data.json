@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:13:10",
+ "generated": "2026-12-24T19:25:08",
  "kpis": {
   "runs": 240,
   "done": 230,
@@ -160,8 +160,41 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 2,
+    "count": 4,
     "cards": [
+     {
+      "row": 11480,
+      "company": "Citibank (Switzerland) AG",
+      "title": "Wealth Credit Services Senior Analyst",
+      "url": "https://www.jobagent.ch/job/wealth-credit-services-senior-analyst/3258427548",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-24",
+      "cv_pdf": "https://drive.google.com/file/d/1Wbe8Q67-gTuyKB6030gP8656jLxOoJ_m/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1W6qEYGRknVQ4hEYvRs4pyxBS9uZarUvz/view?usp=drivesdk"
+     },
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": "8",
+      "note": "listo para lanzar",
+      "ts": "2026-12-24",
+      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
+     },
+     {
+      "row": 11433,
+      "company": "",
+      "title": "Compliance Officer (Trust/Fiduciary)",
+      "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
+      "score": "7",
+      "note": "listo para lanzar",
+      "ts": "2026-12-24",
+      "cv_pdf": "https://drive.google.com/file/d/1xdjzA7G6Ht0YBwsMEAe2uFJ7-u1leRkI/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1SnO169lMoKQJFB0gnRbzm9TYu3l7Tp2S/view?usp=drivesdk"
+     },
      {
       "row": 11408,
       "company": "Kantonale Verwaltung Zürich",
@@ -172,17 +205,6 @@
       "ts": "2026-12-22",
       "cv_pdf": "https://drive.google.com/file/d/128L5sun5nbUHTfct6_RjPBQDQ0sMoTdD/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1Oh1Pj2Zrtnh3CMxEyq-J3Qii357OpypF/view?usp=drivesdk"
-     },
-     {
-      "row": 11403,
-      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a) 80 - 100%",
-      "url": "https://www.jobs.ch/en/vacancies/detail/93c71069-b1a0-4ae3-a284-e60972d987c5/",
-      "score": "6",
-      "note": "listo para lanzar",
-      "ts": "2026-12-22",
-      "cv_pdf": "https://drive.google.com/file/d/12W6WS-L2BtPQUqVjwYG9b03dzv5UU_Ek/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1VAbRgeqYva3iqdLbLCIc2C7HB8eqKezj/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -1826,9 +1848,7 @@
       "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-24T19:00:41",
-      "cv_pdf": "https://drive.google.com/file/d/14QuxvI68P739Ru_Fxggj6tLfaf1JXL7l/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/13n0TO_RWzwxf3dOuXTP2Wg3pDGs7u0mX/view?usp=drivesdk"
+      "ts": "2026-12-24T19:00:41"
      },
      {
       "row": 11393,
@@ -1837,9 +1857,7 @@
       "url": "https://www.jobscout24.ch/en/job/e1ffd9bb-69f9-491d-80f7-2fc116a36620/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-24T14:24:04",
-      "cv_pdf": "https://drive.google.com/file/d/1cHk5sIg8RG4TYCObd7o9NZnoU9rUQy5d/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1KnQYE99dkrIizP_vvU4CkmYKxoOXVAMX/view?usp=drivesdk"
+      "ts": "2026-12-24T14:24:04"
      },
      {
       "row": 11395,
@@ -1848,9 +1866,7 @@
       "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-24T14:21:18",
-      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
+      "ts": "2026-12-24T14:21:18"
      },
      {
       "row": 11398,
@@ -2717,7 +2733,7 @@
     "more": 0
    }
   ],
-  "total": 240
+  "total": 242
  },
  "engines": [
   {
