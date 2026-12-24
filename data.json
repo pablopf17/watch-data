@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-24T14:12:11",
+ "generated": "2026-12-24T14:18:10",
  "kpis": {
   "runs": 236,
-  "done": 223,
-  "ok": 95,
-  "ok_pct": 42.6,
-  "applied": 73,
+  "done": 225,
+  "ok": 97,
+  "ok_pct": 43.1,
+  "applied": 74,
   "blocked": 106,
   "manual": 30,
-  "manual_pct": 13.5,
+  "manual_pct": 13.3,
   "median_min": 4.4,
-  "median_min_ok": 5.8,
-  "median_min_applied": 7.3,
+  "median_min_ok": 5.9,
+  "median_min_applied": 7.6,
   "p90_min": 19.3,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
@@ -19,12 +19,12 @@
   "retries": 2,
   "queue_pending": 6,
   "claude_usage": {
-   "h5": 4.0,
+   "h5": 5.0,
    "d7": 0.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 241,
+   "n_pairs": 243,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
@@ -128,8 +128,8 @@
   {
    "d": "2026-12-24",
    "runs": 9,
-   "ok": 0,
-   "applied": 0,
+   "ok": 2,
+   "applied": 1,
    "blocked": 6
   }
  ],
@@ -234,39 +234,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 4,
+    "count": 1,
     "cards": [
-     {
-      "row": 11402,
-      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
-      "score": 8,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T14:12:11"
-     },
-     {
-      "row": 11405,
-      "company": "Raiffeisenbank Züri-Unterland",
-      "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-24T14:05:02",
-      "cv_pdf": "https://drive.google.com/file/d/1tCJe02MrUoSxdSm_6hLvi9zU7mYQkr9s/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1RxaTHUE_CbK9VJ76ZhTYUaBXZ8lHO7_g/view?usp=drivesdk"
-     },
-     {
-      "row": 11402,
-      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-24T14:04:17",
-      "cv_pdf": "https://drive.google.com/file/d/1Qw3jj3oYofLjX-71XZkN0hKNK95zjaeq/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1v4IXEhFbv7_fHsISLSpMoSnoqv-AWaQg/view?usp=drivesdk"
-     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -284,8 +253,19 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 7,
+    "count": 8,
     "cards": [
+     {
+      "row": 11405,
+      "company": "Raiffeisenbank Züri-Unterland",
+      "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
+      "score": "",
+      "note": "5 avisos",
+      "ts": "2026-12-24T14:05:02",
+      "cv_pdf": "https://drive.google.com/file/d/1tCJe02MrUoSxdSm_6hLvi9zU7mYQkr9s/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1RxaTHUE_CbK9VJ76ZhTYUaBXZ8lHO7_g/view?usp=drivesdk"
+     },
      {
       "row": 11399,
       "company": "CERN European Organization for Nuclear Research",
@@ -369,8 +349,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 131,
+    "count": 132,
     "cards": [
+     {
+      "row": 11402,
+      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
+      "score": "",
+      "note": "enviada · pasada paró en 10 avisos",
+      "ts": "2026-12-24T14:04:17",
+      "cv_pdf": "https://drive.google.com/file/d/1Qw3jj3oYofLjX-71XZkN0hKNK95zjaeq/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1v4IXEhFbv7_fHsISLSpMoSnoqv-AWaQg/view?usp=drivesdk"
+     },
      {
       "row": 11359,
       "company": "Hospice général, institution genevoise d'action sociale",
@@ -2792,25 +2783,12 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11402,
-   "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-   "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
-   "score": 8,
-   "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
-   "domain": "jobs.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-24T14:03:33+01:00",
-   "pid": 37128,
-   "lane": 0
-  },
+  "running": null,
   "pending": 6,
   "counters": {
    "pending": 6,
-   "sent": 0,
-   "review": 0,
+   "sent": 1,
+   "review": 1,
    "blocked": 2,
    "errors": 0,
    "skipped": 0,
@@ -2867,6 +2845,28 @@
   ],
   "last": [
    {
+    "ts": "2026-12-24T14:13:31+01:00",
+    "row": 11405,
+    "company": "Raiffeisenbank Züri-Unterland",
+    "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
+    "score": 8,
+    "domain": "jobs.ch",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 552
+   },
+   {
+    "ts": "2026-12-24T14:12:37+01:00",
+    "row": 11402,
+    "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+    "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+    "score": 8,
+    "domain": "jobs.ch",
+    "state": "sent",
+    "note": "enviada",
+    "dur_s": 543
+   },
+   {
     "ts": "2026-12-24T14:04:18+01:00",
     "row": 11412,
     "company": "",
@@ -2898,28 +2898,6 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 204
-   },
-   {
-    "ts": "2026-12-24T12:50:38+01:00",
-    "row": 11393,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Compliance Officer",
-    "score": 8,
-    "domain": "jobscout24.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 171
-   },
-   {
-    "ts": "2026-12-24T12:49:53+01:00",
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "score": 9,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "declaracion",
-    "dur_s": 288
    }
   ]
  },
@@ -2932,24 +2910,24 @@
    "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
    "lang": "en",
    "started": "2026-12-24T14:05:02",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T14:13:28",
+   "dur_min": 8.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 3,
+   "files_total": 4,
    "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
   },
   {
    "row": 11402,
@@ -2959,24 +2937,24 @@
    "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
    "lang": "en",
    "started": "2026-12-24T14:04:17",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T14:12:34",
+   "dur_min": 8.3,
+   "phase": "done",
+   "status": "APPLIED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 0,
+   "ok": true,
+   "applied": true,
+   "form_reached": true,
+   "apply_path": "intermedio",
+   "files_verified": 2,
+   "files_total": 2,
    "required_missing": 0,
    "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "avisos": 10,
+   "verify_ok": false
   },
   {
    "row": 11401,
