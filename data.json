@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-24T14:00:15",
+ "generated": "2026-12-24T14:06:13",
  "kpis": {
-  "runs": 232,
-  "done": 221,
+  "runs": 236,
+  "done": 223,
   "ok": 95,
-  "ok_pct": 43.0,
+  "ok_pct": 42.6,
   "applied": 73,
-  "blocked": 104,
+  "blocked": 106,
   "manual": 30,
-  "manual_pct": 13.6,
+  "manual_pct": 13.5,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.3,
-  "p90_min": 19.4,
+  "p90_min": 19.3,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
-  "last_24h": 5,
+  "last_24h": 9,
   "retries": 2,
-  "queue_pending": 8,
+  "queue_pending": 6,
   "claude_usage": {
-   "h5": 1.0,
+   "h5": 2.0,
    "d7": 0.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 240,
+   "stale": false,
+   "n_pairs": 241,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.89,
+   "mean_h5": 2.88,
    "tokens_per_cand_m": 0.48
   }
  },
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-24",
-   "runs": 5,
+   "runs": 9,
    "ok": 0,
    "applied": 0,
-   "blocked": 4
+   "blocked": 6
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 61
+   "n": 63
   },
   {
    "reason": "login / cuenta",
@@ -160,19 +160,8 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 10,
+    "count": 6,
     "cards": [
-     {
-      "row": 11412,
-      "company": "",
-      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
-      "url": "https://www.linkedin.com/jobs/view/4501918122",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-22",
-      "cv_pdf": "https://drive.google.com/file/d/1c0SHx56XwS_wrN6wVEJnQTDp8pKwbIQZ/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1zJXtjm0Ge_kCCTUsTpdnu1yoz_l8qaSx/view?usp=drivesdk"
-     },
      {
       "row": 11408,
       "company": "Kantonale Verwaltung Zürich",
@@ -185,17 +174,6 @@
       "cl_pdf": "https://drive.google.com/file/d/1Oh1Pj2Zrtnh3CMxEyq-J3Qii357OpypF/view?usp=drivesdk"
      },
      {
-      "row": 11405,
-      "company": "Raiffeisenbank Züri-Unterland",
-      "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-22",
-      "cv_pdf": "https://drive.google.com/file/d/1tCJe02MrUoSxdSm_6hLvi9zU7mYQkr9s/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1RxaTHUE_CbK9VJ76ZhTYUaBXZ8lHO7_g/view?usp=drivesdk"
-     },
-     {
       "row": 11403,
       "company": "Berner Kantonalbank AG (BEKB | BCBE)",
       "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a) 80 - 100%",
@@ -205,28 +183,6 @@
       "ts": "2026-12-22",
       "cv_pdf": "https://drive.google.com/file/d/12W6WS-L2BtPQUqVjwYG9b03dzv5UU_Ek/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1VAbRgeqYva3iqdLbLCIc2C7HB8eqKezj/view?usp=drivesdk"
-     },
-     {
-      "row": 11402,
-      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-22",
-      "cv_pdf": "https://drive.google.com/file/d/1Qw3jj3oYofLjX-71XZkN0hKNK95zjaeq/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1v4IXEhFbv7_fHsISLSpMoSnoqv-AWaQg/view?usp=drivesdk"
-     },
-     {
-      "row": 11401,
-      "company": "SpeciTec SA",
-      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-      "score": "8",
-      "note": "listo para lanzar",
-      "ts": "2026-12-22",
-      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
      },
      {
       "row": 11400,
@@ -278,16 +234,38 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 4,
     "cards": [
      {
-      "row": 11412,
-      "company": "",
-      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
-      "url": "https://www.linkedin.com/jobs/view/4501918122",
-      "score": 10,
+      "row": 11402,
+      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
+      "score": 8,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T14:00:15"
+      "ts": "2026-12-24T14:06:13"
+     },
+     {
+      "row": 11405,
+      "company": "Raiffeisenbank Züri-Unterland",
+      "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-24T14:05:02",
+      "cv_pdf": "https://drive.google.com/file/d/1tCJe02MrUoSxdSm_6hLvi9zU7mYQkr9s/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1RxaTHUE_CbK9VJ76ZhTYUaBXZ8lHO7_g/view?usp=drivesdk"
+     },
+     {
+      "row": 11402,
+      "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+      "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-24T14:04:17",
+      "cv_pdf": "https://drive.google.com/file/d/1Qw3jj3oYofLjX-71XZkN0hKNK95zjaeq/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1v4IXEhFbv7_fHsISLSpMoSnoqv-AWaQg/view?usp=drivesdk"
      },
      {
       "row": 10451,
@@ -1838,8 +1816,30 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 91,
+    "count": 93,
     "cards": [
+     {
+      "row": 11401,
+      "company": "SpeciTec SA",
+      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-24T14:00:40",
+      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
+     },
+     {
+      "row": 11412,
+      "company": "",
+      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4501918122",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-24T14:00:38",
+      "cv_pdf": "https://drive.google.com/file/d/1c0SHx56XwS_wrN6wVEJnQTDp8pKwbIQZ/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1zJXtjm0Ge_kCCTUsTpdnu1yoz_l8qaSx/view?usp=drivesdk"
+     },
      {
       "row": 11398,
       "company": "Grant Thornton Advisory AG",
@@ -2735,13 +2735,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 199,
-   "runs_today": 5,
+   "runs": 203,
+   "runs_today": 9,
    "last": {
-    "row": 11398,
-    "company": "Grant Thornton Advisory AG",
-    "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-    "started": "2026-12-24T12:50:28",
+    "row": 11405,
+    "company": "Raiffeisenbank Züri-Unterland",
+    "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
+    "started": "2026-12-24T14:05:02",
     "applied": false
    },
    "limit": {
@@ -2793,25 +2793,25 @@
  "queue": {
   "exists": true,
   "running": {
-   "row": 11412,
-   "company": "",
-   "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
-   "score": 10,
-   "url": "https://www.linkedin.com/jobs/view/4501918122",
-   "domain": "linkedin.com",
+   "row": 11402,
+   "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+   "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+   "score": 8,
+   "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
+   "domain": "jobs.ch",
    "status": "TAILORED",
    "state": "running",
    "note": "",
-   "started": "2026-12-24T14:00:12+01:00",
-   "pid": 13108,
+   "started": "2026-12-24T14:03:33+01:00",
+   "pid": 37128,
    "lane": 0
   },
-  "pending": 8,
+  "pending": 6,
   "counters": {
-   "pending": 8,
+   "pending": 6,
    "sent": 0,
    "review": 0,
-   "blocked": 0,
+   "blocked": 2,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2824,22 +2824,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 11402,
-    "company": "Berner Kantonalbank AG (BEKB | BCBE)",
-    "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
-    "score": 8,
-    "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
-    "domain": "jobs.ch"
-   },
-   {
-    "row": 11405,
-    "company": "Raiffeisenbank Züri-Unterland",
-    "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
-    "score": 8,
-    "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
-    "domain": "jobs.ch"
-   },
    {
     "row": 11394,
     "company": "Banque Pictet & Cie SA",
@@ -2863,9 +2847,47 @@
     "score": 6,
     "url": "https://ch.linkedin.com/jobs/view/business-aligned-specialist-at-ubs-4498731274",
     "domain": "ch.linkedin.com"
+   },
+   {
+    "row": 11400,
+    "company": "Accès Personnel SA",
+    "title": "Data Analyst (H/F)",
+    "score": 6,
+    "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
+    "domain": "jobup.ch"
+   },
+   {
+    "row": 11403,
+    "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+    "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a) 80 - 100%",
+    "score": 6,
+    "url": "https://www.jobs.ch/en/vacancies/detail/93c71069-b1a0-4ae3-a284-e60972d987c5/",
+    "domain": "jobs.ch"
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-24T14:04:18+01:00",
+    "row": 11412,
+    "company": "",
+    "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+    "score": 10,
+    "domain": "linkedin.com",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 246
+   },
+   {
+    "ts": "2026-12-24T14:03:33+01:00",
+    "row": 11401,
+    "company": "SpeciTec SA",
+    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+    "score": 8,
+    "domain": "jobs.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 201
+   },
    {
     "ts": "2026-12-24T12:53:18+01:00",
     "row": 11398,
@@ -2898,32 +2920,118 @@
     "state": "blocked",
     "note": "declaracion",
     "dur_s": 288
-   },
-   {
-    "ts": "2026-12-24T12:47:47+01:00",
-    "row": 11395,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-    "score": 9,
-    "domain": "jobscout24.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 162
-   },
-   {
-    "ts": "2026-12-24T11:39:34+01:00",
-    "row": 11398,
-    "company": "Grant Thornton Advisory AG",
-    "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-    "score": 8,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 165
    }
   ]
  },
  "runs": [
+  {
+   "row": 11405,
+   "folder": "11405_raiffeisenbank-zuri-unterland-mitarbeite",
+   "company": "Raiffeisenbank Züri-Unterland",
+   "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
+   "url": "https://www.jobs.ch/en/vacancies/detail/48e0e7cb-0f42-4227-b6d4-00acaa8dcd66/",
+   "lang": "en",
+   "started": "2026-12-24T14:05:02",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11402,
+   "folder": "11402_berner-kantonalbank-ag-bekb-bcbe-fachspe",
+   "company": "Berner Kantonalbank AG (BEKB | BCBE)",
+   "title": "Fachspezialistin / Fachspezialist Senior Regulatory Governance - Anlegen & Vorsorgen (a)",
+   "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
+   "lang": "en",
+   "started": "2026-12-24T14:04:17",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
+  {
+   "row": 11401,
+   "folder": "11401_specitec-sa-project-manager-business-ana",
+   "company": "SpeciTec SA",
+   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+   "lang": "fr",
+   "started": "2026-12-24T14:00:40",
+   "finished": "2026-12-24T14:03:31",
+   "dur_min": 2.9,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
+   "row": 11412,
+   "folder": "11412_assistant-manager-enterprise-performance",
+   "company": "",
+   "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+   "url": "https://www.linkedin.com/jobs/view/4501918122",
+   "lang": "en",
+   "started": "2026-12-24T14:00:38",
+   "finished": "2026-12-24T14:04:17",
+   "dur_min": 3.6,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "linkedin_external",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11398,
    "folder": "11398_grant-thornton-advisory-ag-senior-consul",
