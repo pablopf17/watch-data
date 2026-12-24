@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:31:07",
+ "generated": "2026-12-24T21:31:12",
  "kpis": {
   "runs": 244,
   "done": 234,
@@ -17,13 +17,13 @@
   "median_gap_min": 11.8,
   "last_24h": 17,
   "retries": 2,
-  "queue_pending": 0,
+  "queue_pending": 1,
   "claude_usage": {
    "h5": 5.0,
    "d7": 1.0,
    "h5_reset": "2026-12-24T21:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 265,
    "cross": 1,
    "median_h5": 1.0,
@@ -167,8 +167,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": 8,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-24T21:31:12"
+     }
+    ],
     "more": 0
    },
    {
@@ -2797,16 +2807,29 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 0,
+  "running": {
+   "row": 11444,
+   "company": "Swissquote Bank SA",
+   "title": "Senior ALM Risk Reporting Analyst",
+   "score": 8,
+   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+   "domain": "jobagent.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-24T21:31:08+01:00",
+   "pid": 10388,
+   "lane": 0
+  },
+  "pending": 1,
   "counters": {
-   "pending": 0,
+   "pending": 1,
    "sent": 0,
-   "review": 1,
-   "blocked": 3,
+   "review": 0,
+   "blocked": 1,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 1
   },
   "config": {
    "max": 4,
@@ -2815,7 +2838,16 @@
    "timeout": 900,
    "per_domain": 0
   },
-  "next": [],
+  "next": [
+   {
+    "row": 11433,
+    "company": "",
+    "title": "Compliance Officer (Trust/Fiduciary)",
+    "score": 7,
+    "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
+    "domain": "job-room.ch"
+   }
+  ],
   "last": [
    {
     "ts": "2026-12-24T20:25:17+01:00",
