@@ -1,36 +1,36 @@
 {
- "generated": "2026-12-24T19:01:10",
+ "generated": "2026-12-24T19:07:10",
  "kpis": {
   "runs": 240,
   "done": 228,
-  "ok": 99,
-  "ok_pct": 43.4,
+  "ok": 97,
+  "ok_pct": 42.5,
   "applied": 75,
-  "blocked": 107,
+  "blocked": 109,
   "manual": 33,
   "manual_pct": 14.5,
   "median_min": 4.4,
-  "median_min_ok": 5.8,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.3,
   "p90_min": 19.2,
-  "per_hour": 5.04,
-  "median_gap_min": 11.9,
+  "per_hour": 5.08,
+  "median_gap_min": 11.8,
   "last_24h": 13,
   "retries": 2,
-  "queue_pending": 4,
+  "queue_pending": 2,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 3.0,
    "d7": 1.0,
    "h5_reset": "2026-12-24T21:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 258,
+   "n_pairs": 260,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.74,
-   "tokens_per_cand_m": 0.46
+   "mean_h5": 2.72,
+   "tokens_per_cand_m": 0.45
   }
  },
  "per_day": [
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-24",
    "runs": 13,
-   "ok": 4,
+   "ok": 2,
    "applied": 2,
    "blocked": 9
   }
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 61
+   "n": 63
   },
   {
    "reason": "login / cuenta",
@@ -190,44 +190,25 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 3,
     "cards": [
      {
-      "row": 11394,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Compliance All-round (18-month contract)",
-      "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
-      "score": 7,
+      "row": 11388,
+      "company": "Magnolia Private Office S.A.",
+      "title": "Compliance Officer (Trust/Fiduciary)",
+      "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
+      "score": 6,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T19:01:10"
+      "ts": "2026-12-24T19:07:10"
      },
-     {
-      "row": 11401,
-      "company": "SpeciTec SA",
-      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-      "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-24T19:00:48",
-      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
-    "cards": [
      {
       "row": 11400,
       "company": "Accès Personnel SA",
       "title": "Data Analyst (H/F)",
       "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
       "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-24T17:47:49",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-24T19:03:44",
       "cv_pdf": "https://drive.google.com/file/d/1abnO3HCI0KYYBt0YhqyBDvFeZhgopE_8/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1ZVbKJ_GJlDZRRzKVj2cc9sB2OVuNlsfo/view?usp=drivesdk"
      },
@@ -237,11 +218,19 @@
       "title": "Compliance Officer (Trust/Fiduciary)",
       "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
       "score": "",
-      "note": "6 avisos",
-      "ts": "2026-12-24T17:47:19",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-24T19:03:37",
       "cv_pdf": "https://drive.google.com/file/d/1rUUe8OfESjnou8z6UAzqSJnazNHLMoB2/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1v8mhL61wEkVh_rYRourZImfYFR2ArQHD/view?usp=drivesdk"
-     },
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 10,
+    "cards": [
      {
       "row": 11396,
       "company": "UBS",
@@ -1827,8 +1816,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 92,
+    "count": 93,
     "cards": [
+     {
+      "row": 11401,
+      "company": "SpeciTec SA",
+      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-24T19:00:48",
+      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
+     },
      {
       "row": 11394,
       "company": "Banque Pictet & Cie SA",
@@ -2738,10 +2738,10 @@
    "runs": 207,
    "runs_today": 13,
    "last": {
-    "row": 11401,
-    "company": "SpeciTec SA",
-    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-    "started": "2026-12-24T19:00:48",
+    "row": 11400,
+    "company": "Accès Personnel SA",
+    "title": "Data Analyst (H/F)",
+    "started": "2026-12-24T19:03:44",
     "applied": false
    },
    "limit": {
@@ -2793,25 +2793,25 @@
  "queue": {
   "exists": true,
   "running": {
-   "row": 11394,
-   "company": "Banque Pictet & Cie SA",
-   "title": "Compliance All-round (18-month contract)",
-   "score": 7,
-   "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
-   "domain": "jobscout24.ch",
+   "row": 11388,
+   "company": "Magnolia Private Office S.A.",
+   "title": "Compliance Officer (Trust/Fiduciary)",
+   "score": 6,
+   "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
+   "domain": "jobup.ch",
    "status": "TAILORED",
    "state": "running",
    "note": "",
-   "started": "2026-12-24T19:00:11+01:00",
-   "pid": 44108,
-   "lane": 1
+   "started": "2026-12-24T19:02:59+01:00",
+   "pid": 44416,
+   "lane": 0
   },
-  "pending": 4,
+  "pending": 2,
   "counters": {
-   "pending": 4,
+   "pending": 2,
    "sent": 2,
    "review": 0,
-   "blocked": 2,
+   "blocked": 4,
    "errors": 0,
    "skipped": 2,
    "login_blocked": 2
@@ -2824,22 +2824,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 11388,
-    "company": "Magnolia Private Office S.A.",
-    "title": "Compliance Officer (Trust/Fiduciary)",
-    "score": 6,
-    "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
-    "domain": "jobup.ch"
-   },
-   {
-    "row": 11400,
-    "company": "Accès Personnel SA",
-    "title": "Data Analyst (H/F)",
-    "score": 6,
-    "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
-    "domain": "jobup.ch"
-   },
    {
     "row": 11403,
     "company": "Berner Kantonalbank AG (BEKB | BCBE)",
@@ -2858,6 +2842,28 @@
    }
   ],
   "last": [
+   {
+    "ts": "2026-12-24T19:03:11+01:00",
+    "row": 11401,
+    "company": "SpeciTec SA",
+    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+    "score": 8,
+    "domain": "jobs.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 180
+   },
+   {
+    "ts": "2026-12-24T19:02:59+01:00",
+    "row": 11394,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Compliance All-round (18-month contract)",
+    "score": 7,
+    "domain": "jobscout24.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 168
+   },
    {
     "ts": "2026-12-24T17:52:11+01:00",
     "row": 11400,
@@ -2890,86 +2896,10 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 147
-   },
-   {
-    "ts": "2026-12-24T17:47:04+01:00",
-    "row": 11394,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Compliance All-round (18-month contract)",
-    "score": 7,
-    "domain": "jobscout24.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 120
-   },
-   {
-    "ts": "2026-12-24T16:40:14+01:00",
-    "row": 11396,
-    "company": "UBS",
-    "title": "Business Aligned Specialist",
-    "score": 6,
-    "domain": "ch.linkedin.com",
-    "state": "blocked",
-    "note": "login",
-    "dur_s": 405
    }
   ]
  },
  "runs": [
-  {
-   "row": 11401,
-   "folder": "11401_specitec-sa-project-manager-business-ana",
-   "company": "SpeciTec SA",
-   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-   "lang": "fr",
-   "started": "2026-12-24T19:00:48",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 1,
-   "needs_approval": 1,
-   "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 11394,
-   "folder": "11394_banque-pictet-cie-sa-compliance-all-roun",
-   "company": "Banque Pictet & Cie SA",
-   "title": "Compliance All-round (18-month contract)",
-   "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
-   "lang": "fr",
-   "started": "2026-12-24T19:00:41",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
-   "status_at_start": "UNAVAILABLE",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 1,
-   "verify_ok": false
-  },
   {
    "row": 11400,
    "folder": "11400_acces-personnel-sa-data-analyst-h-f",
@@ -2977,16 +2907,16 @@
    "title": "Data Analyst (H/F)",
    "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
    "lang": "fr",
-   "started": "2026-12-24T17:47:49",
-   "finished": "2026-12-24T17:52:09",
-   "dur_min": 4.3,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "TAILORED",
+   "started": "2026-12-24T19:03:44",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": true,
+   "ok": false,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
@@ -3004,16 +2934,16 @@
    "title": "Compliance Officer (Trust/Fiduciary)",
    "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
    "lang": "en",
-   "started": "2026-12-24T17:47:19",
-   "finished": "2026-12-24T17:50:06",
-   "dur_min": 2.8,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
+   "started": "2026-12-24T19:03:37",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": true,
+   "ok": false,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
@@ -3022,6 +2952,60 @@
    "required_missing": 1,
    "needs_approval": 2,
    "avisos": 6,
+   "verify_ok": false
+  },
+  {
+   "row": 11401,
+   "folder": "11401_specitec-sa-project-manager-business-ana",
+   "company": "SpeciTec SA",
+   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+   "lang": "fr",
+   "started": "2026-12-24T19:00:48",
+   "finished": "2026-12-24T19:03:09",
+   "dur_min": 2.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
+   "row": 11394,
+   "folder": "11394_banque-pictet-cie-sa-compliance-all-roun",
+   "company": "Banque Pictet & Cie SA",
+   "title": "Compliance All-round (18-month contract)",
+   "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
+   "lang": "fr",
+   "started": "2026-12-24T19:00:41",
+   "finished": "2026-12-24T19:02:59",
+   "dur_min": 2.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 1,
    "verify_ok": false
   },
   {
