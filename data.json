@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T22:07:07",
+ "generated": "2026-12-24T22:13:07",
  "kpis": {
   "runs": 244,
-  "done": 233,
-  "ok": 99,
-  "ok_pct": 42.5,
+  "done": 234,
+  "ok": 100,
+  "ok_pct": 42.7,
   "applied": 76,
   "blocked": 111,
   "manual": 35,
   "manual_pct": 15.0,
-  "median_min": 4.3,
-  "median_min_ok": 5.8,
+  "median_min": 4.4,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.0,
-  "p90_min": 18.9,
+  "p90_min": 18.8,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
   "last_24h": 17,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-24T21:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 271,
+   "n_pairs": 272,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.63,
+   "mean_h5": 2.62,
    "tokens_per_cand_m": 0.44
   }
  },
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-24",
    "runs": 17,
-   "ok": 4,
+   "ok": 5,
    "applied": 3,
    "blocked": 11
   }
@@ -167,7 +167,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 15,
     "cards": [
      {
       "row": 11444,
@@ -175,19 +182,11 @@
       "title": "Senior ALM Risk Reporting Analyst",
       "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "7 avisos",
       "ts": "2026-12-24T22:02:34",
       "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 14,
-    "cards": [
+     },
      {
       "row": 11480,
       "company": "Citibank (Switzerland) AG",
@@ -2884,23 +2883,23 @@
    "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
    "lang": "en",
    "started": "2026-12-24T22:02:34",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T22:09:23",
+   "dur_min": 6.8,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
-   "apply_path": "agregador",
+   "apply_path": "intermedio",
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 1,
    "needs_approval": 2,
-   "avisos": 8,
+   "avisos": 7,
    "verify_ok": false
   },
   {
