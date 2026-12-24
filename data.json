@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:24:08",
+ "generated": "2026-12-24T14:00:15",
  "kpis": {
   "runs": 232,
   "done": 221,
@@ -17,13 +17,13 @@
   "median_gap_min": 11.8,
   "last_24h": 5,
   "retries": 2,
-  "queue_pending": 9,
+  "queue_pending": 8,
   "claude_usage": {
    "h5": 1.0,
    "d7": 0.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 240,
    "cross": 1,
    "median_h5": 1.0,
@@ -278,8 +278,17 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 2,
     "cards": [
+     {
+      "row": 11412,
+      "company": "",
+      "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+      "url": "https://www.linkedin.com/jobs/view/4501918122",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-24T14:00:15"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2783,13 +2792,26 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 9,
+  "running": {
+   "row": 11412,
+   "company": "",
+   "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
+   "score": 10,
+   "url": "https://www.linkedin.com/jobs/view/4501918122",
+   "domain": "linkedin.com",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-24T14:00:12+01:00",
+   "pid": 13108,
+   "lane": 0
+  },
+  "pending": 8,
   "counters": {
-   "pending": 9,
+   "pending": 8,
    "sent": 0,
    "review": 0,
-   "blocked": 4,
+   "blocked": 0,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2802,14 +2824,6 @@
    "per_domain": 0
   },
   "next": [
-   {
-    "row": 11401,
-    "company": "SpeciTec SA",
-    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-    "score": 8,
-    "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-    "domain": "jobs.ch"
-   },
    {
     "row": 11402,
     "company": "Berner Kantonalbank AG (BEKB | BCBE)",
@@ -2841,6 +2855,14 @@
     "score": 6,
     "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
     "domain": "jobup.ch"
+   },
+   {
+    "row": 11396,
+    "company": "UBS",
+    "title": "Business Aligned Specialist",
+    "score": 6,
+    "url": "https://ch.linkedin.com/jobs/view/business-aligned-specialist-at-ubs-4498731274",
+    "domain": "ch.linkedin.com"
    }
   ],
   "last": [
