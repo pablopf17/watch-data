@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-24T18:55:08",
+ "generated": "2026-12-24T19:01:10",
  "kpis": {
   "runs": 240,
-  "done": 230,
+  "done": 228,
   "ok": 99,
-  "ok_pct": 43.0,
+  "ok_pct": 43.4,
   "applied": 75,
-  "blocked": 109,
+  "blocked": 107,
   "manual": 33,
-  "manual_pct": 14.3,
+  "manual_pct": 14.5,
   "median_min": 4.4,
   "median_min_ok": 5.8,
   "median_min_applied": 7.3,
   "p90_min": 19.2,
-  "per_hour": 5.08,
-  "median_gap_min": 11.8,
+  "per_hour": 5.04,
+  "median_gap_min": 11.9,
   "last_24h": 13,
   "retries": 2,
-  "queue_pending": 2,
+  "queue_pending": 4,
   "claude_usage": {
    "h5": 2.0,
    "d7": 1.0,
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 63
+   "n": 61
   },
   {
    "reason": "login / cuenta",
@@ -190,8 +190,29 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 2,
+    "cards": [
+     {
+      "row": 11394,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Compliance All-round (18-month contract)",
+      "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
+      "score": 7,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-24T19:01:10"
+     },
+     {
+      "row": 11401,
+      "company": "SpeciTec SA",
+      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-24T19:00:48",
+      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -1806,7 +1827,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 93,
+    "count": 92,
     "cards": [
      {
       "row": 11394,
@@ -1815,20 +1836,9 @@
       "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
       "score": "",
       "note": "no disponible",
-      "ts": "2026-12-24T17:45:20",
+      "ts": "2026-12-24T19:00:41",
       "cv_pdf": "https://drive.google.com/file/d/14QuxvI68P739Ru_Fxggj6tLfaf1JXL7l/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/13n0TO_RWzwxf3dOuXTP2Wg3pDGs7u0mX/view?usp=drivesdk"
-     },
-     {
-      "row": 11401,
-      "company": "SpeciTec SA",
-      "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-      "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-24T17:45:19",
-      "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
      },
      {
       "row": 11393,
@@ -2728,10 +2738,10 @@
    "runs": 207,
    "runs_today": 13,
    "last": {
-    "row": 11400,
-    "company": "Accès Personnel SA",
-    "title": "Data Analyst (H/F)",
-    "started": "2026-12-24T17:47:49",
+    "row": 11401,
+    "company": "SpeciTec SA",
+    "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+    "started": "2026-12-24T19:00:48",
     "applied": false
    },
    "limit": {
@@ -2782,13 +2792,26 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
-  "pending": 2,
+  "running": {
+   "row": 11394,
+   "company": "Banque Pictet & Cie SA",
+   "title": "Compliance All-round (18-month contract)",
+   "score": 7,
+   "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
+   "domain": "jobscout24.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-24T19:00:11+01:00",
+   "pid": 44108,
+   "lane": 1
+  },
+  "pending": 4,
   "counters": {
-   "pending": 2,
+   "pending": 4,
    "sent": 2,
-   "review": 2,
-   "blocked": 4,
+   "review": 0,
+   "blocked": 2,
    "errors": 0,
    "skipped": 2,
    "login_blocked": 2
@@ -2801,6 +2824,22 @@
    "per_domain": 0
   },
   "next": [
+   {
+    "row": 11388,
+    "company": "Magnolia Private Office S.A.",
+    "title": "Compliance Officer (Trust/Fiduciary)",
+    "score": 6,
+    "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
+    "domain": "jobup.ch"
+   },
+   {
+    "row": 11400,
+    "company": "Accès Personnel SA",
+    "title": "Data Analyst (H/F)",
+    "score": 6,
+    "url": "https://www.jobup.ch/fr/emplois/detail/6a084fbb-8831-43e0-af9c-71a3e39840d6/",
+    "domain": "jobup.ch"
+   },
    {
     "row": 11403,
     "company": "Berner Kantonalbank AG (BEKB | BCBE)",
@@ -2878,6 +2917,60 @@
  },
  "runs": [
   {
+   "row": 11401,
+   "folder": "11401_specitec-sa-project-manager-business-ana",
+   "company": "SpeciTec SA",
+   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
+   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
+   "lang": "fr",
+   "started": "2026-12-24T19:00:48",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 1,
+   "needs_approval": 1,
+   "avisos": 3,
+   "verify_ok": false
+  },
+  {
+   "row": 11394,
+   "folder": "11394_banque-pictet-cie-sa-compliance-all-roun",
+   "company": "Banque Pictet & Cie SA",
+   "title": "Compliance All-round (18-month contract)",
+   "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
+   "lang": "fr",
+   "started": "2026-12-24T19:00:41",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 1,
+   "verify_ok": false
+  },
+  {
    "row": 11400,
    "folder": "11400_acces-personnel-sa-data-analyst-h-f",
    "company": "Accès Personnel SA",
@@ -2929,60 +3022,6 @@
    "required_missing": 1,
    "needs_approval": 2,
    "avisos": 6,
-   "verify_ok": false
-  },
-  {
-   "row": 11394,
-   "folder": "11394_banque-pictet-cie-sa-compliance-all-roun",
-   "company": "Banque Pictet & Cie SA",
-   "title": "Compliance All-round (18-month contract)",
-   "url": "https://www.jobscout24.ch/en/job/985a7da1-da81-4693-aeef-3bec90967a88/",
-   "lang": "fr",
-   "started": "2026-12-24T17:45:20",
-   "finished": "2026-12-24T17:47:02",
-   "dur_min": 1.7,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "UNAVAILABLE",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 1,
-   "verify_ok": false
-  },
-  {
-   "row": 11401,
-   "folder": "11401_specitec-sa-project-manager-business-ana",
-   "company": "SpeciTec SA",
-   "title": "Project Manager / Business Analyst - Implementation of Banking Software",
-   "url": "https://www.jobs.ch/en/vacancies/detail/0d63a089-cfd4-4b8f-a087-d2b49a536c4b/",
-   "lang": "fr",
-   "started": "2026-12-24T17:45:19",
-   "finished": "2026-12-24T17:47:29",
-   "dur_min": 2.2,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 1,
-   "needs_approval": 1,
-   "avisos": 3,
    "verify_ok": false
   },
   {
