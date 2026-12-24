@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-24T16:36:42",
+ "generated": "2026-12-24T16:43:10",
  "kpis": {
   "runs": 239,
-  "done": 227,
-  "ok": 97,
-  "ok_pct": 42.7,
+  "done": 229,
+  "ok": 98,
+  "ok_pct": 42.8,
   "applied": 75,
-  "blocked": 108,
-  "manual": 32,
-  "manual_pct": 14.1,
+  "blocked": 109,
+  "manual": 33,
+  "manual_pct": 14.4,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.3,
-  "p90_min": 19.3,
+  "p90_min": 19.2,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
   "last_24h": 12,
   "retries": 2,
   "queue_pending": 3,
   "claude_usage": {
-   "h5": 8.0,
+   "h5": 9.0,
    "d7": 1.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 253,
+   "n_pairs": 255,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.78,
+   "mean_h5": 2.76,
    "tokens_per_cand_m": 0.46
   }
  },
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-24",
    "runs": 12,
-   "ok": 2,
+   "ok": 3,
    "applied": 2,
-   "blocked": 8
+   "blocked": 9
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 25
+   "n": 26
   },
   {
    "reason": "otro",
@@ -201,24 +201,22 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 11,
     "cards": [
-     {
-      "row": 11388,
-      "company": "Magnolia Private Office S.A.",
-      "title": "Compliance Officer (Trust/Fiduciary)",
-      "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
-      "score": 6,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T16:36:42"
-     },
      {
       "row": 11396,
       "company": "UBS",
       "title": "Business Aligned Specialist",
       "url": "https://ch.linkedin.com/jobs/view/business-aligned-specialist-at-ubs-4498731274",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "login",
       "ts": "2026-12-24T16:34:09",
       "cv_pdf": "https://drive.google.com/file/d/1D_QhZonSfh3Ng9xINCqtTaEQCWcBYmlL/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/17dzwYwvDIADw7mkILmTNuYPGku9tl3L0/view?usp=drivesdk"
@@ -229,19 +227,11 @@
       "title": "Compliance Officer (Trust/Fiduciary)",
       "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-24T16:34:05",
       "cv_pdf": "https://drive.google.com/file/d/1rUUe8OfESjnou8z6UAzqSJnazNHLMoB2/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1v8mhL61wEkVh_rYRourZImfYFR2ArQHD/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 9,
-    "cards": [
+     },
      {
       "row": 11412,
       "company": "",
@@ -2792,26 +2782,13 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11388,
-   "company": "Magnolia Private Office S.A.",
-   "title": "Compliance Officer (Trust/Fiduciary)",
-   "score": 6,
-   "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
-   "domain": "jobup.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-24T16:32:58+01:00",
-   "pid": 43032,
-   "lane": 0
-  },
+  "running": null,
   "pending": 3,
   "counters": {
    "pending": 3,
    "sent": 2,
-   "review": 0,
-   "blocked": 3,
+   "review": 1,
+   "blocked": 4,
    "errors": 0,
    "skipped": 2,
    "login_blocked": 1
@@ -2851,6 +2828,28 @@
   ],
   "last": [
    {
+    "ts": "2026-12-24T16:40:14+01:00",
+    "row": 11396,
+    "company": "UBS",
+    "title": "Business Aligned Specialist",
+    "score": 6,
+    "domain": "ch.linkedin.com",
+    "state": "blocked",
+    "note": "login",
+    "dur_s": 405
+   },
+   {
+    "ts": "2026-12-24T16:39:26+01:00",
+    "row": 11388,
+    "company": "Magnolia Private Office S.A.",
+    "title": "Compliance Officer (Trust/Fiduciary)",
+    "score": 6,
+    "domain": "jobup.ch",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 387
+   },
+   {
     "ts": "2026-12-24T16:33:28+01:00",
     "row": 11394,
     "company": "Banque Pictet & Cie SA",
@@ -2882,28 +2881,6 @@
     "state": "review",
     "note": "6 avisos",
     "dur_s": 255
-   },
-   {
-    "ts": "2026-12-24T15:20:04+01:00",
-    "row": 11394,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Compliance All-round (18-month contract)",
-    "score": 7,
-    "domain": "jobscout24.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 144
-   },
-   {
-    "ts": "2026-12-24T15:19:40+01:00",
-    "row": 11412,
-    "company": "",
-    "title": "Assistant Manager - Enterprise Performance Management KPMG Switzerland &middot; Vernier (On-site)",
-    "score": 10,
-    "domain": "linkedin.com",
-    "state": "blocked",
-    "note": "login",
-    "dur_s": 276
    }
   ]
  },
@@ -2916,24 +2893,24 @@
    "url": "https://ch.linkedin.com/jobs/view/business-aligned-specialist-at-ubs-4498731274",
    "lang": "en",
    "started": "2026-12-24T16:34:09",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T16:40:13",
+   "dur_min": 6.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "TAILORED",
    "engine": "claude",
-   "blocked": "",
-   "manual": false,
+   "blocked": "login",
+   "manual": true,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "agregador",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
-   "verify_ok": null
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
+   "verify_ok": false
   },
   {
    "row": 11388,
@@ -2943,15 +2920,15 @@
    "url": "https://www.jobup.ch/fr/emplois/detail/d2884e77-0395-4a8a-8bfa-f2b4e6ed03a9",
    "lang": "en",
    "started": "2026-12-24T16:34:05",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T16:39:24",
+   "dur_min": 5.3,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "directo",
@@ -2959,7 +2936,7 @@
    "files_total": 4,
    "required_missing": 1,
    "needs_approval": 1,
-   "avisos": 6,
+   "avisos": 5,
    "verify_ok": false
   },
   {
