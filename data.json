@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-24T14:18:10",
+ "generated": "2026-12-24T14:24:09",
  "kpis": {
   "runs": 236,
-  "done": 225,
+  "done": 226,
   "ok": 97,
-  "ok_pct": 43.1,
+  "ok_pct": 42.9,
   "applied": 74,
-  "blocked": 106,
-  "manual": 30,
-  "manual_pct": 13.3,
+  "blocked": 107,
+  "manual": 31,
+  "manual_pct": 13.7,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
@@ -23,14 +23,14 @@
    "d7": 0.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": false,
-   "n_pairs": 243,
+   "stale": true,
+   "n_pairs": 245,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.88,
-   "tokens_per_cand_m": 0.48
+   "mean_h5": 2.86,
+   "tokens_per_cand_m": 0.47
   }
  },
  "per_day": [
@@ -130,7 +130,7 @@
    "runs": 9,
    "ok": 2,
    "applied": 1,
-   "blocked": 6
+   "blocked": 7
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 23
+   "n": 24
   },
   {
    "reason": "otro",
@@ -234,7 +234,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 9,
     "cards": [
      {
       "row": 10451,
@@ -242,19 +249,11 @@
       "title": "Manager Asset Management Audit",
       "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
       "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-24T10:21:20",
+      "note": "login",
+      "ts": "2026-12-24T14:20:51",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 8,
-    "cards": [
+     },
      {
       "row": 11405,
       "company": "Raiffeisenbank Züri-Unterland",
@@ -1810,6 +1809,17 @@
     "count": 93,
     "cards": [
      {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-24T14:21:18",
+      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
+     },
+     {
       "row": 11401,
       "company": "SpeciTec SA",
       "title": "Project Manager / Business Analyst - Implementation of Banking Software",
@@ -1852,17 +1862,6 @@
       "ts": "2026-12-24T12:48:19",
       "cv_pdf": "https://drive.google.com/file/d/1cHk5sIg8RG4TYCObd7o9NZnoU9rUQy5d/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1KnQYE99dkrIizP_vvU4CkmYKxoOXVAMX/view?usp=drivesdk"
-     },
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-24T12:45:35",
-      "cv_pdf": "https://drive.google.com/file/d/1ZwhKIybQZULvnW5bhI6qAQjlhPvWPE4p/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1XGJ055Hhc49ur_BLPirfrdD4oeQBnDVm/view?usp=drivesdk"
      },
      {
       "row": 11407,
@@ -2729,10 +2728,10 @@
    "runs": 203,
    "runs_today": 9,
    "last": {
-    "row": 11405,
-    "company": "Raiffeisenbank Züri-Unterland",
-    "title": "Mitarbeiter Geldwäschereibekämpfung / Compliance (w/m/d)",
-    "started": "2026-12-24T14:05:02",
+    "row": 11395,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+    "started": "2026-12-24T14:21:18",
     "applied": false
    },
    "limit": {
@@ -2902,6 +2901,60 @@
   ]
  },
  "runs": [
+  {
+   "row": 11395,
+   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
+   "company": "Banque Pictet & Cie SA",
+   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+   "lang": "en",
+   "started": "2026-12-24T14:21:18",
+   "finished": "2026-12-24T14:23:20",
+   "dur_min": 2.0,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
+   "row": 10451,
+   "folder": "10451_ey-suisse-manager-asset-management-audit",
+   "company": "EY Suisse",
+   "title": "Manager Asset Management Audit",
+   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+   "lang": "en",
+   "started": "2026-12-24T14:20:51",
+   "finished": "2026-12-24T14:23:16",
+   "dur_min": 2.4,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "IN PROGRESS",
+   "engine": "claude",
+   "blocked": "login",
+   "manual": true,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11405,
    "folder": "11405_raiffeisenbank-zuri-unterland-mitarbeite",
@@ -3090,60 +3143,6 @@
    "needs_approval": 2,
    "avisos": 7,
    "verify_ok": false
-  },
-  {
-   "row": 11395,
-   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
-   "company": "Banque Pictet & Cie SA",
-   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-   "lang": "en",
-   "started": "2026-12-24T12:45:35",
-   "finished": "2026-12-24T12:47:45",
-   "dur_min": 2.2,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 4,
-   "verify_ok": false
-  },
-  {
-   "row": 10451,
-   "folder": "10451_ey-suisse-manager-asset-management-audit",
-   "company": "EY Suisse",
-   "title": "Manager Asset Management Audit",
-   "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
-   "lang": "en",
-   "started": "2026-12-24T10:21:20",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "directo",
-   "files_verified": 2,
-   "files_total": 2,
-   "required_missing": 1,
-   "needs_approval": 1,
-   "avisos": 7,
-   "verify_ok": true
   },
   {
    "row": 11407,
