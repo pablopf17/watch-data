@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:06:13",
+ "generated": "2026-12-24T14:12:11",
  "kpis": {
   "runs": 236,
   "done": 223,
@@ -19,7 +19,7 @@
   "retries": 2,
   "queue_pending": 6,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 4.0,
    "d7": 0.0,
    "h5_reset": "2026-12-24T16:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
@@ -243,7 +243,7 @@
       "url": "https://www.jobs.ch/en/vacancies/detail/a36f850e-5f08-41a1-8927-46e951fe1f21/",
       "score": 8,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T14:06:13"
+      "ts": "2026-12-24T14:12:11"
      },
      {
       "row": 11405,
