@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-24T21:37:09",
+ "generated": "2026-12-24T21:43:08",
  "kpis": {
   "runs": 244,
-  "done": 232,
-  "ok": 99,
-  "ok_pct": 42.7,
+  "done": 233,
+  "ok": 100,
+  "ok_pct": 42.9,
   "applied": 76,
-  "blocked": 111,
+  "blocked": 110,
   "manual": 34,
-  "manual_pct": 14.7,
+  "manual_pct": 14.6,
   "median_min": 4.4,
-  "median_min_ok": 5.8,
+  "median_min_ok": 5.9,
   "median_min_applied": 7.0,
-  "p90_min": 19.0,
+  "p90_min": 18.9,
   "per_hour": 5.08,
   "median_gap_min": 11.8,
   "last_24h": 17,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 5.0,
-   "d7": 1.0,
+   "h5": 6.0,
+   "d7": 2.0,
    "h5_reset": "2026-12-24T21:40:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": false,
-   "n_pairs": 266,
+   "stale": true,
+   "n_pairs": 267,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.68,
+   "mean_h5": 2.67,
    "tokens_per_cand_m": 0.44
   }
  },
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-24",
    "runs": 17,
-   "ok": 4,
+   "ok": 5,
    "applied": 3,
    "blocked": 11
   }
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 64
+   "n": 63
   },
   {
    "reason": "login / cuenta",
@@ -167,24 +167,34 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 1,
     "cards": [
      {
-      "row": 11444,
-      "company": "Swissquote Bank SA",
-      "title": "Senior ALM Risk Reporting Analyst",
-      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-      "score": 8,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-24T21:37:09"
-     },
+      "row": 11398,
+      "company": "Grant Thornton Advisory AG",
+      "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+      "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-24T21:42:52",
+      "cv_pdf": "https://drive.google.com/file/d/1Gv5EID5fYAHUDH7gh6FtIfUSDOxuj3ct/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hfKbiYrmeR_w0ZyVfzeD-U1NGm-uCxYf/view?usp=drivesdk"
+     }
+    ],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 14,
+    "cards": [
      {
       "row": 11433,
       "company": "",
       "title": "Compliance Officer (Trust/Fiduciary)",
       "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "5 avisos",
       "ts": "2026-12-24T21:35:03",
       "cv_pdf": "https://drive.google.com/file/d/1xdjzA7G6Ht0YBwsMEAe2uFJ7-u1leRkI/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1SnO169lMoKQJFB0gnRbzm9TYu3l7Tp2S/view?usp=drivesdk"
@@ -195,19 +205,11 @@
       "title": "Senior ALM Risk Reporting Analyst",
       "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "8 avisos",
       "ts": "2026-12-24T21:31:39",
       "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
-    "cards": [
+     },
      {
       "row": 11408,
       "company": "Kantonale Verwaltung Zürich",
@@ -1826,7 +1828,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 94,
+    "count": 93,
     "cards": [
      {
       "row": 11480,
@@ -1876,17 +1878,6 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-12-24T14:21:18"
-     },
-     {
-      "row": 11398,
-      "company": "Grant Thornton Advisory AG",
-      "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-      "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-24T12:50:28",
-      "cv_pdf": "https://drive.google.com/file/d/1Gv5EID5fYAHUDH7gh6FtIfUSDOxuj3ct/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1hfKbiYrmeR_w0ZyVfzeD-U1NGm-uCxYf/view?usp=drivesdk"
      },
      {
       "row": 11407,
@@ -2753,10 +2744,10 @@
    "runs": 211,
    "runs_today": 17,
    "last": {
-    "row": 11433,
-    "company": "",
-    "title": "Compliance Officer (Trust/Fiduciary)",
-    "started": "2026-12-24T21:35:03",
+    "row": 11398,
+    "company": "Grant Thornton Advisory AG",
+    "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+    "started": "2026-12-24T21:42:52",
     "applied": false
    },
    "limit": {
@@ -2807,25 +2798,12 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11444,
-   "company": "Swissquote Bank SA",
-   "title": "Senior ALM Risk Reporting Analyst",
-   "score": 8,
-   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-   "domain": "jobagent.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-24T21:31:08+01:00",
-   "pid": 10388,
-   "lane": 0
-  },
+  "running": null,
   "pending": 0,
   "counters": {
    "pending": 0,
    "sent": 0,
-   "review": 0,
+   "review": 2,
    "blocked": 2,
    "errors": 0,
    "skipped": 0,
@@ -2840,6 +2818,28 @@
   },
   "next": [],
   "last": [
+   {
+    "ts": "2026-12-24T21:41:29+01:00",
+    "row": 11444,
+    "company": "Swissquote Bank SA",
+    "title": "Senior ALM Risk Reporting Analyst",
+    "score": 8,
+    "domain": "jobagent.ch",
+    "state": "review",
+    "note": "8 avisos",
+    "dur_s": 621
+   },
+   {
+    "ts": "2026-12-24T21:37:14+01:00",
+    "row": 11433,
+    "company": "",
+    "title": "Compliance Officer (Trust/Fiduciary)",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "review",
+    "note": "5 avisos",
+    "dur_s": 171
+   },
    {
     "ts": "2026-12-24T21:34:23+01:00",
     "row": 11480,
@@ -2872,32 +2872,37 @@
     "state": "review",
     "note": "7 avisos",
     "dur_s": 558
-   },
-   {
-    "ts": "2026-12-24T20:21:56+01:00",
-    "row": 11433,
-    "company": "",
-    "title": "Compliance Officer (Trust/Fiduciary)",
-    "score": 7,
-    "domain": "job-room.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 207
-   },
-   {
-    "ts": "2026-12-24T20:18:28+01:00",
-    "row": 11480,
-    "company": "Citibank (Switzerland) AG",
-    "title": "Wealth Credit Services Senior Analyst",
-    "score": 8,
-    "domain": "jobagent.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 204
    }
   ]
  },
  "runs": [
+  {
+   "row": 11398,
+   "folder": "11398_grant-thornton-advisory-ag-senior-consul",
+   "company": "Grant Thornton Advisory AG",
+   "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+   "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
+   "lang": "en",
+   "started": "2026-12-24T21:42:52",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11433,
    "folder": "11433_compliance-officer-trust-fiduciary",
@@ -2906,10 +2911,10 @@
    "url": "https://www.job-room.ch/job-search/ecf8328a-935b-4972-a368-957ee350a307",
    "lang": "fr",
    "started": "2026-12-24T21:35:03",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T21:37:13",
+   "dur_min": 2.2,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
@@ -2960,23 +2965,23 @@
    "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
    "lang": "en",
    "started": "2026-12-24T21:31:39",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-24T21:41:28",
+   "dur_min": 9.8,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
-   "apply_path": "linkedin_external",
+   "apply_path": "agregador",
    "files_verified": 0,
    "files_total": 2,
-   "required_missing": 2,
+   "required_missing": 1,
    "needs_approval": 2,
-   "avisos": 7,
+   "avisos": 8,
    "verify_ok": false
   },
   {
@@ -3301,33 +3306,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 10,
-   "verify_ok": false
-  },
-  {
-   "row": 11398,
-   "folder": "11398_grant-thornton-advisory-ag-senior-consul",
-   "company": "Grant Thornton Advisory AG",
-   "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-   "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
-   "lang": "en",
-   "started": "2026-12-24T12:50:28",
-   "finished": "2026-12-24T12:53:15",
-   "dur_min": 2.8,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 5,
    "verify_ok": false
   },
   {
