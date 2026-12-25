@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:43:11",
+ "generated": "2026-12-25T06:07:59",
  "kpis": {
   "runs": 244,
   "done": 234,
@@ -2741,7 +2741,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 211,
-   "runs_today": 17,
+   "runs_today": 0,
    "last": {
     "row": 11444,
     "company": "Swissquote Bank SA",
