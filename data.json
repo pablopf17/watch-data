@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-25T08:44:09",
+ "generated": "2026-12-25T09:44:11",
  "kpis": {
   "runs": 244,
-  "done": 233,
+  "done": 232,
   "ok": 100,
-  "ok_pct": 42.9,
+  "ok_pct": 43.1,
   "applied": 76,
-  "blocked": 110,
+  "blocked": 109,
   "manual": 34,
-  "manual_pct": 14.6,
+  "manual_pct": 14.7,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.0,
-  "p90_min": 18.9,
+  "p90_min": 19.0,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
   "last_24h": 17,
@@ -120,17 +120,17 @@
   },
   {
    "d": "2026-12-24",
-   "runs": 16,
+   "runs": 15,
    "ok": 5,
    "applied": 3,
-   "blocked": 10
+   "blocked": 9
   },
   {
    "d": "2026-12-25",
-   "runs": 1,
+   "runs": 2,
    "ok": 0,
    "applied": 0,
-   "blocked": 1
+   "blocked": 2
   }
  ],
  "blockers": [
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 16
+   "n": 15
   },
   {
    "reason": "captcha",
@@ -167,8 +167,19 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 2,
     "cards": [
+     {
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-25T09:41:00",
+      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -186,7 +197,7 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 14,
+    "count": 13,
     "cards": [
      {
       "row": 11444,
@@ -264,17 +275,6 @@
       "ts": "2026-12-24T15:15:26",
       "cv_pdf": "https://drive.google.com/file/d/1c0SHx56XwS_wrN6wVEJnQTDp8pKwbIQZ/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1zJXtjm0Ge_kCCTUsTpdnu1yoz_l8qaSx/view?usp=drivesdk"
-     },
-     {
-      "row": 11399,
-      "company": "CERN European Organization for Nuclear Research",
-      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-      "score": "",
-      "note": "declaracion",
-      "ts": "2026-12-24T12:45:40",
-      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
      },
      {
       "row": 8142,
@@ -2742,12 +2742,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 211,
-   "runs_today": 1,
+   "runs_today": 2,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-25T07:40:50",
+    "row": 11399,
+    "company": "CERN European Organization for Nuclear Research",
+    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+    "started": "2026-12-25T09:41:00",
     "applied": false
    },
    "limit": {
@@ -2876,6 +2876,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11399,
+   "folder": "11399_cern-european-organization-for-nuclear-r",
+   "company": "CERN European Organization for Nuclear Research",
+   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+   "lang": "en",
+   "started": "2026-12-25T09:41:00",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "declaracion",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 6,
+   "needs_approval": 2,
+   "avisos": 7,
+   "verify_ok": false
+  },
   {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
@@ -3306,33 +3333,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 10,
-   "verify_ok": false
-  },
-  {
-   "row": 11399,
-   "folder": "11399_cern-european-organization-for-nuclear-r",
-   "company": "CERN European Organization for Nuclear Research",
-   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-   "lang": "en",
-   "started": "2026-12-24T12:45:40",
-   "finished": "2026-12-24T12:49:53",
-   "dur_min": 4.2,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "declaracion",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 6,
-   "needs_approval": 2,
-   "avisos": 7,
    "verify_ok": false
   },
   {
