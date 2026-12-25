@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:28:19",
+ "generated": "2026-12-25T21:34:19",
  "kpis": {
   "runs": 245,
   "done": 233,
@@ -167,17 +167,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 4,
+    "count": 3,
     "cards": [
-     {
-      "row": 11498,
-      "company": "BDO AG",
-      "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
-      "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
-      "score": 10,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-25T21:28:19"
-     },
      {
       "row": 11399,
       "company": "CERN European Organization for Nuclear Research",
@@ -2818,20 +2809,7 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11498,
-   "company": "BDO AG",
-   "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
-   "score": 10,
-   "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
-   "domain": "jobup.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-25T21:15:17+01:00",
-   "pid": 35876,
-   "lane": 0
-  },
+  "running": null,
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2840,7 +2818,8 @@
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 0,
+   "timeout": 1
   },
   "config": {
    "max": 1,
@@ -2851,6 +2830,17 @@
   },
   "next": [],
   "last": [
+   {
+    "ts": "2026-12-25T21:30:18+01:00",
+    "row": 11498,
+    "company": "BDO AG",
+    "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
+    "score": 10,
+    "domain": "jobup.ch",
+    "state": "timeout",
+    "note": "sin cerrar en 900s",
+    "dur_s": null
+   },
    {
     "ts": "2026-12-25T20:30:28+01:00",
     "row": 11498,
@@ -2886,17 +2876,6 @@
    },
    {
     "ts": "2026-12-25T17:30:27+01:00",
-    "row": 11498,
-    "company": "BDO AG",
-    "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
-    "score": 10,
-    "domain": "jobup.ch",
-    "state": "timeout",
-    "note": "sin cerrar en 900s",
-    "dur_s": null
-   },
-   {
-    "ts": "2026-12-25T16:30:29+01:00",
     "row": 11498,
     "company": "BDO AG",
     "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
