@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-25T13:01:10",
+ "generated": "2026-12-25T13:31:09",
  "kpis": {
-  "runs": 244,
+  "runs": 245,
   "done": 232,
   "ok": 100,
   "ok_pct": 43.1,
@@ -13,9 +13,9 @@
   "median_min_ok": 5.9,
   "median_min_applied": 7.0,
   "p90_min": 19.0,
-  "per_hour": 5.04,
-  "median_gap_min": 11.9,
-  "last_24h": 17,
+  "per_hour": 5.0,
+  "median_gap_min": 12.0,
+  "last_24h": 18,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
@@ -127,7 +127,7 @@
   },
   {
    "d": "2026-12-25",
-   "runs": 2,
+   "runs": 3,
    "ok": 0,
    "applied": 0,
    "blocked": 2
@@ -160,27 +160,35 @@
    {
     "key": "backlog",
     "label": "📥 Backlog · listas para lanzar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "running",
+    "label": "🛠️ En curso / sin cerrar",
+    "count": 4,
     "cards": [
      {
       "row": 11498,
       "company": "BDO AG",
       "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
       "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
-      "score": "10",
-      "note": "listo para lanzar",
-      "ts": "2026-12-25",
+      "score": 10,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-25T13:31:09"
+     },
+     {
+      "row": 11498,
+      "company": "BDO AG",
+      "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
+      "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-25T13:30:47",
       "cv_pdf": "https://drive.google.com/file/d/1noPfPKpezzJbTLCpYKkhb8ctQ1gE4Psl/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/16WASvhxm_SdmR62Fw9B00OoI_EKgCtpj/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "running",
-    "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
-    "cards": [
+     },
      {
       "row": 11399,
       "company": "CERN European Organization for Nuclear Research",
@@ -2753,13 +2761,13 @@
    "label": "Claude",
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
-   "runs": 211,
-   "runs_today": 2,
+   "runs": 212,
+   "runs_today": 3,
    "last": {
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "started": "2026-12-25T09:41:00",
+    "row": 11498,
+    "company": "BDO AG",
+    "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
+    "started": "2026-12-25T13:30:47",
     "applied": false
    },
    "limit": {
@@ -2810,7 +2818,20 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11498,
+   "company": "BDO AG",
+   "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
+   "score": 10,
+   "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
+   "domain": "jobup.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-25T13:30:08+01:00",
+   "pid": 20228,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2819,8 +2840,7 @@
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0,
-   "timeout": 1
+   "login_blocked": 0
   },
   "config": {
    "max": 1,
@@ -2889,6 +2909,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11498,
+   "folder": "11498_bdo-ag-regulatory-compliance-senior-assi",
+   "company": "BDO AG",
+   "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
+   "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
+   "lang": "fr",
+   "started": "2026-12-25T13:30:47",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 0,
+   "required_missing": 0,
+   "needs_approval": 0,
+   "avisos": 0,
+   "verify_ok": null
+  },
   {
    "row": 11399,
    "folder": "11399_cern-european-organization-for-nuclear-r",
