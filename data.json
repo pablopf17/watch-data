@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:18:20",
+ "generated": "2026-12-25T17:24:19",
  "kpis": {
   "runs": 245,
   "done": 233,
@@ -176,7 +176,7 @@
       "url": "https://www.jobup.ch/fr/emplois/detail/14c522e0-9643-49e8-a9a0-b750fc258a22",
       "score": 10,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-25T17:18:20"
+      "ts": "2026-12-25T17:24:19"
      },
      {
       "row": 11399,
