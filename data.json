@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:11:07",
+ "generated": "2026-12-26T06:28:26",
  "kpis": {
   "runs": 245,
   "done": 233,
@@ -2753,7 +2753,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 212,
-   "runs_today": 3,
+   "runs_today": 0,
    "last": {
     "row": 11498,
     "company": "BDO AG",
