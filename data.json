@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-26T07:15:52",
+ "generated": "2026-12-26T07:21:53",
  "kpis": {
   "runs": 245,
-  "done": 233,
+  "done": 232,
   "ok": 100,
-  "ok_pct": 42.9,
+  "ok_pct": 43.1,
   "applied": 76,
-  "blocked": 110,
+  "blocked": 109,
   "manual": 35,
-  "manual_pct": 15.0,
+  "manual_pct": 15.1,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.0,
-  "p90_min": 18.9,
-  "per_hour": 5.04,
-  "median_gap_min": 11.9,
-  "last_24h": 3,
+  "p90_min": 19.0,
+  "per_hour": 5.0,
+  "median_gap_min": 12.0,
+  "last_24h": 4,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
@@ -23,7 +23,7 @@
    "d7": 2.0,
    "h5_reset": "2026-12-26T11:00:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 274,
    "cross": 1,
    "median_h5": 1.0,
@@ -113,10 +113,10 @@
   },
   {
    "d": "2026-12-24",
-   "runs": 15,
+   "runs": 14,
    "ok": 5,
    "applied": 3,
-   "blocked": 9
+   "blocked": 8
   },
   {
    "d": "2026-12-25",
@@ -127,16 +127,16 @@
   },
   {
    "d": "2026-12-26",
-   "runs": 1,
+   "runs": 2,
    "ok": 0,
    "applied": 0,
-   "blocked": 1
+   "blocked": 2
   }
  ],
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 63
+   "n": 62
   },
   {
    "reason": "login / cuenta",
@@ -1842,6 +1842,15 @@
     "count": 93,
     "cards": [
      {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-12-26T07:21:38"
+     },
+     {
       "row": 11393,
       "company": "Banque Pictet & Cie SA",
       "title": "Compliance Officer",
@@ -1880,15 +1889,6 @@
       "ts": "2026-12-24T19:00:48",
       "cv_pdf": "https://drive.google.com/file/d/1WqdrHFwfdyC7vB4KrrtscoQCfcmmgyCa/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1hA27zhY9hte_5xvlMhFnQIXJJJ1kMZoI/view?usp=drivesdk"
-     },
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": "",
-      "note": "no disponible",
-      "ts": "2026-12-24T14:21:18"
      },
      {
       "row": 11407,
@@ -2753,12 +2753,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 212,
-   "runs_today": 1,
+   "runs_today": 2,
    "last": {
-    "row": 11498,
-    "company": "BDO AG",
-    "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
-    "started": "2026-12-26T07:01:27",
+    "row": 11395,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+    "started": "2026-12-26T07:21:38",
     "applied": false
    },
    "limit": {
@@ -2887,6 +2887,33 @@
   ]
  },
  "runs": [
+  {
+   "row": 11395,
+   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
+   "company": "Banque Pictet & Cie SA",
+   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+   "lang": "en",
+   "started": "2026-12-26T07:21:38",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 4,
+   "verify_ok": false
+  },
   {
    "row": 11498,
    "folder": "11498_bdo-ag-regulatory-compliance-senior-assi",
@@ -3317,33 +3344,6 @@
    "required_missing": 0,
    "needs_approval": 0,
    "avisos": 6,
-   "verify_ok": false
-  },
-  {
-   "row": 11395,
-   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
-   "company": "Banque Pictet & Cie SA",
-   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-   "lang": "en",
-   "started": "2026-12-24T14:21:18",
-   "finished": "2026-12-24T14:23:20",
-   "dur_min": 2.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 4,
    "verify_ok": false
   },
   {
