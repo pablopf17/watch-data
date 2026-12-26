@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:31:00",
+ "generated": "2026-12-26T16:49:01",
  "kpis": {
   "runs": 246,
   "done": 236,
@@ -2828,7 +2828,7 @@
    "blocked": 1,
    "errors": 0,
    "skipped": 0,
-   "login_blocked": 0
+   "login_blocked": 1
   },
   "config": {
    "max": 1,
