@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-26T07:51:52",
+ "generated": "2026-12-26T07:57:52",
  "kpis": {
   "runs": 245,
-  "done": 233,
-  "ok": 99,
-  "ok_pct": 42.5,
+  "done": 234,
+  "ok": 100,
+  "ok_pct": 42.7,
   "applied": 78,
   "blocked": 111,
   "manual": 36,
-  "manual_pct": 15.5,
+  "manual_pct": 15.4,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
@@ -19,17 +19,17 @@
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 3.0,
+   "h5": 5.0,
    "d7": 2.0,
    "h5_reset": "2026-12-26T11:00:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 280,
+   "n_pairs": 282,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.56,
+   "mean_h5": 2.55,
    "tokens_per_cand_m": 0.42
   }
  },
@@ -128,7 +128,7 @@
   {
    "d": "2026-12-26",
    "runs": 9,
-   "ok": 1,
+   "ok": 2,
    "applied": 2,
    "blocked": 7
   }
@@ -167,7 +167,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 2,
+    "count": 1,
     "cards": [
      {
       "row": 11399,
@@ -179,17 +179,6 @@
       "ts": "2026-12-26T07:49:08",
       "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
-     },
-     {
-      "row": 11444,
-      "company": "Swissquote Bank SA",
-      "title": "Senior ALM Risk Reporting Analyst",
-      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-26T07:44:02",
-      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -197,7 +186,7 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 12,
+    "count": 13,
     "cards": [
      {
       "row": 10451,
@@ -209,6 +198,17 @@
       "ts": "2026-12-26T07:45:15",
       "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
+     },
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": "",
+      "note": "10 avisos",
+      "ts": "2026-12-26T07:44:02",
+      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
      },
      {
       "row": 11480,
@@ -1842,6 +1842,15 @@
     "count": 93,
     "cards": [
      {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-12-26T07:53:06"
+     },
+     {
       "row": 11393,
       "company": "Banque Pictet & Cie SA",
       "title": "Compliance Officer",
@@ -1869,15 +1878,6 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-12-26T07:41:20"
-     },
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": "",
-      "note": "no disponible",
-      "ts": "2026-12-26T07:21:38"
      },
      {
       "row": 11401,
@@ -2755,10 +2755,10 @@
    "runs": 212,
    "runs_today": 9,
    "last": {
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "started": "2026-12-26T07:49:08",
+    "row": 11395,
+    "company": "Banque Pictet & Cie SA",
+    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+    "started": "2026-12-26T07:53:06",
     "applied": false
    },
    "limit": {
@@ -2888,6 +2888,33 @@
  },
  "runs": [
   {
+   "row": 11395,
+   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
+   "company": "Banque Pictet & Cie SA",
+   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+   "lang": "en",
+   "started": "2026-12-26T07:53:06",
+   "finished": "2026-12-26T07:54:52",
+   "dur_min": 1.8,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 5,
+   "verify_ok": false
+  },
+  {
    "row": 11399,
    "folder": "11399_cern-european-organization-for-nuclear-r",
    "company": "CERN European Organization for Nuclear Research",
@@ -2949,23 +2976,23 @@
    "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
    "lang": "en",
    "started": "2026-12-26T07:44:02",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-26T07:52:38",
+   "dur_min": 8.6,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
    "apply_path": "intermedio",
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 1,
-   "needs_approval": 2,
-   "avisos": 7,
+   "needs_approval": 1,
+   "avisos": 10,
    "verify_ok": false
   },
   {
@@ -3074,33 +3101,6 @@
    "required_missing": 1,
    "needs_approval": 0,
    "avisos": 7,
-   "verify_ok": false
-  },
-  {
-   "row": 11395,
-   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
-   "company": "Banque Pictet & Cie SA",
-   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-   "lang": "en",
-   "started": "2026-12-26T07:21:38",
-   "finished": "2026-12-26T07:22:38",
-   "dur_min": 1.0,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "UNAVAILABLE",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 5,
    "verify_ok": false
   },
   {
