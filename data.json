@@ -1,39 +1,46 @@
 {
- "generated": "2026-12-26T07:45:52",
+ "generated": "2026-12-26T07:51:52",
  "kpis": {
   "runs": 245,
-  "done": 232,
+  "done": 233,
   "ok": 99,
-  "ok_pct": 42.7,
+  "ok_pct": 42.5,
   "applied": 78,
-  "blocked": 110,
-  "manual": 35,
-  "manual_pct": 15.1,
+  "blocked": 111,
+  "manual": 36,
+  "manual_pct": 15.5,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
-  "p90_min": 19.4,
+  "p90_min": 19.3,
   "per_hour": 5.04,
   "median_gap_min": 11.9,
   "last_24h": 9,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 1.0,
+   "h5": 3.0,
    "d7": 2.0,
    "h5_reset": "2026-12-26T11:00:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 279,
+   "n_pairs": 280,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
    "mean_h5": 2.56,
-   "tokens_per_cand_m": 0.43
+   "tokens_per_cand_m": 0.42
   }
  },
  "per_day": [
+  {
+   "d": "2026-11-17",
+   "runs": 8,
+   "ok": 2,
+   "applied": 1,
+   "blocked": 6
+  },
   {
    "d": "2026-11-18",
    "runs": 1,
@@ -119,18 +126,11 @@
    "blocked": 5
   },
   {
-   "d": "2026-12-25",
-   "runs": 1,
-   "ok": 0,
-   "applied": 0,
-   "blocked": 1
-  },
-  {
    "d": "2026-12-26",
-   "runs": 8,
+   "runs": 9,
    "ok": 1,
    "applied": 2,
-   "blocked": 6
+   "blocked": 7
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 27
+   "n": 28
   },
   {
    "reason": "otro",
@@ -167,18 +167,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 2,
     "cards": [
      {
-      "row": 10451,
-      "company": "EY Suisse",
-      "title": "Manager Asset Management Audit",
-      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
       "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-26T07:45:15",
-      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
+      "note": "running · sin cerrar",
+      "ts": "2026-12-26T07:49:08",
+      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
      },
      {
       "row": 11444,
@@ -186,21 +186,10 @@
       "title": "Senior ALM Risk Reporting Analyst",
       "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
       "score": "",
-      "note": "starting · sin cerrar",
+      "note": "running · sin cerrar",
       "ts": "2026-12-26T07:44:02",
       "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
-     },
-     {
-      "row": 11399,
-      "company": "CERN European Organization for Nuclear Research",
-      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-      "score": "",
-      "note": "starting · sin cerrar",
-      "ts": "2026-12-25T09:41:00",
-      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -208,8 +197,19 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 11,
+    "count": 12,
     "cards": [
+     {
+      "row": 10451,
+      "company": "EY Suisse",
+      "title": "Manager Asset Management Audit",
+      "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
+      "score": "",
+      "note": "login",
+      "ts": "2026-12-26T07:45:15",
+      "cv_pdf": "https://drive.google.com/file/d/1YmpwCA7QAn3QNKQpBs2QlrpBIrgP-vuO/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1J4Riz9XnaooflT1SAfYeBaagJxa8IMMz/view?usp=drivesdk"
+     },
      {
       "row": 11480,
       "company": "Citibank (Switzerland) AG",
@@ -2753,12 +2753,12 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 212,
-   "runs_today": 8,
+   "runs_today": 9,
    "last": {
-    "row": 10451,
-    "company": "EY Suisse",
-    "title": "Manager Asset Management Audit",
-    "started": "2026-12-26T07:45:15",
+    "row": 11399,
+    "company": "CERN European Organization for Nuclear Research",
+    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+    "started": "2026-12-26T07:49:08",
     "applied": false
    },
    "limit": {
@@ -2888,6 +2888,33 @@
  },
  "runs": [
   {
+   "row": 11399,
+   "folder": "11399_cern-european-organization-for-nuclear-r",
+   "company": "CERN European Organization for Nuclear Research",
+   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+   "lang": "en",
+   "started": "2026-12-26T07:49:08",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "PENDING APPROVAL",
+   "engine": "claude",
+   "blocked": "declaracion",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": true,
+   "apply_path": "agregador",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 6,
+   "needs_approval": 2,
+   "avisos": 7,
+   "verify_ok": false
+  },
+  {
    "row": 10451,
    "folder": "10451_ey-suisse-manager-asset-management-audit",
    "company": "EY Suisse",
@@ -2895,10 +2922,10 @@
    "url": "https://careers.ey.com/ey/job/Grand-Lancy-Geneva-Manager-Asset-Management-Audit-1212/1459801133/",
    "lang": "en",
    "started": "2026-12-26T07:45:15",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-26T07:48:47",
+   "dur_min": 3.5,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "login",
@@ -2909,7 +2936,7 @@
    "apply_path": "directo",
    "files_verified": 0,
    "files_total": 2,
-   "required_missing": 3,
+   "required_missing": 4,
    "needs_approval": 1,
    "avisos": 5,
    "verify_ok": false
@@ -2924,7 +2951,7 @@
    "started": "2026-12-26T07:44:02",
    "finished": null,
    "dur_min": null,
-   "phase": "starting",
+   "phase": "running",
    "status": "",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
@@ -3101,33 +3128,6 @@
    "required_missing": 2,
    "needs_approval": 0,
    "avisos": 9,
-   "verify_ok": false
-  },
-  {
-   "row": 11399,
-   "folder": "11399_cern-european-organization-for-nuclear-r",
-   "company": "CERN European Organization for Nuclear Research",
-   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-   "lang": "en",
-   "started": "2026-12-25T09:41:00",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "declaracion",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": true,
-   "apply_path": "agregador",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 6,
-   "needs_approval": 2,
-   "avisos": 7,
    "verify_ok": false
   },
   {
