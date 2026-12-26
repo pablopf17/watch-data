@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-26T16:00:47",
+ "generated": "2026-12-26T16:06:46",
  "kpis": {
   "runs": 246,
   "done": 236,
   "ok": 101,
   "ok_pct": 42.8,
   "applied": 78,
-  "blocked": 111,
-  "manual": 36,
-  "manual_pct": 15.3,
+  "blocked": 112,
+  "manual": 37,
+  "manual_pct": 15.7,
   "median_min": 4.4,
   "median_min_ok": 6.0,
   "median_min_applied": 7.6,
@@ -23,13 +23,13 @@
    "d7": 2.0,
    "h5_reset": "2026-12-26T16:30:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 284,
+   "stale": false,
+   "n_pairs": 285,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.54,
+   "mean_h5": 2.53,
    "tokens_per_cand_m": 0.42
   }
  },
@@ -130,7 +130,7 @@
    "runs": 10,
    "ok": 3,
    "applied": 2,
-   "blocked": 6
+   "blocked": 7
   }
  ],
  "blockers": [
@@ -140,7 +140,7 @@
   },
   {
    "reason": "login / cuenta",
-   "n": 28
+   "n": 29
   },
   {
    "reason": "otro",
@@ -167,25 +167,26 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 15,
     "cards": [
      {
       "row": 11499,
       "company": "",
       "title": "Business Analyst Finance & Achats - CDI à 100%",
       "url": "https://www.job-room.ch/job-search/0a33a286-0b7a-4fc4-9982-5e7065533473",
-      "score": 7,
-      "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-26T16:00:47"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 14,
-    "cards": [
+      "score": "",
+      "note": "login",
+      "ts": "2026-12-26T16:00:59",
+      "cv_pdf": "https://drive.google.com/file/d/1CVnHqj0fMaMnXWOcwGhF8sQ-khNEojA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1dYRTY2UJhQvQ7xDaTEFlUvOlyMQLnf-z/view?usp=drivesdk"
+     },
      {
       "row": 11399,
       "company": "CERN European Organization for Nuclear Research",
@@ -1848,19 +1849,8 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 94,
+    "count": 93,
     "cards": [
-     {
-      "row": 11499,
-      "company": "",
-      "title": "Business Analyst Finance & Achats - CDI à 100%",
-      "url": "https://www.job-room.ch/job-search/0a33a286-0b7a-4fc4-9982-5e7065533473",
-      "score": "",
-      "note": "sin formulario",
-      "ts": "2026-12-26T12:31:13",
-      "cv_pdf": "https://drive.google.com/file/d/1CVnHqj0fMaMnXWOcwGhF8sQ-khNEojA6/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1dYRTY2UJhQvQ7xDaTEFlUvOlyMQLnf-z/view?usp=drivesdk"
-     },
      {
       "row": 11395,
       "company": "Banque Pictet & Cie SA",
@@ -2778,7 +2768,7 @@
     "row": 11499,
     "company": "",
     "title": "Business Analyst Finance & Achats - CDI à 100%",
-    "started": "2026-12-26T12:31:13",
+    "started": "2026-12-26T16:00:59",
     "applied": false
    },
    "limit": {
@@ -2829,26 +2819,13 @@
  ],
  "queue": {
   "exists": true,
-  "running": {
-   "row": 11499,
-   "company": "",
-   "title": "Business Analyst Finance & Achats - CDI à 100%",
-   "score": 7,
-   "url": "https://www.job-room.ch/job-search/0a33a286-0b7a-4fc4-9982-5e7065533473",
-   "domain": "job-room.ch",
-   "status": "TAILORED",
-   "state": "running",
-   "note": "",
-   "started": "2026-12-26T16:00:45+01:00",
-   "pid": 7756,
-   "lane": 0
-  },
+  "running": null,
   "pending": 0,
   "counters": {
    "pending": 0,
    "sent": 0,
    "review": 0,
-   "blocked": 0,
+   "blocked": 1,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2862,6 +2839,17 @@
   },
   "next": [],
   "last": [
+   {
+    "ts": "2026-12-26T16:04:39+01:00",
+    "row": 11499,
+    "company": "",
+    "title": "Business Analyst Finance & Achats - CDI à 100%",
+    "score": 7,
+    "domain": "job-room.ch",
+    "state": "blocked",
+    "note": "login",
+    "dur_s": 234
+   },
    {
     "ts": "2026-12-26T12:39:32+01:00",
     "row": 11499,
@@ -2905,17 +2893,6 @@
     "state": "sent",
     "note": "enviada (tracker)",
     "dur_s": null
-   },
-   {
-    "ts": "2026-12-25T19:30:29+01:00",
-    "row": 11498,
-    "company": "BDO AG",
-    "title": "Regulatory & Compliance Senior Assistant (Consultant) (f/h/d) 80-100%",
-    "score": 10,
-    "domain": "jobup.ch",
-    "state": "sent",
-    "note": "enviada (tracker)",
-    "dur_s": null
    }
   ]
  },
@@ -2927,24 +2904,24 @@
    "title": "Business Analyst Finance & Achats - CDI à 100%",
    "url": "https://www.job-room.ch/job-search/0a33a286-0b7a-4fc4-9982-5e7065533473",
    "lang": "fr",
-   "started": "2026-12-26T12:31:13",
-   "finished": "2026-12-26T12:39:30",
-   "dur_min": 8.3,
+   "started": "2026-12-26T16:00:59",
+   "finished": "2026-12-26T16:04:38",
+   "dur_min": 3.6,
    "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "TAILORED",
+   "status": "PENDIENTE APROBACION CON AVISOS",
+   "status_at_start": "IN PROGRESS",
    "engine": "claude",
-   "blocked": "",
-   "manual": false,
+   "blocked": "login",
+   "manual": true,
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "agregador",
    "files_verified": 0,
-   "files_total": 0,
-   "required_missing": 0,
-   "needs_approval": 0,
-   "avisos": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 6,
    "verify_ok": false
   },
   {
