@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-26T07:57:52",
+ "generated": "2026-12-26T08:03:52",
  "kpis": {
   "runs": 245,
-  "done": 234,
-  "ok": 100,
-  "ok_pct": 42.7,
+  "done": 235,
+  "ok": 101,
+  "ok_pct": 43.0,
   "applied": 78,
   "blocked": 111,
   "manual": 36,
-  "manual_pct": 15.4,
+  "manual_pct": 15.3,
   "median_min": 4.4,
-  "median_min_ok": 5.9,
+  "median_min_ok": 6.0,
   "median_min_applied": 7.6,
   "p90_min": 19.3,
   "per_hour": 5.04,
@@ -24,7 +24,7 @@
    "h5_reset": "2026-12-26T11:00:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 282,
+   "n_pairs": 283,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-26",
    "runs": 9,
-   "ok": 2,
+   "ok": 3,
    "applied": 2,
-   "blocked": 7
+   "blocked": 6
   }
  ],
  "blockers": [
@@ -167,7 +167,14 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
+    "count": 0,
+    "cards": [],
+    "more": 0
+   },
+   {
+    "key": "review",
+    "label": "🟠 Revisión · necesitan a Pablo",
+    "count": 14,
     "cards": [
      {
       "row": 11399,
@@ -175,19 +182,11 @@
       "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
       "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
       "score": "",
-      "note": "running · sin cerrar",
+      "note": "12 avisos",
       "ts": "2026-12-26T07:49:08",
       "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
-     }
-    ],
-    "more": 0
-   },
-   {
-    "key": "review",
-    "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 13,
-    "cards": [
+     },
      {
       "row": 10451,
       "company": "EY Suisse",
@@ -2817,7 +2816,7 @@
    "review": 0,
    "blocked": 0,
    "errors": 0,
-   "skipped": 0,
+   "skipped": 1,
    "login_blocked": 0
   },
   "config": {
@@ -2922,23 +2921,23 @@
    "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
    "lang": "en",
    "started": "2026-12-26T07:49:08",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-26T07:58:17",
+   "dur_min": 9.2,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "declaracion",
+   "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
    "form_reached": true,
-   "apply_path": "agregador",
+   "apply_path": "intermedio",
    "files_verified": 0,
-   "files_total": 2,
+   "files_total": 4,
    "required_missing": 6,
-   "needs_approval": 2,
-   "avisos": 7,
+   "needs_approval": 1,
+   "avisos": 12,
    "verify_ok": false
   },
   {
