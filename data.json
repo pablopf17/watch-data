@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-26T16:25:10",
+ "generated": "2026-12-26T16:31:00",
  "kpis": {
   "runs": 246,
-  "done": 235,
+  "done": 236,
   "ok": 101,
-  "ok_pct": 43.0,
+  "ok_pct": 42.8,
   "applied": 78,
-  "blocked": 111,
+  "blocked": 112,
   "manual": 37,
   "manual_pct": 15.7,
   "median_min": 4.4,
@@ -24,12 +24,12 @@
    "h5_reset": "2026-12-26T16:30:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 287,
+   "n_pairs": 288,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.52,
+   "mean_h5": 2.51,
    "tokens_per_cand_m": 0.42
   }
  },
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 62
+   "n": 63
   },
   {
    "reason": "login / cuenta",
@@ -2905,10 +2905,10 @@
    "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
    "lang": "en",
    "started": "2026-12-26T16:23:46",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-26T16:25:52",
+   "dur_min": 2.1,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "UNAVAILABLE",
    "engine": "claude",
    "blocked": "sin_formulario",
@@ -2916,12 +2916,12 @@
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "",
+   "apply_path": "directo",
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 5,
+   "needs_approval": 1,
+   "avisos": 4,
    "verify_ok": false
   },
   {
