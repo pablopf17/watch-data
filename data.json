@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-27T17:16:36",
+ "generated": "2026-12-27T17:22:34",
  "kpis": {
   "runs": 246,
-  "done": 236,
+  "done": 234,
   "ok": 100,
-  "ok_pct": 42.4,
+  "ok_pct": 42.7,
   "applied": 79,
-  "blocked": 113,
+  "blocked": 111,
   "manual": 37,
-  "manual_pct": 15.7,
+  "manual_pct": 15.8,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.7,
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 62
+   "n": 61
   },
   {
    "reason": "login / cuenta",
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 17
+   "n": 16
   },
   {
    "reason": "captcha",
@@ -167,8 +167,18 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 1,
+    "cards": [
+     {
+      "row": 11398,
+      "company": "Grant Thornton Advisory AG",
+      "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+      "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
+      "score": "",
+      "note": "starting · sin cerrar",
+      "ts": "2026-12-27T17:21:15"
+     }
+    ],
     "more": 0
    },
    {
@@ -1849,8 +1859,17 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 93,
+    "count": 92,
     "cards": [
+     {
+      "row": 11395,
+      "company": "Banque Pictet & Cie SA",
+      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+      "score": "",
+      "note": "no disponible",
+      "ts": "2026-12-27T17:21:08"
+     },
      {
       "row": 11393,
       "company": "Banque Pictet & Cie SA",
@@ -1868,24 +1887,6 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-12-27T12:41:13"
-     },
-     {
-      "row": 11398,
-      "company": "Grant Thornton Advisory AG",
-      "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-      "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
-      "score": "",
-      "note": "duplicada",
-      "ts": "2026-12-27T12:41:02"
-     },
-     {
-      "row": 11395,
-      "company": "Banque Pictet & Cie SA",
-      "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-      "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-      "score": "",
-      "note": "no disponible",
-      "ts": "2026-12-27T07:45:15"
      },
      {
       "row": 11401,
@@ -2763,10 +2764,10 @@
    "runs": 213,
    "runs_today": 6,
    "last": {
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "started": "2026-12-27T17:00:47",
+    "row": 11398,
+    "company": "Grant Thornton Advisory AG",
+    "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+    "started": "2026-12-27T17:21:15",
     "applied": false
    },
    "limit": {
@@ -2896,6 +2897,60 @@
  },
  "runs": [
   {
+   "row": 11398,
+   "folder": "11398_grant-thornton-advisory-ag-senior-consul",
+   "company": "Grant Thornton Advisory AG",
+   "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
+   "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
+   "lang": "en",
+   "started": "2026-12-27T17:21:15",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "DUPLICATE",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 3,
+   "verify_ok": false
+  },
+  {
+   "row": 11395,
+   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
+   "company": "Banque Pictet & Cie SA",
+   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
+   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
+   "lang": "en",
+   "started": "2026-12-27T17:21:08",
+   "finished": null,
+   "dur_min": null,
+   "phase": "starting",
+   "status": "",
+   "status_at_start": "UNAVAILABLE",
+   "engine": "claude",
+   "blocked": "sin_navegador",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "directo",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 4,
+   "verify_ok": false
+  },
+  {
    "row": 11399,
    "folder": "11399_cern-european-organization-for-nuclear-r",
    "company": "CERN European Organization for Nuclear Research",
@@ -3001,60 +3056,6 @@
    "required_missing": 3,
    "needs_approval": 0,
    "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 11398,
-   "folder": "11398_grant-thornton-advisory-ag-senior-consul",
-   "company": "Grant Thornton Advisory AG",
-   "title": "Senior Consultant - Regulatory & Compliance FS 80-100%",
-   "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
-   "lang": "en",
-   "started": "2026-12-27T12:41:02",
-   "finished": "2026-12-27T12:44:18",
-   "dur_min": 3.3,
-   "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 11395,
-   "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
-   "company": "Banque Pictet & Cie SA",
-   "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-   "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
-   "lang": "en",
-   "started": "2026-12-27T07:45:15",
-   "finished": "2026-12-27T07:49:26",
-   "dur_min": 4.2,
-   "phase": "done",
-   "status": "PENDIENTE APROBACION CON AVISOS",
-   "status_at_start": "UNAVAILABLE",
-   "engine": "claude",
-   "blocked": "sin_navegador",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "directo",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 4,
    "verify_ok": false
   },
   {
