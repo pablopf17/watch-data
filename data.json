@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-27T07:58:38",
+ "generated": "2026-12-27T08:04:39",
  "kpis": {
   "runs": 246,
-  "done": 236,
+  "done": 234,
   "ok": 99,
-  "ok_pct": 41.9,
+  "ok_pct": 42.3,
   "applied": 78,
-  "blocked": 114,
+  "blocked": 112,
   "manual": 37,
-  "manual_pct": 15.7,
+  "manual_pct": 15.8,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
   "p90_min": 19.3,
-  "per_hour": 5.0,
-  "median_gap_min": 12.0,
+  "per_hour": 4.72,
+  "median_gap_min": 12.7,
   "last_24h": 7,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 11.0,
+   "h5": 13.0,
    "d7": 12.0,
    "h5_reset": "2026-12-27T10:50:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 64
+   "n": 62
   },
   {
    "reason": "login / cuenta",
@@ -167,8 +167,40 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 0,
-    "cards": [],
+    "count": 3,
+    "cards": [
+     {
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+      "score": 2026,
+      "note": "⏳ enviando ahora (cola)",
+      "ts": "2026-12-27T08:04:39"
+     },
+     {
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-27T08:01:37",
+      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
+     },
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": "",
+      "note": "running · sin cerrar",
+      "ts": "2026-12-27T08:01:35",
+      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
+     }
+    ],
     "more": 0
    },
    {
@@ -1827,7 +1859,7 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 95,
+    "count": 93,
     "cards": [
      {
       "row": 11395,
@@ -1846,28 +1878,6 @@
       "score": "",
       "note": "no disponible",
       "ts": "2026-12-27T07:45:06"
-     },
-     {
-      "row": 11399,
-      "company": "CERN European Organization for Nuclear Research",
-      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-27T07:41:12",
-      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
-     },
-     {
-      "row": 11444,
-      "company": "Swissquote Bank SA",
-      "title": "Senior ALM Risk Reporting Analyst",
-      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-      "score": "",
-      "note": "sin_formulario",
-      "ts": "2026-12-27T07:40:59",
-      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
      },
      {
       "row": 11394,
@@ -2765,10 +2775,10 @@
    "runs": 213,
    "runs_today": 4,
    "last": {
-    "row": 11395,
-    "company": "Banque Pictet & Cie SA",
-    "title": "Group Compliance Officer - AML/CFT & Sanctions Specialist",
-    "started": "2026-12-27T07:45:15",
+    "row": 11399,
+    "company": "CERN European Organization for Nuclear Research",
+    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+    "started": "2026-12-27T08:01:37",
     "applied": false
    },
    "limit": {
@@ -2819,7 +2829,20 @@
  ],
  "queue": {
   "exists": true,
-  "running": null,
+  "running": {
+   "row": 11399,
+   "company": "CERN European Organization for Nuclear Research",
+   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+   "score": 2026,
+   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+   "domain": "jobs.ch",
+   "status": "TAILORED",
+   "state": "running",
+   "note": "",
+   "started": "2026-12-27T08:01:22+01:00",
+   "pid": 16212,
+   "lane": 0
+  },
   "pending": 0,
   "counters": {
    "pending": 0,
@@ -2831,7 +2854,7 @@
    "login_blocked": 0
   },
   "config": {
-   "max": 1,
+   "max": 2,
    "min_score": 0,
    "engine": "claude",
    "timeout": 900,
@@ -2898,6 +2921,60 @@
  },
  "runs": [
   {
+   "row": 11399,
+   "folder": "11399_cern-european-organization-for-nuclear-r",
+   "company": "CERN European Organization for Nuclear Research",
+   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+   "lang": "en",
+   "started": "2026-12-27T08:01:37",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 3,
+   "verify_ok": false
+  },
+  {
+   "row": 11444,
+   "folder": "11444_swissquote-bank-sa-senior-alm-risk-repor",
+   "company": "Swissquote Bank SA",
+   "title": "Senior ALM Risk Reporting Analyst",
+   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+   "lang": "en",
+   "started": "2026-12-27T08:01:35",
+   "finished": null,
+   "dur_min": null,
+   "phase": "running",
+   "status": "",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_formulario",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 1,
+   "avisos": 3,
+   "verify_ok": false
+  },
+  {
    "row": 11395,
    "folder": "11395_banque-pictet-cie-sa-group-compliance-of",
    "company": "Banque Pictet & Cie SA",
@@ -2948,60 +3025,6 @@
    "files_total": 2,
    "required_missing": 3,
    "needs_approval": 0,
-   "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 11399,
-   "folder": "11399_cern-european-organization-for-nuclear-r",
-   "company": "CERN European Organization for Nuclear Research",
-   "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-   "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-   "lang": "en",
-   "started": "2026-12-27T07:41:12",
-   "finished": "2026-12-27T07:44:41",
-   "dur_min": 3.5,
-   "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 11444,
-   "folder": "11444_swissquote-bank-sa-senior-alm-risk-repor",
-   "company": "Swissquote Bank SA",
-   "title": "Senior ALM Risk Reporting Analyst",
-   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-   "lang": "en",
-   "started": "2026-12-27T07:40:59",
-   "finished": "2026-12-27T07:44:43",
-   "dur_min": 3.7,
-   "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_formulario",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
    "avisos": 3,
    "verify_ok": false
   },
