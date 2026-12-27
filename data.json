@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-27T17:34:34",
+ "generated": "2026-12-27T17:40:35",
  "kpis": {
   "runs": 246,
-  "done": 235,
+  "done": 236,
   "ok": 100,
-  "ok_pct": 42.6,
-  "applied": 79,
-  "blocked": 112,
+  "ok_pct": 42.4,
+  "applied": 80,
+  "blocked": 113,
   "manual": 37,
   "manual_pct": 15.7,
   "median_min": 4.4,
   "median_min_ok": 5.9,
-  "median_min_applied": 7.7,
+  "median_min_applied": 7.8,
   "p90_min": 19.3,
   "per_hour": 5.0,
   "median_gap_min": 12.0,
@@ -25,7 +25,7 @@
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
    "n_pairs": 333,
-   "cross": 1,
+   "cross": 2,
    "median_h5": 1.0,
    "p90_h5": 6.0,
    "max_h5": 29.0,
@@ -129,7 +129,7 @@
    "d": "2026-12-27",
    "runs": 6,
    "ok": 1,
-   "applied": 1,
+   "applied": 2,
    "blocked": 5
   }
  ],
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 15
+   "n": 16
   },
   {
    "reason": "captcha",
@@ -167,20 +167,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 11399,
-      "company": "CERN European Organization for Nuclear Research",
-      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-27T17:25:19",
-      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -337,8 +325,19 @@
    {
     "key": "sent",
     "label": "✅ Enviada / con respuesta",
-    "count": 137,
+    "count": 138,
     "cards": [
+     {
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+      "score": "",
+      "note": "enviada · pasada paró en declaracion",
+      "ts": "2026-12-27T17:25:19",
+      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
+     },
      {
       "row": 11444,
       "company": "Swissquote Bank SA",
@@ -2768,7 +2767,7 @@
     "company": "CERN European Organization for Nuclear Research",
     "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
     "started": "2026-12-27T17:25:19",
-    "applied": false
+    "applied": true
    },
    "limit": {
     "msg": "You've hit your session limit · resets 9:40pm (Europe/Zurich)",
@@ -2822,9 +2821,9 @@
   "pending": 0,
   "counters": {
    "pending": 0,
-   "sent": 1,
+   "sent": 2,
    "review": 0,
-   "blocked": 1,
+   "blocked": 0,
    "errors": 0,
    "skipped": 0,
    "login_blocked": 0
@@ -2845,8 +2844,8 @@
     "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
     "score": 9,
     "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "declaracion",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 654
    },
    {
@@ -2878,8 +2877,8 @@
     "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
     "score": 9,
     "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 204
    },
    {
@@ -2889,8 +2888,8 @@
     "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
     "score": 9,
     "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
+    "state": "sent",
+    "note": "enviada (tracker)",
     "dur_s": 216
    }
   ]
@@ -2904,23 +2903,23 @@
    "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
    "lang": "en",
    "started": "2026-12-27T17:25:19",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-27T17:40:04",
+   "dur_min": 14.8,
+   "phase": "done",
+   "status": "APPLIED",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
    "blocked": "declaracion",
    "manual": false,
    "ok": false,
-   "applied": false,
+   "applied": true,
    "form_reached": true,
    "apply_path": "intermedio",
-   "files_verified": 2,
+   "files_verified": 1,
    "files_total": 4,
-   "required_missing": 7,
-   "needs_approval": 3,
-   "avisos": 11,
+   "required_missing": 1,
+   "needs_approval": 2,
+   "avisos": 13,
    "verify_ok": false
   },
   {
