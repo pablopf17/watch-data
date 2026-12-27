@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-27T17:04:34",
+ "generated": "2026-12-27T17:10:35",
  "kpis": {
   "runs": 246,
-  "done": 234,
-  "ok": 99,
-  "ok_pct": 42.3,
+  "done": 235,
+  "ok": 100,
+  "ok_pct": 42.6,
   "applied": 78,
   "blocked": 112,
   "manual": 37,
-  "manual_pct": 15.8,
+  "manual_pct": 15.7,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
@@ -19,17 +19,17 @@
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 2.0,
+   "h5": 5.0,
    "d7": 15.0,
    "h5_reset": "2026-12-27T16:30:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 327,
+   "n_pairs": 328,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 6.0,
    "max_h5": 29.0,
-   "mean_h5": 2.25,
+   "mean_h5": 2.26,
    "tokens_per_cand_m": 0.37
   }
  },
@@ -128,9 +128,9 @@
   {
    "d": "2026-12-27",
    "runs": 6,
-   "ok": 0,
+   "ok": 1,
    "applied": 0,
-   "blocked": 6
+   "blocked": 5
   }
  ],
  "blockers": [
@@ -167,7 +167,7 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 3,
+    "count": 2,
     "cards": [
      {
       "row": 11399,
@@ -176,7 +176,7 @@
       "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
       "score": 9,
       "note": "⏳ enviando ahora (cola)",
-      "ts": "2026-12-27T17:04:34"
+      "ts": "2026-12-27T17:10:35"
      },
      {
       "row": 11399,
@@ -188,17 +188,6 @@
       "ts": "2026-12-27T17:00:47",
       "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
-     },
-     {
-      "row": 11444,
-      "company": "Swissquote Bank SA",
-      "title": "Senior ALM Risk Reporting Analyst",
-      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-27T17:00:46",
-      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
      }
     ],
     "more": 0
@@ -206,8 +195,19 @@
    {
     "key": "review",
     "label": "🟠 Revisión · necesitan a Pablo",
-    "count": 13,
+    "count": 14,
     "cards": [
+     {
+      "row": 11444,
+      "company": "Swissquote Bank SA",
+      "title": "Senior ALM Risk Reporting Analyst",
+      "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+      "score": "",
+      "note": "7 avisos",
+      "ts": "2026-12-27T17:00:46",
+      "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
+     },
      {
       "row": 11499,
       "company": "",
@@ -2845,7 +2845,7 @@
   "counters": {
    "pending": 0,
    "sent": 0,
-   "review": 0,
+   "review": 1,
    "blocked": 0,
    "errors": 0,
    "skipped": 0,
@@ -2860,6 +2860,17 @@
   },
   "next": [],
   "last": [
+   {
+    "ts": "2026-12-27T17:09:34+01:00",
+    "row": 11444,
+    "company": "Swissquote Bank SA",
+    "title": "Senior ALM Risk Reporting Analyst",
+    "score": 8,
+    "domain": "jobagent.ch",
+    "state": "review",
+    "note": "7 avisos",
+    "dur_s": 540
+   },
    {
     "ts": "2026-12-27T16:19:18+01:00",
     "row": 11444,
@@ -2903,17 +2914,6 @@
     "state": "blocked",
     "note": "sin_navegador",
     "dur_s": 213
-   },
-   {
-    "ts": "2026-12-27T14:49:08+01:00",
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "score": 9,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 216
    }
   ]
  },
@@ -2953,23 +2953,23 @@
    "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
    "lang": "en",
    "started": "2026-12-27T17:00:46",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-27T17:09:32",
+   "dur_min": 8.8,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "PENDING APPROVAL",
    "engine": "claude",
-   "blocked": "sin_formulario",
+   "blocked": "",
    "manual": false,
-   "ok": false,
+   "ok": true,
    "applied": false,
-   "form_reached": false,
-   "apply_path": "",
+   "form_reached": true,
+   "apply_path": "agregador",
    "files_verified": 0,
    "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 3,
+   "required_missing": 2,
+   "needs_approval": 2,
+   "avisos": 7,
    "verify_ok": false
   },
   {
