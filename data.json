@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:52:37",
+ "generated": "2026-12-27T19:04:40",
  "kpis": {
   "runs": 246,
   "done": 236,
@@ -1867,7 +1867,9 @@
       "url": "https://www.jobs.ch/en/vacancies/detail/05643e80-17df-412d-ad7c-f9bbd5ade201/",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-27T17:40:57"
+      "ts": "2026-12-27T17:40:57",
+      "cv_pdf": "https://drive.google.com/file/d/1Gv5EID5fYAHUDH7gh6FtIfUSDOxuj3ct/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1hfKbiYrmeR_w0ZyVfzeD-U1NGm-uCxYf/view?usp=drivesdk"
      },
      {
       "row": 11393,
