@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-27T07:46:37",
+ "generated": "2026-12-27T07:52:36",
  "kpis": {
   "runs": 246,
-  "done": 234,
+  "done": 236,
   "ok": 99,
-  "ok_pct": 42.3,
+  "ok_pct": 41.9,
   "applied": 78,
-  "blocked": 112,
+  "blocked": 114,
   "manual": 37,
-  "manual_pct": 15.8,
+  "manual_pct": 15.7,
   "median_min": 4.4,
   "median_min_ok": 5.9,
   "median_min_applied": 7.6,
   "p90_min": 19.3,
   "per_hour": 5.0,
   "median_gap_min": 12.0,
-  "last_24h": 8,
+  "last_24h": 7,
   "retries": 2,
   "queue_pending": 0,
   "claude_usage": {
-   "h5": 5.0,
+   "h5": 6.0,
    "d7": 11.0,
    "h5_reset": "2026-12-27T10:50:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
    "stale": false,
-   "n_pairs": 296,
+   "n_pairs": 298,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 7.0,
    "max_h5": 29.0,
-   "mean_h5": 2.46,
+   "mean_h5": 2.45,
    "tokens_per_cand_m": 0.41
   }
  },
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 63
+   "n": 64
   },
   {
    "reason": "login / cuenta",
@@ -144,7 +144,7 @@
   },
   {
    "reason": "otro",
-   "n": 15
+   "n": 16
   },
   {
    "reason": "captcha",
@@ -2905,13 +2905,13 @@
    "url": "https://www.jobscout24.ch/en/job/af323374-afbd-4929-90a6-675755e37ce8/",
    "lang": "en",
    "started": "2026-12-27T07:45:15",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-27T07:49:26",
+   "dur_min": 4.2,
+   "phase": "done",
+   "status": "PENDIENTE APROBACION CON AVISOS",
    "status_at_start": "UNAVAILABLE",
    "engine": "claude",
-   "blocked": "sin_formulario",
+   "blocked": "sin_navegador",
    "manual": false,
    "ok": false,
    "applied": false,
@@ -2932,10 +2932,10 @@
    "url": "https://www.jobscout24.ch/en/job/e1ffd9bb-69f9-491d-80f7-2fc116a36620/",
    "lang": "en",
    "started": "2026-12-27T07:45:06",
-   "finished": null,
-   "dur_min": null,
-   "phase": "starting",
-   "status": "",
+   "finished": "2026-12-27T07:48:38",
+   "dur_min": 3.5,
+   "phase": "done",
+   "status": "TAILORED",
    "status_at_start": "UNAVAILABLE",
    "engine": "claude",
    "blocked": "sin_formulario",
@@ -2943,12 +2943,12 @@
    "ok": false,
    "applied": false,
    "form_reached": false,
-   "apply_path": "directo",
+   "apply_path": "",
    "files_verified": 0,
    "files_total": 2,
    "required_missing": 3,
-   "needs_approval": 1,
-   "avisos": 4,
+   "needs_approval": 0,
+   "avisos": 3,
    "verify_ok": false
   },
   {
