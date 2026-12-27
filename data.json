@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T09:34:37",
+ "generated": "2026-12-27T09:40:37",
  "kpis": {
   "runs": 246,
-  "done": 235,
+  "done": 236,
   "ok": 99,
-  "ok_pct": 42.1,
+  "ok_pct": 41.9,
   "applied": 78,
-  "blocked": 113,
+  "blocked": 114,
   "manual": 37,
   "manual_pct": 15.7,
   "median_min": 4.4,
@@ -23,7 +23,7 @@
    "d7": 14.0,
    "h5_reset": "2026-12-27T10:50:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": true,
+   "stale": false,
    "n_pairs": 304,
    "cross": 1,
    "median_h5": 1.0,
@@ -136,7 +136,7 @@
  "blockers": [
   {
    "reason": "sin formulario / oferta cerrada",
-   "n": 63
+   "n": 64
   },
   {
    "reason": "login / cuenta",
@@ -167,20 +167,8 @@
    {
     "key": "running",
     "label": "🛠️ En curso / sin cerrar",
-    "count": 1,
-    "cards": [
-     {
-      "row": 11399,
-      "company": "CERN European Organization for Nuclear Research",
-      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
-      "score": "",
-      "note": "running · sin cerrar",
-      "ts": "2026-12-27T09:30:44",
-      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
-      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
-     }
-    ],
+    "count": 0,
+    "cards": [],
     "more": 0
    },
    {
@@ -1839,8 +1827,19 @@
    {
     "key": "closed",
     "label": "🏁 Cerrada",
-    "count": 94,
+    "count": 95,
     "cards": [
+     {
+      "row": 11399,
+      "company": "CERN European Organization for Nuclear Research",
+      "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+      "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
+      "score": "",
+      "note": "sin_formulario",
+      "ts": "2026-12-27T09:30:44",
+      "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
+      "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
+     },
      {
       "row": 11444,
       "company": "Swissquote Bank SA",
@@ -2906,10 +2905,10 @@
    "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
    "lang": "en",
    "started": "2026-12-27T09:30:44",
-   "finished": null,
-   "dur_min": null,
-   "phase": "running",
-   "status": "",
+   "finished": "2026-12-27T09:34:31",
+   "dur_min": 3.8,
+   "phase": "done",
+   "status": "TAILORED",
    "status_at_start": "TAILORED",
    "engine": "claude",
    "blocked": "sin_formulario",
