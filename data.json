@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T14:58:33",
+ "generated": "2026-12-27T15:34:35",
  "kpis": {
   "runs": 246,
   "done": 236,
@@ -23,13 +23,13 @@
    "d7": 14.0,
    "h5_reset": "2026-12-27T16:30:00+00:00",
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": true,
-   "n_pairs": 323,
+   "stale": false,
+   "n_pairs": 325,
    "cross": 1,
    "median_h5": 1.0,
    "p90_h5": 6.0,
    "max_h5": 29.0,
-   "mean_h5": 2.28,
+   "mean_h5": 2.26,
    "tokens_per_cand_m": 0.38
   }
  },
@@ -183,7 +183,7 @@
       "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
       "score": "",
       "note": "sin_navegador",
-      "ts": "2026-12-27T14:45:45",
+      "ts": "2026-12-27T15:30:44",
       "cv_pdf": "https://drive.google.com/file/d/1PJ0QSQojDAYYUt8kEebX8qkF0r5eF84v/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1STZztauAL6Pm3cNOtB23mclsfEHCAukO/view?usp=drivesdk"
      },
@@ -1847,7 +1847,7 @@
       "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
       "score": "",
       "note": "sin_formulario",
-      "ts": "2026-12-27T14:45:45",
+      "ts": "2026-12-27T15:30:43",
       "cv_pdf": "https://drive.google.com/file/d/1YRmjEKRivmiIQ2BDKOhcLUyJRmz7kNA6/view?usp=drivesdk",
       "cl_pdf": "https://drive.google.com/file/d/1oplcMD9Ku_vefP6Mrh5z-CaMeOboUYxS/view?usp=drivesdk"
      },
@@ -2763,10 +2763,10 @@
    "runs": 213,
    "runs_today": 6,
    "last": {
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "started": "2026-12-27T14:45:45",
+    "row": 11444,
+    "company": "Swissquote Bank SA",
+    "title": "Senior ALM Risk Reporting Analyst",
+    "started": "2026-12-27T15:30:44",
     "applied": false
    },
    "limit": {
@@ -2838,6 +2838,28 @@
   "next": [],
   "last": [
    {
+    "ts": "2026-12-27T15:34:08+01:00",
+    "row": 11399,
+    "company": "CERN European Organization for Nuclear Research",
+    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+    "score": 9,
+    "domain": "jobs.ch",
+    "state": "blocked",
+    "note": "sin_formulario",
+    "dur_s": 216
+   },
+   {
+    "ts": "2026-12-27T15:34:05+01:00",
+    "row": 11444,
+    "company": "Swissquote Bank SA",
+    "title": "Senior ALM Risk Reporting Analyst",
+    "score": 8,
+    "domain": "jobagent.ch",
+    "state": "blocked",
+    "note": "sin_navegador",
+    "dur_s": 213
+   },
+   {
     "ts": "2026-12-27T14:49:08+01:00",
     "row": 11399,
     "company": "CERN European Organization for Nuclear Research",
@@ -2869,32 +2891,37 @@
     "state": "blocked",
     "note": "sin_formulario",
     "dur_s": 258
-   },
-   {
-    "ts": "2026-12-27T14:04:07+01:00",
-    "row": 11444,
-    "company": "Swissquote Bank SA",
-    "title": "Senior ALM Risk Reporting Analyst",
-    "score": 8,
-    "domain": "jobagent.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 213
-   },
-   {
-    "ts": "2026-12-27T13:19:23+01:00",
-    "row": 11399,
-    "company": "CERN European Organization for Nuclear Research",
-    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-    "score": 9,
-    "domain": "jobs.ch",
-    "state": "blocked",
-    "note": "sin_formulario",
-    "dur_s": 231
    }
   ]
  },
  "runs": [
+  {
+   "row": 11444,
+   "folder": "11444_swissquote-bank-sa-senior-alm-risk-repor",
+   "company": "Swissquote Bank SA",
+   "title": "Senior ALM Risk Reporting Analyst",
+   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
+   "lang": "en",
+   "started": "2026-12-27T15:30:44",
+   "finished": "2026-12-27T15:34:02",
+   "dur_min": 3.3,
+   "phase": "done",
+   "status": "TAILORED",
+   "status_at_start": "TAILORED",
+   "engine": "claude",
+   "blocked": "sin_navegador",
+   "manual": false,
+   "ok": false,
+   "applied": false,
+   "form_reached": false,
+   "apply_path": "",
+   "files_verified": 0,
+   "files_total": 2,
+   "required_missing": 3,
+   "needs_approval": 0,
+   "avisos": 5,
+   "verify_ok": false
+  },
   {
    "row": 11399,
    "folder": "11399_cern-european-organization-for-nuclear-r",
@@ -2902,8 +2929,8 @@
    "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
    "url": "https://www.jobs.ch/en/vacancies/detail/a4eee3be-995b-4818-8fc0-a4f437a36ec3/",
    "lang": "en",
-   "started": "2026-12-27T14:45:45",
-   "finished": "2026-12-27T14:49:08",
+   "started": "2026-12-27T15:30:43",
+   "finished": "2026-12-27T15:34:05",
    "dur_min": 3.4,
    "phase": "done",
    "status": "TAILORED",
@@ -2920,33 +2947,6 @@
    "required_missing": 3,
    "needs_approval": 1,
    "avisos": 3,
-   "verify_ok": false
-  },
-  {
-   "row": 11444,
-   "folder": "11444_swissquote-bank-sa-senior-alm-risk-repor",
-   "company": "Swissquote Bank SA",
-   "title": "Senior ALM Risk Reporting Analyst",
-   "url": "https://www.jobagent.ch/job/senior-alm-risk-reporting-analyst/3258463166",
-   "lang": "en",
-   "started": "2026-12-27T14:45:45",
-   "finished": "2026-12-27T14:49:01",
-   "dur_min": 3.3,
-   "phase": "done",
-   "status": "TAILORED",
-   "status_at_start": "PENDING APPROVAL",
-   "engine": "claude",
-   "blocked": "sin_navegador",
-   "manual": false,
-   "ok": false,
-   "applied": false,
-   "form_reached": false,
-   "apply_path": "",
-   "files_verified": 0,
-   "files_total": 2,
-   "required_missing": 3,
-   "needs_approval": 0,
-   "avisos": 5,
    "verify_ok": false
   },
   {
