@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:34:33",
+ "generated": "2026-12-28T08:31:44",
  "kpis": {
   "runs": 246,
   "done": 236,
@@ -2763,7 +2763,7 @@
    "cli": true,
    "cli_path": "C:\\Users\\pablo\\AppData\\Roaming\\npm\\claude.CMD",
    "runs": 213,
-   "runs_today": 6,
+   "runs_today": 0,
    "last": {
     "row": 11394,
     "company": "Banque Pictet & Cie SA",
