@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:43:54",
+ "generated": "2026-12-29T20:31:53",
  "kpis": {
   "runs": 246,
   "done": 236,
@@ -23,7 +23,7 @@
    "d7": 16.0,
    "h5_reset": null,
    "d7_reset": "2026-12-30T17:00:00+00:00",
-   "stale": false,
+   "stale": true,
    "n_pairs": 335,
    "cross": 2,
    "median_h5": 1.0,
